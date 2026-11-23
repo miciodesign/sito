@@ -9,7 +9,7 @@ image_png: /assets/img/siamese-in-appartamento.png
 ---
 Il Siamese è il gatto che parla. Chi ne ha avuto uno lo sa, chi ne sta per prendere uno lo deve sapere prima: è una razza che vuole stare con le persone, che commenta ad alta voce quello che succede e che non sopporta di essere lasciata in disparte. In appartamento è uno dei gatti più gratificanti, perché ti segue, ti risponde e impara in fretta, e uno dei più impegnativi, perché la solitudine e la noia lo rendono infelice e rumoroso. Questa scheda dice come vive un Siamese in casa e cosa gli serve, nel modo in cui lo diciamo per tutte le razze: carattere, spazio verticale, gioco e compagnia, pelo, monolocale sì o no, e con cosa attrezzare la casa. Niente salute e niente prezzi: per la prima c'è il veterinario, per i secondi gli allevatori seri e, più spesso di quanto si pensi, i rifugi di razza.
 
-Il termine di paragone, come sempre, è il [gatto europeo](/razze/gatto-europeo-soriano-in-casa/): quando diciamo "più" o "meno" intendiamo rispetto a lui.
+Il termine di paragone, come sempre, è il [gatto europeo](/razze/gatto-europeo-soriano-in-casa/): quando diciamo "più" o "meno" intendiamo rispetto a lui. La razza che gli somiglia di più per bisogno di gioco e di compagnia è il [Bengala](/razze/bengala-in-casa/), ancora più atletico.
 
 ## Carattere in casa
 

@@ -1,0 +1,64 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 700" font-family="Outfit, Arial, sans-serif">
+<rect width="1200" height="700" fill="#fbfaf7"/>
+<text x="60" y="70" font-size="34" font-weight="700" fill="#24201b">Fontanella senza fili: come funziona e quando conviene</text>
+<text x="60" y="104" font-size="20" fill="#6a6359">Batteria da 4.000-5.000 mAh, sensore che accende l'acqua quando il gatto arriva, nessuna presa da cercare</text>
+<!-- scena: fontanella a batteria con sensore -->
+<g transform="translate(60,140)">
+<rect x="0" y="0" width="620" height="330" rx="14" fill="#ffffff" stroke="#e7e2d9" stroke-width="3"/>
+<text x="24" y="40" font-size="18" font-weight="700" fill="#24201b">Il compromesso: l'acqua scorre quando il gatto si avvicina</text>
+<!-- base con batteria -->
+<rect x="80" y="240" width="260" height="40" rx="8" fill="#e7e2d9"/>
+<g transform="translate(110,250)"><rect x="0" y="0" width="44" height="20" rx="4" fill="none" stroke="#4e7a66" stroke-width="3"/><rect x="44" y="6" width="5" height="8" fill="#4e7a66"/><rect x="4" y="4" width="28" height="12" fill="#4e7a66"/></g>
+<text x="170" y="266" font-size="13" fill="#4e7a66" font-weight="600">5.000 mAh · USB-C · 2-4 settimane reali</text>
+<!-- vasca -->
+<path d="M110 130 L124 240 L296 240 L310 130 Z" fill="#ffffff" stroke="#24201b" stroke-width="6"/>
+<path d="M120 190 L127 236 L293 236 L300 190 Z" fill="#e3ede7"/>
+<rect x="118" y="120" width="184" height="12" rx="4" fill="#24201b"/>
+<path d="M196 120 Q196 90 212 84 Q228 90 228 120" fill="none" stroke="#4e7a66" stroke-width="5"/>
+<!-- sensore -->
+<circle cx="330" cy="150" r="8" fill="#c2651d"/>
+<path d="M338 150 L520 100 L520 200 Z" fill="#fdf3e4" stroke="#c2651d" stroke-width="2" stroke-dasharray="6 5"/>
+<text x="430" y="155" font-size="13" fill="#c2651d" font-weight="600" text-anchor="middle">sensore 30-60 cm</text>
+<!-- gatto che arriva -->
+<g fill="#c2651d" transform="translate(470,170)"><path d="M0 20 L4 0 L14 10 L26 10 L36 0 L40 20 A20 20 0 1 1 0 20 Z"/><rect x="36" y="22" width="80" height="30" rx="15"/><rect x="46" y="50" width="16" height="26" rx="8"/><rect x="100" y="50" width="16" height="26" rx="8"/></g>
+<!-- presa barrata -->
+<g transform="translate(440,250)"><rect x="0" y="0" width="34" height="34" rx="6" fill="none" stroke="#a53a2a" stroke-width="3"/><circle cx="12" cy="17" r="3" fill="#a53a2a"/><circle cx="22" cy="17" r="3" fill="#a53a2a"/><line x1="-6" y1="40" x2="40" y2="-6" stroke="#a53a2a" stroke-width="4"/></g>
+<text x="486" y="272" font-size="13" fill="#a53a2a" font-weight="600">nessuna presa,</text>
+<text x="486" y="290" font-size="13" fill="#a53a2a" font-weight="600">nessuna prolunga</text>
+<text x="24" y="312" font-size="13" fill="#6a6359">flusso continuo solo con il cavo collegato: a batteria durerebbe 2-3 giorni</text>
+</g>
+<!-- nota: due significati -->
+<g transform="translate(60,490)">
+<rect x="0" y="0" width="620" height="110" rx="14" fill="#ffffff" stroke="#e7e2d9" stroke-width="3"/>
+<text x="20" y="34" font-size="16" font-weight="700" fill="#24201b">"Senza fili" vuol dire due cose</text>
+<text x="20" y="62" font-size="14" fill="#24201b"><tspan fill="#4e7a66" font-weight="700">pompa senza fili</tspan> = a induzione, niente cavo nell'acqua. Ha la spina. Si pulisce in un minuto.</text>
+<text x="20" y="90" font-size="14" fill="#24201b"><tspan fill="#c2651d" font-weight="700">fontanella a batteria</tspan> = funziona per settimane staccata da tutto. È di queste che parliamo.</text>
+</g>
+<!-- colonna destra: confronto -->
+<g transform="translate(720,140)" font-size="14" fill="#24201b">
+<rect x="0" y="0" width="420" height="460" rx="16" fill="#ffffff" stroke="#e7e2d9" stroke-width="4"/>
+<text x="20" y="38" font-size="20" font-weight="700">Cinque modelli, novembre 2026</text>
+<g font-weight="700" font-size="15">
+<text x="20" y="80">Petlibro Dockstream a batteria</text>
+<text x="20" y="150">PetKit Eversweet Max</text>
+<text x="20" y="220">Cat Mate senza fili in acciaio</text>
+<text x="20" y="290">oneisall 3,2-3,5 l</text>
+<text x="20" y="360">Senza marca in acciaio 3-4 l</text>
+</g>
+<g fill="#6a6359">
+<text x="20" y="100">60-80 € · 2,5 l · 23 dB · vasca acciaio · radar</text>
+<text x="20" y="118" fill="#c2651d" font-weight="600">la più equilibrata; livello non visibile</text>
+<text x="20" y="170">70-90 € · 3 l · 26 dB · app · fino a 83 giorni</text>
+<text x="20" y="188" fill="#c2651d" font-weight="600">due gatti, riempire di rado</text>
+<text x="20" y="240">55-65 € · 2,2 l · tutto acciaio · niente app</text>
+<text x="20" y="258" fill="#c2651d" font-weight="600">igiene e semplicità; filtri da ordinare</text>
+<text x="20" y="310">30-50 € · 4.000 mAh · 20 dB · vassoio acciaio</text>
+<text x="20" y="328" fill="#c2651d" font-weight="600">per provare, o secondo punto acqua</text>
+<text x="20" y="380">35-50 € · 4.000 mAh · infrarossi</text>
+<text x="20" y="398" fill="#c2651d" font-weight="600">qualità variabile; ricambi non garantiti</text>
+</g>
+<rect x="20" y="418" width="380" height="2" fill="#e7e2d9"/>
+<text x="20" y="444" fill="#a53a2a" font-weight="600" font-size="13">Il gatto beve perché sente l'acqua scorrere? Allora con la presa.</text>
+</g>
+<text x="60" y="672" font-size="16" fill="#6a6359">miciodesign.it · Prezzi indicativi rilevati il 23 novembre 2026. Vale il sovrapprezzo solo se la presa è davvero il problema.</text>
+</svg>

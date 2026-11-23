@@ -22,7 +22,7 @@ Le regole:
 - **Ciotole larghe e basse.** I baffi del gatto sono sensibili: una ciotola stretta e profonda li comprime e il gatto beve meno. Ciotole larghe, poco profonde, in ceramica o acciaio, lavate ogni giorno.
 - **Cibo umido.** Una porzione al giorno di cibo umido porta acqua "nascosta": è il modo più efficace di tutti, e vale la pena parlarne con il veterinario se il gatto mangia solo secco.
 
-Un gatto adulto da 4 kg dovrebbe assumere circa 200 ml di acqua al giorno tra bevuta e cibo. Se beve molto di più del solito, o molto meno, è un segnale da riferire al veterinario.
+Un gatto adulto da 4 kg dovrebbe assumere circa 200 ml di acqua al giorno tra bevuta e cibo; gli otto modi per farlo bere di più, in ordine di efficacia, sono in [il gatto beve poco](/vita-quotidiana/gatto-beve-poco-come-farlo-bere-di-piu/). Se beve molto di più del solito, o molto meno, è un segnale da riferire al veterinario.
 
 ## Il cibo: la posizione e il ritmo, non solo la marca
 

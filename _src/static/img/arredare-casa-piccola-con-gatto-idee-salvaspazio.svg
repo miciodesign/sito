@@ -1,0 +1,83 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 700" font-family="Outfit, Arial, sans-serif">
+<rect width="1200" height="700" fill="#fbfaf7"/>
+<text x="60" y="70" font-size="34" font-weight="700" fill="#24201b">Arredare una casa piccola con un gatto</text>
+<text x="60" y="104" font-size="20" fill="#6a6359">Un monolocale di 30 m²: a terra solo lettiera e ciotole, tutto il resto in alto o dentro un mobile</text>
+<!-- pianta monolocale -->
+<g stroke="#24201b" stroke-width="6" fill="#ffffff">
+<rect x="80" y="150" width="700" height="470"/>
+<line x1="560" y1="150" x2="560" y2="330"/>
+<line x1="560" y1="330" x2="780" y2="330"/>
+<line x1="80" y1="470" x2="200" y2="470"/>
+<line x1="200" y1="470" x2="200" y2="620"/>
+</g>
+<!-- porta ingresso e bagno -->
+<g stroke="#24201b" stroke-width="6" fill="none"><path d="M200 560 a50 50 0 0 1 -50 50"/><path d="M560 250 a60 60 0 0 1 -60 60"/></g>
+<rect x="196" y="560" width="8" height="50" fill="#fbfaf7"/>
+<rect x="556" y="250" width="8" height="60" fill="#fbfaf7"/>
+<!-- balcone -->
+<rect x="780" y="150" width="90" height="180" fill="#f3efe8" stroke="#24201b" stroke-width="6"/>
+<g stroke="#4e7a66" stroke-width="2"><path d="M790 160 V320 M805 160 V320 M820 160 V320 M835 160 V320 M850 160 V320 M865 160 V320"/><path d="M786 180 H866 M786 210 H866 M786 240 H866 M786 270 H866 M786 300 H866"/></g>
+<!-- etichette stanze -->
+<g font-size="15" fill="#6a6359" font-weight="500">
+<text x="100" y="178">SOGGIORNO · NOTTE</text><text x="580" y="178">BAGNO</text><text x="100" y="495">INGRESSO</text><text x="580" y="360">CUCINA</text>
+<text x="790" y="348" font-size="12">BALCONE</text>
+</g>
+<!-- finestra con amaca -->
+<rect x="300" y="146" width="160" height="10" fill="#eef4fb" stroke="#24201b" stroke-width="3"/>
+<rect x="320" y="160" width="120" height="22" rx="6" fill="#e3ede7" stroke="#4e7a66" stroke-width="3"/>
+<!-- mensole lungo parete sinistra -->
+<g fill="#24201b"><rect x="86" y="420" width="70" height="8" rx="3"/><rect x="86" y="370" width="70" height="8" rx="3"/><rect x="86" y="320" width="70" height="8" rx="3"/><rect x="86" y="270" width="90" height="8" rx="3"/></g>
+<!-- armadio -->
+<rect x="86" y="190" width="110" height="60" rx="4" fill="#e7e2d9"/><text x="141" y="225" font-size="13" text-anchor="middle" fill="#6a6359">armadio</text>
+<!-- divano -->
+<rect x="250" y="300" width="200" height="80" rx="12" fill="#e7e2d9"/><text x="350" y="346" font-size="13" text-anchor="middle" fill="#6a6359">divano</text>
+<!-- letto -->
+<rect x="330" y="440" width="200" height="150" rx="8" fill="#e7e2d9"/><text x="430" y="520" font-size="13" text-anchor="middle" fill="#6a6359">letto</text>
+<!-- fontanella in zona notte -->
+<circle cx="300" cy="580" r="12" fill="#e3ede7" stroke="#4e7a66" stroke-width="3"/>
+<!-- cucina: tavolo e ciotole -->
+<rect x="600" y="380" width="160" height="40" rx="4" fill="#e7e2d9"/><text x="680" y="405" font-size="12" text-anchor="middle" fill="#6a6359">cucina</text>
+<rect x="640" y="520" width="60" height="40" rx="6" fill="#e7e2d9"/>
+<circle cx="610" cy="590" r="9" fill="#f7e8d9" stroke="#c2651d" stroke-width="3"/><circle cx="632" cy="590" r="9" fill="#f7e8d9" stroke="#c2651d" stroke-width="3"/>
+<!-- lettiera in bagno -->
+<rect x="690" y="240" width="70" height="55" rx="8" fill="#f7e8d9" stroke="#c2651d" stroke-width="4"/>
+<!-- panca ingresso -->
+<rect x="90" y="560" width="90" height="34" rx="4" fill="#e7e2d9"/>
+<!-- tiragraffi parete ingresso -->
+<rect x="86" y="500" width="10" height="50" rx="3" fill="#c2651d"/>
+<!-- numeri idee -->
+<g font-size="13" font-weight="700" fill="#fbfaf7">
+<g><circle cx="130" cy="345" r="13" fill="#c2651d"/><text x="130" y="350" text-anchor="middle">1</text></g>
+<g><circle cx="200" cy="190" r="13" fill="#c2651d"/><text x="200" y="195" text-anchor="middle">2</text></g>
+<g><circle cx="460" cy="171" r="13" fill="#c2651d"/><text x="460" y="176" text-anchor="middle">3</text></g>
+<g><circle cx="825" cy="240" r="13" fill="#c2651d"/><text x="825" y="245" text-anchor="middle">4</text></g>
+<g><circle cx="690" cy="240" r="13" fill="#c2651d"/><text x="690" y="245" text-anchor="middle">5</text></g>
+<g><circle cx="590" cy="565" r="13" fill="#c2651d"/><text x="590" y="570" text-anchor="middle">6</text></g>
+<g><circle cx="110" cy="500" r="13" fill="#c2651d"/><text x="110" y="505" text-anchor="middle">7</text></g>
+<g><circle cx="180" cy="560" r="13" fill="#c2651d"/><text x="180" y="565" text-anchor="middle">8</text></g>
+<g><circle cx="300" cy="420" r="13" fill="#c2651d"/><text x="300" y="425" text-anchor="middle">9</text></g>
+<g><circle cx="470" cy="300" r="13" fill="#c2651d"/><text x="470" y="305" text-anchor="middle">10</text></g>
+<g><circle cx="110" cy="250" r="13" fill="#c2651d"/><text x="110" y="255" text-anchor="middle">11</text></g>
+<g><circle cx="250" cy="380" r="13" fill="#c2651d"/><text x="250" y="385" text-anchor="middle">12</text></g>
+</g>
+<!-- legenda -->
+<g transform="translate(900,150)" font-size="14" fill="#24201b">
+<rect x="0" y="0" width="240" height="470" rx="16" fill="#ffffff" stroke="#e7e2d9" stroke-width="4"/>
+<text x="16" y="34" font-size="18" font-weight="700">Le 12 idee</text>
+<g fill="#c2651d" font-weight="700"><text x="16" y="66">1</text><text x="16" y="98">2</text><text x="16" y="130">3</text><text x="16" y="162">4</text><text x="16" y="194">5</text><text x="16" y="226">6</text><text x="16" y="258">7</text><text x="16" y="290">8</text><text x="16" y="322">9</text><text x="16" y="354">10</text><text x="16" y="386">11</text><text x="16" y="418">12</text></g>
+<text x="44" y="66">parete di mensole</text>
+<text x="44" y="98">sopra l'armadio</text>
+<text x="44" y="130">amaca alla finestra</text>
+<text x="44" y="162">balcone con rete</text>
+<text x="44" y="194">lettiera in bagno/mobile</text>
+<text x="44" y="226">ciotole fuori passaggio</text>
+<text x="44" y="258">tiragraffi a parete</text>
+<text x="44" y="290">panca con trasportino</text>
+<text x="44" y="322">tunnel che sparisce</text>
+<text x="44" y="354">scatola dei giochi</text>
+<text x="44" y="386">rifugio in alto</text>
+<text x="44" y="418">tessuti facili</text>
+<text x="16" y="452" font-size="12" fill="#6a6359">fontanella in zona notte, non in cucina</text>
+</g>
+<text x="60" y="672" font-size="16" fill="#6a6359">miciodesign.it · Un gatto misura la casa in altezza e in posti, non in metri quadri.</text>
+</svg>

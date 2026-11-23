@@ -30,8 +30,8 @@ Nuova categoria `razze` da aggiungere in config.json (nome "Razze in appartament
 - [x] R4 Britannico a pelo corto: il gatto da divano che ha bisogno di muoversi · razze · 2026-11-15
 - [x] R5 Persiano in casa: pelo, spazi bassi e routine · razze · 2026-11-21
 - [x] R6 Ragdoll in appartamento: il gatto da interno per definizione · razze · 2026-11-22
-- [ ] R7 Bengala in casa: energia, altezza e arricchimento
-- [ ] R8 Sacro di Birmania in appartamento
+- [x] R7 Bengala in casa: energia, altezza e arricchimento · razze · 2026-11-28
+- [x] R8 Sacro di Birmania in appartamento · razze · 2026-11-29
 - [ ] R9 Norvegese delle foreste: un arrampicatore in casa
 - [ ] R10 Scottish Fold in appartamento
 - [ ] R11 Sphynx in casa: caldo, pulizia e compagnia
@@ -67,11 +67,11 @@ Nuova categoria `razze` da aggiungere in config.json (nome "Razze in appartament
 - [x] 61 P Odore di gatto in casa: da dove viene e come eliminarlo · arredo-e-pulizia · kw: eliminare odore gatto casa · 2026-11-18
 - [x] 62 I Prodotti per la pulizia pericolosi per i gatti: candeggina, ammoniaca, fenoli, oli essenziali · arredo-e-pulizia · kw: candeggina gatti, detersivi sicuri gatti · 2026-11-19
 - [x] 47 A I migliori aspirapolvere per peli di gatto · arredo-e-pulizia · kw: aspirapolvere peli gatto · 2026-11-20
-- [ ] 28 P Il gatto beve poco: 8 modi per farlo bere di più · vita-quotidiana · kw: gatto beve poco (gruppo fontanelle: prima pagina con clic da Google, 18/11)
-- [ ] 69 P Fontanella per gatti: come pulirla e ogni quanto cambiare il filtro · vita-quotidiana · kw: pulire fontanella gatti, filtri fontanella gatto
-- [ ] 70 A Fontanella per gatti senza fili o a batteria: le migliori · vita-quotidiana · kw: fontanella gatti senza fili
-- [ ] 63 P Pulire i tappeti con un gatto: peli, vomito e pipì · arredo-e-pulizia · kw: pulire tappeto pipì gatto
-- [ ] 64 P Arredare una casa piccola con un gatto: 12 idee salvaspazio · arredo-e-pulizia · kw: arredare casa piccola con gatto
+- [x] 28 P Il gatto beve poco: 8 modi per farlo bere di più · vita-quotidiana · kw: gatto beve poco (gruppo fontanelle: prima pagina con clic da Google, 18/11) · 2026-11-23
+- [x] 69 P Fontanella per gatti: come pulirla e ogni quanto cambiare il filtro · vita-quotidiana · kw: pulire fontanella gatti, filtri fontanella gatto · 2026-11-24
+- [x] 70 A Fontanella per gatti senza fili o a batteria: le migliori · vita-quotidiana · kw: fontanella gatti senza fili · 2026-11-25
+- [x] 63 P Pulire i tappeti con un gatto: peli, vomito e pipì · arredo-e-pulizia · kw: pulire tappeto pipì gatto · 2026-11-26
+- [x] 64 P Arredare una casa piccola con un gatto: 12 idee salvaspazio · arredo-e-pulizia · kw: arredare casa piccola con gatto · 2026-11-27
 - [ ] 65 I Casa a misura di gatto senza rinunciare al design · arredo-e-pulizia · kw: casa a misura di gatto, arredamento cat friendly
 - [ ] 50 P Tende e gatti: come salvarle · arredo-e-pulizia · kw: gatto si arrampica sulle tende
 - [ ] 18 P Il gatto non usa il tiragraffi: come convincerlo · spazio-verticale · kw: gatto non usa tiragraffi

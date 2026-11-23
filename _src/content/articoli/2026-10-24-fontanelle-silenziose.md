@@ -9,7 +9,7 @@ image_png: /assets/img/fontanelle-gatti-silenziose-migliori.png
 ---
 Una fontanella serve a una cosa: far bere di più un gatto che per natura beve poco. Funziona nella maggior parte dei casi, perché molti gatti preferiscono l'acqua che si muove a quella ferma in una ciotola. Ma una fontanella che ronza di notte finisce nello sgabuzzino dopo una settimana, e una che si pulisce male diventa un acquario di alghe. Qui confrontiamo sette fontanelle che si trovano in vendita in Italia, scelte per il rumore, la facilità di pulizia e il costo nel tempo, con i prezzi rilevati il 19 ottobre 2026.
 
-Perché l'acqua è il problema numero uno di un gatto d'appartamento, dove metterla e come farlo bere di più lo spieghiamo nella [guida alla vita quotidiana](/vita-quotidiana/gatto-appartamento-felice-routine/). Qui parliamo solo di fontanelle.
+Perché l'acqua è il problema numero uno di un gatto d'appartamento, dove metterla e come farlo bere di più lo spieghiamo nella [guida alla vita quotidiana](/vita-quotidiana/gatto-appartamento-felice-routine/). Qui parliamo solo di fontanelle; se il gatto beve poco anche con la fontanella, gli altri sette modi per farlo bere di più sono in [il gatto beve poco](/vita-quotidiana/gatto-beve-poco-come-farlo-bere-di-piu/).
 
 ## Cosa conta davvero in una fontanella
 
@@ -71,7 +71,7 @@ Funzionano. Il gatto beve, l'acqua gira, i filtri costano poco. Il problema è c
 
 - **Un gatto, in camera o in soggiorno, vuoi il silenzio:** PetKit Eversweet 3 Pro. In alternativa la Solo 2 se il budget è stretto.
 - **Vuoi provare spendendo poco ma bene:** Catit Pixi, con l'impegno di sciacquare la pompa ogni settimana.
-- **Nessuna presa dove vorresti l'acqua:** Petlibro Dockstream senza fili.
+- **Nessuna presa dove vorresti l'acqua:** Petlibro Dockstream senza fili, o uno degli altri modelli nel confronto delle [fontanelle a batteria](/vita-quotidiana/fontanella-gatti-senza-fili-batteria-migliori/).
 - **Due gatti, o un gatto che va monitorato:** Petlibro Dockstream 2 Smart (3 litri).
 - **Zero filtri, zero plastica:** una fontanella in ceramica.
 
@@ -79,7 +79,7 @@ Funzionano. Il gatto beve, l'acqua gira, i filtri costano poco. Il problema è c
 
 La fontanella sta a almeno un metro dal cibo, meglio in un'altra stanza, in un posto dove il gatto passa e si ferma: vicino alla finestra preferita, nel corridoio verso la camera, non in un angolo cieco della cucina. Il primo giorno lasciala accanto alla vecchia ciotola, spenta, poi accendila al flusso più basso.
 
-La routine che tiene l'acqua buona: rabbocco ogni giorno, cambio completo e sciacquo ogni due o tre giorni, smontaggio e lavaggio di tutto (pompa compresa, con uno spazzolino da denti vecchio) una volta a settimana, filtro nuovo ogni due-quattro settimane a seconda del calcare della zona. Niente detersivo profumato: acqua calda e, per il calcare, aceto bianco diluito e un risciacquo lungo.
+La routine che tiene l'acqua buona (il procedimento completo, pompa compresa, è in [come pulire la fontanella e ogni quanto cambiare il filtro](/vita-quotidiana/pulire-fontanella-gatti-filtro-ogni-quanto/)): rabbocco ogni giorno, cambio completo e sciacquo ogni due o tre giorni, smontaggio e lavaggio di tutto (pompa compresa, con uno spazzolino da denti vecchio) una volta a settimana, filtro nuovo ogni due-quattro settimane a seconda del calcare della zona. Niente detersivo profumato: acqua calda e, per il calcare, aceto bianco diluito e un risciacquo lungo.
 
 Se il gatto non la usa dopo due settimane, prova a spegnerla e lasciarla come ciotola: alcuni gatti vogliono l'acqua ferma ma larga e lontana dal cibo, e in quel caso [ciotole larghe in ceramica](https://www.amazon.it/s?k=ciotola+acqua+gatto+ceramica+larga) in due o tre punti della casa fanno lo stesso lavoro.
 

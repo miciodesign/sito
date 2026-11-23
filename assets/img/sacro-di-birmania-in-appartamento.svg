@@ -1,0 +1,57 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 700" font-family="Outfit, Arial, sans-serif">
+<rect width="1200" height="700" fill="#fbfaf7"/>
+<text x="60" y="70" font-size="34" font-weight="700" fill="#24201b">Sacro di Birmania in appartamento</text>
+<text x="60" y="104" font-size="20" fill="#6a6359">Tranquillo, affettuoso, a media altezza: mensole in vista delle persone, pelo facile, mai solo a lungo</text>
+<!-- parete con tre mensole a media altezza -->
+<g fill="#24201b">
+<rect x="90" y="500" width="180" height="12" rx="4"/>
+<rect x="300" y="430" width="180" height="12" rx="4"/>
+<rect x="510" y="360" width="220" height="12" rx="4"/>
+</g>
+<g stroke="#e7e2d9" stroke-width="3" stroke-dasharray="6 6" fill="none"><path d="M180 500 Q230 450 390 430"/><path d="M390 430 Q440 380 620 360"/></g>
+<text x="180" y="540" font-size="13" fill="#6a6359" text-anchor="middle">gradini di 35-40 cm · profondità 30 cm</text>
+<!-- quota -->
+<g stroke="#c2651d" stroke-width="3" fill="none"><path d="M860 360 V590"/><path d="M854 360 H866 M854 590 H866"/></g>
+<text x="852" y="480" font-size="14" fill="#c2651d" font-weight="600" text-anchor="end">150-170 cm</text>
+<line x1="70" y1="590" x2="850" y2="590" stroke="#e7e2d9" stroke-width="4"/>
+<!-- scrivania con persona (schematica) e cuscino -->
+<g transform="translate(560,560)"><rect x="0" y="-40" width="220" height="10" rx="3" fill="#e7e2d9"/><rect x="20" y="-30" width="8" height="60" fill="#e7e2d9"/><rect x="192" y="-30" width="8" height="60" fill="#e7e2d9"/><rect x="150" y="-52" width="60" height="12" rx="6" fill="#f7e8d9" stroke="#c2651d" stroke-width="2"/><text x="110" y="-56" font-size="12" fill="#6a6359" text-anchor="middle">un cuscino accanto a dove lavori</text></g>
+<!-- birmano seduto sulla mensola alta: colourpoint con guanti bianchi -->
+<g transform="translate(560,200)">
+<!-- coda semilunga scura -->
+<path d="M30 150 C -20 160, -30 120, -4 100" fill="none" stroke="#7a6251" stroke-width="22" stroke-linecap="round"/>
+<!-- corpo chiaro seduto -->
+<path d="M30 160 C 16 120, 30 70, 70 50 C 90 40, 120 42, 136 56 C 160 80, 164 130, 150 160 Z" fill="#efe6d8" stroke="#dccfb9" stroke-width="3"/>
+<!-- zampe anteriori con guanti bianchi -->
+<rect x="70" y="120" width="22" height="42" rx="10" fill="#7a6251"/><rect x="110" y="120" width="22" height="42" rx="10" fill="#7a6251"/>
+<rect x="70" y="148" width="22" height="14" rx="7" fill="#ffffff"/><rect x="110" y="148" width="22" height="14" rx="7" fill="#ffffff"/>
+<!-- testa -->
+<circle cx="104" cy="44" r="36" fill="#efe6d8" stroke="#dccfb9" stroke-width="3"/>
+<ellipse cx="108" cy="52" rx="22" ry="17" fill="#7a6251"/>
+<path d="M76 20 L80 -10 L100 12Z" fill="#7a6251"/><path d="M132 20 L128 -10 L108 12Z" fill="#7a6251"/>
+<circle cx="94" cy="44" r="7" fill="#7fa7d6"/><circle cx="118" cy="44" r="7" fill="#7fa7d6"/>
+</g>
+<text x="620" y="400" font-size="13" fill="#6a6359" text-anchor="middle">guarda le persone dalla mensola, non il soffitto</text>
+<!-- tiragraffi -->
+<g transform="translate(330,470)">
+<rect x="20" y="100" width="100" height="16" rx="6" fill="#24201b"/>
+<rect x="58" y="0" width="22" height="104" fill="#c2651d"/>
+<g stroke="#a3521a" stroke-width="2"><path d="M58 12H80M58 28H80M58 44H80M58 60H80M58 76H80M58 92H80"/></g>
+<text x="70" y="136" font-size="12" fill="#6a6359" text-anchor="middle">80-90 cm in sisal + tavola in cartone</text>
+</g>
+<text x="460" y="632" font-size="15" fill="#c2651d" font-weight="600" text-anchor="middle">4-6 kg · voce bassa · segue chi è in casa · solo tutto il giorno si spegne: meglio in due</text>
+<!-- scheda -->
+<g transform="translate(920,150)" font-size="16" fill="#24201b">
+<rect x="0" y="0" width="240" height="440" rx="16" fill="#ffffff" stroke="#e7e2d9" stroke-width="4"/>
+<text x="18" y="36" font-size="20" font-weight="700">La casa per lui</text>
+<text x="18" y="76"><tspan fill="#4e7a66" font-weight="700">Carattere</tspan>  equilibrato,</text><text x="18" y="98">affettuoso, poco vocale</text>
+<text x="18" y="136"><tspan fill="#4e7a66" font-weight="700">Altezza</tspan>  media: 3-4</text><text x="18" y="158">mensole fino a 150-170 cm</text>
+<text x="18" y="196"><tspan fill="#4e7a66" font-weight="700">Gioco</tspan>  1-2 × 10-15 min,</text><text x="18" y="218">riporto, puzzle a mezzogiorno</text>
+<text x="18" y="256"><tspan fill="#4e7a66" font-weight="700">Compagnia</tspan>  il punto</text><text x="18" y="278">decisivo: qualcuno in casa</text>
+<text x="18" y="316"><tspan fill="#4e7a66" font-weight="700">Pelo</tspan>  semilungo, facile:</text><text x="18" y="338">2 spazzolate a settimana</text>
+<text x="18" y="376"><tspan fill="#4e7a66" font-weight="700">Lettiera</tspan>  ≥ 50 x 40 cm,</text><text x="18" y="398">sabbia a grana media</text>
+<rect x="18" y="412" width="204" height="2" fill="#e7e2d9"/>
+<text x="18" y="432" fill="#c2651d" font-weight="600" font-size="15">Monolocale: sì, se non resta solo</text>
+</g>
+<text x="60" y="672" font-size="16" fill="#6a6359">miciodesign.it · Il gatto di chi lavora da casa, di una famiglia, o di chi ne prende due.</text>
+</svg>

@@ -83,7 +83,7 @@ Il più possibile, e comunque in un'altra zona percepita come diversa: due metri
 
 ### In un monolocale?
 
-Le stesse regole, con la lettiera di solito in bagno e la seconda in un mobile copri-lettiera nell'angolo più lontano dalla cucina. Qui la gattaiola nella porta del bagno è quasi obbligatoria.
+Le stesse regole, con la lettiera di solito in bagno e la seconda in un mobile copri-lettiera nell'angolo più lontano dalla cucina. Qui la gattaiola nella porta del bagno è quasi obbligatoria. Il resto della casa piccola, dalle mensole ai mobili a doppio uso, è in [arredare una casa piccola con un gatto](/arredo-e-pulizia/arredare-casa-piccola-con-gatto-idee-salvaspazio/).
 
 ### La lettiera in camera fa male alla salute?
 

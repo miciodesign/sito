@@ -37,5 +37,12 @@ Registro delle pagine inviate a mano con "Richiedi indicizzazione". Limite prati
 25. https://miciodesign.it/arredo-e-pulizia/aspirapolvere-peli-gatto-migliori/
 26. https://miciodesign.it/razze/persiano-in-casa/
 27. https://miciodesign.it/razze/ragdoll-in-appartamento/
+28. https://miciodesign.it/vita-quotidiana/gatto-beve-poco-come-farlo-bere-di-piu/
+29. https://miciodesign.it/vita-quotidiana/pulire-fontanella-gatti-filtro-ogni-quanto/
+30. https://miciodesign.it/vita-quotidiana/fontanella-gatti-senza-fili-batteria-migliori/
+31. https://miciodesign.it/arredo-e-pulizia/pulire-tappeto-pipi-gatto-peli-vomito/
+32. https://miciodesign.it/arredo-e-pulizia/arredare-casa-piccola-con-gatto-idee-salvaspazio/
+33. https://miciodesign.it/razze/bengala-in-casa/
+34. https://miciodesign.it/razze/sacro-di-birmania-in-appartamento/
 
 Dopo ogni lunedì aggiungere qui gli articoli nuovi.

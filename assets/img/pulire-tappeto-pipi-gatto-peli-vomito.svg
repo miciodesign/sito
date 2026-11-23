@@ -1,0 +1,82 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 700" font-family="Outfit, Arial, sans-serif">
+<rect width="1200" height="700" fill="#fbfaf7"/>
+<text x="60" y="70" font-size="34" font-weight="700" fill="#24201b">Pulire il tappeto con un gatto: pipì, vomito, peli</text>
+<text x="60" y="104" font-size="20" fill="#6a6359">L'urina attraversa tre strati: si tratta il pelo, il retro e il pavimento, con gli enzimi, non con il sapone</text>
+<!-- sezione tappeto -->
+<g transform="translate(60,140)">
+<rect x="0" y="0" width="620" height="300" rx="14" fill="#ffffff" stroke="#e7e2d9" stroke-width="3"/>
+<text x="24" y="40" font-size="18" font-weight="700" fill="#24201b">Sezione: dove va a finire la pipì</text>
+<!-- pelo -->
+<rect x="60" y="100" width="420" height="50" fill="#f3efe8"/>
+<g stroke="#6a6359" stroke-width="2"><path d="M70 150 V104 M84 150 V106 M98 150 V104 M112 150 V106 M126 150 V104 M140 150 V106 M154 150 V104 M168 150 V106 M182 150 V104 M196 150 V106 M210 150 V104 M224 150 V106 M238 150 V104 M252 150 V106 M266 150 V104 M280 150 V106 M294 150 V104 M308 150 V106 M322 150 V104 M336 150 V106 M350 150 V104 M364 150 V106 M378 150 V104 M392 150 V106 M406 150 V104 M420 150 V106 M434 150 V104 M448 150 V106 M462 150 V104 M474 150 V106"/></g>
+<!-- supporto -->
+<rect x="60" y="150" width="420" height="22" fill="#e7e2d9"/>
+<!-- tappetino antiscivolo -->
+<rect x="60" y="172" width="420" height="10" fill="#d8d2c8"/>
+<!-- pavimento -->
+<rect x="40" y="182" width="460" height="18" fill="#24201b"/>
+<!-- macchia urina che attraversa -->
+<path d="M230 100 Q270 100 290 100 Q300 150 310 182 Q270 200 230 182 Q240 150 230 100 Z" fill="#f2c94c" fill-opacity="0.55"/>
+<circle cx="270" cy="92" r="16" fill="#f2c94c" fill-opacity="0.8"/>
+<!-- etichette strati -->
+<text x="500" y="128" font-size="13" fill="#6a6359">pelo: quello che vedi</text>
+<text x="500" y="165" font-size="13" fill="#6a6359">supporto: qui resta</text>
+<text x="510" y="200" font-size="13" fill="#24201b" font-weight="600">pavimento: si lava</text>
+<text x="500" y="181" font-size="11" fill="#6a6359">antiscivolo: si butta</text>
+<!-- frecce enzimi sopra e sotto -->
+<g stroke="#4e7a66" stroke-width="4" fill="none"><path d="M270 60 V86"/><path d="M262 78 L270 88 L278 78"/></g>
+<text x="290" y="68" font-size="13" fill="#4e7a66" font-weight="600">enzimatico sopra…</text>
+<g stroke="#4e7a66" stroke-width="4" fill="none"><path d="M270 240 V212"/><path d="M262 222 L270 212 L278 222"/></g>
+<text x="290" y="246" font-size="13" fill="#4e7a66" font-weight="600">…e sotto, sollevando il tappeto</text>
+<text x="24" y="282" font-size="13" fill="#a53a2a" font-weight="600">Mai: acqua calda, vapore prima degli enzimi, candeggina, ammoniaca, phon</text>
+</g>
+<!-- tre routine -->
+<g transform="translate(60,460)">
+<rect x="0" y="0" width="195" height="140" rx="12" fill="#ffffff" stroke="#e7e2d9" stroke-width="3"/>
+<text x="16" y="30" font-size="16" font-weight="700" fill="#c2651d">Pipì</text>
+<text x="16" y="56" font-size="13" fill="#24201b">tampona, acqua fredda,</text>
+<text x="16" y="74" font-size="13" fill="#24201b">enzimatico su due lati,</text>
+<text x="16" y="92" font-size="13" fill="#24201b">ore sotto un panno umido,</text>
+<text x="16" y="110" font-size="13" fill="#24201b">aria, lampada UV, bicarbonato</text>
+<text x="16" y="130" font-size="12" fill="#6a6359">e la causa: lettiera, salute, stress</text>
+</g>
+<g transform="translate(272,460)">
+<rect x="0" y="0" width="195" height="140" rx="12" fill="#ffffff" stroke="#e7e2d9" stroke-width="3"/>
+<text x="16" y="30" font-size="16" font-weight="700" fill="#4e7a66">Vomito</text>
+<text x="16" y="56" font-size="13" fill="#24201b">subito: cucchiaio,</text>
+<text x="16" y="74" font-size="13" fill="#24201b">acqua fredda, aceto 1:1</text>
+<text x="16" y="92" font-size="13" fill="#24201b">o enzimatico, bicarbonato</text>
+<text x="16" y="110" font-size="13" fill="#24201b">giallo secco: enzimatico 1 h</text>
+<text x="16" y="130" font-size="12" fill="#6a6359">spesso? chiediti perché</text>
+</g>
+<g transform="translate(484,460)">
+<rect x="0" y="0" width="196" height="140" rx="12" fill="#ffffff" stroke="#e7e2d9" stroke-width="3"/>
+<text x="16" y="30" font-size="16" font-weight="700" fill="#24201b">Peli</text>
+<text x="16" y="56" font-size="13" fill="#24201b">spazzola in gomma,</text>
+<text x="16" y="74" font-size="13" fill="#24201b">poi aspira contro pelo</text>
+<text x="16" y="92" font-size="13" fill="#24201b">2 volte a settimana</text>
+<text x="16" y="110" font-size="13" fill="#24201b">bicarbonato ogni mese</text>
+<text x="16" y="130" font-size="12" fill="#6a6359">e spazzola il gatto</text>
+</g>
+<!-- colonna destra: tappeti sì/no -->
+<g transform="translate(720,140)" font-size="15" fill="#24201b">
+<rect x="0" y="0" width="420" height="460" rx="16" fill="#ffffff" stroke="#e7e2d9" stroke-width="4"/>
+<text x="20" y="38" font-size="20" font-weight="700">Quale tappeto con un gatto</text>
+<text x="20" y="80" font-size="16" font-weight="700" fill="#4e7a66">Sì</text>
+<text x="20" y="106">sintetico a pelo corto, trama fitta</text>
+<text x="20" y="130">lavabile in lavatrice (fino a 2 x 3 m)</text>
+<text x="20" y="154">cotone piatto: kilim, dhurrie</text>
+<text x="20" y="178">lana a pelo corto e fitta</text>
+<text x="20" y="202">mélange o motivo piccolo nel tono del pelo</text>
+<text x="20" y="226">antiscivolo sottile ed economico sotto</text>
+<text x="20" y="270" font-size="16" font-weight="700" fill="#a53a2a">No</text>
+<text x="20" y="296">shaggy a pelo lungo</text>
+<text x="20" y="320">juta, sisal, cocco (sono tiragraffi)</text>
+<text x="20" y="344">retro in lattice gommato</text>
+<text x="20" y="368">tinta unita molto chiara o molto scura</text>
+<rect x="20" y="392" width="380" height="2" fill="#e7e2d9"/>
+<text x="20" y="420" fill="#c2651d" font-weight="600" font-size="14">Impregnato fino al supporto da anni?</text>
+<text x="20" y="440" fill="#c2651d" font-weight="600" font-size="14">Sostituirlo costa meno di tre lavaggi.</text>
+</g>
+<text x="60" y="672" font-size="16" fill="#6a6359">miciodesign.it · Una lampada UV a luci spente trova le macchie che il naso del gatto conosce già.</text>
+</svg>

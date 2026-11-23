@@ -9,7 +9,7 @@ image_png: /assets/img/ragdoll-in-appartamento.png
 ---
 Il Ragdoll in appartamento non è una scelta, è la regola: è una delle poche razze per cui gli allevatori e le associazioni di razza chiedono esplicitamente che il gatto viva solo in casa, perché il suo carattere docile e la scarsa diffidenza verso persone, cani e auto lo rendono inadatto a stare fuori. Dentro, è un gatto che sembra progettato per un divano: grande, morbido, silenzioso, che si abbandona in braccio (da qui il nome, "bambola di pezza") e segue le persone da una stanza all'altra senza mai pretendere. Ha però due caratteristiche che chi lo sceglie per la calma sottovaluta: è un gatto grande, fino a 8-9 chili nei maschi, che ha bisogno di strutture e lettiere in proporzione, e ha bisogno di compagnia più di quanto la sua placidità lasci pensare. Questa scheda dice come vive un Ragdoll in casa e cosa gli serve: carattere, spazio verticale, gioco e compagnia, pelo, monolocale sì o no, con cosa attrezzare la casa. Niente salute né prezzi dei cuccioli.
 
-Il termine di paragone è il [gatto europeo](/razze/gatto-europeo-soriano-in-casa/); per la taglia, il confronto naturale è il [Maine Coon](/razze/maine-coon-in-appartamento/), che è più attivo e più arrampicatore.
+Il termine di paragone è il [gatto europeo](/razze/gatto-europeo-soriano-in-casa/); per la taglia, il confronto naturale è il [Maine Coon](/razze/maine-coon-in-appartamento/), che è più attivo e più arrampicatore; per il mantello, il [Sacro di Birmania](/razze/sacro-di-birmania-in-appartamento/), più piccolo e più vivace.
 
 ## Carattere in casa
 

@@ -29,6 +29,8 @@ Una cosa che non va fatta: punire il gatto che graffia il divano. Graffia per se
 
 ## Il resto dell'arredo: cosa scegliere quando si compra
 
+Se la casa è un monolocale o un bilocale, le scelte di arredo sono anche scelte di spazio: le dodici idee che usano pareti, finestre e mobili a doppio uso sono in [arredare una casa piccola con un gatto](/arredo-e-pulizia/arredare-casa-piccola-con-gatto-idee-salvaspazio/).
+
 - **Tende**: tessuti pesanti e lisci, bastoni robusti fissati bene; le tende leggere e lunghe fino a terra sono una scala. Le tende a pacchetto o le veneziane in legno risolvono alla radice.
 - **Tappeti**: pelo corto, trama fitta, lavabili (ce ne sono di ottimi in materiali sintetici lavabili in lavatrice). Niente tappeti a pelo lungo o ad anelli.
 - **Letto**: copriletto in microfibra o cotone fitto, lavabile a 60 gradi, sopra il piumino. Il gatto dormirà lì comunque.
@@ -40,7 +42,7 @@ Una cosa che non va fatta: punire il gatto che graffia il divano. Graffia per se
 
 ## Peli: gli strumenti che funzionano
 
-I peli non si eliminano, si gestiscono. Tre livelli (la procedura dettagliata per divano, vestiti e lenzuola è in [come togliere i peli di gatto](/arredo-e-pulizia/togliere-peli-gatto-divano-vestiti-lenzuola/)).
+I peli non si eliminano, si gestiscono. Tre livelli (la procedura dettagliata per divano, vestiti e lenzuola è in [come togliere i peli di gatto](/arredo-e-pulizia/togliere-peli-gatto-divano-vestiti-lenzuola/), quella per i tappeti in [pulire i tappeti con un gatto](/arredo-e-pulizia/pulire-tappeto-pipi-gatto-peli-vomito/)).
 
 **Alla fonte.** Spazzolare il gatto due o tre volte a settimana (ogni giorno nei cambi di stagione, primavera e autunno) toglie i peli prima che finiscano sul divano. Per i gatti a pelo corto va bene un guanto in silicone o una spazzola in gomma; per i semilunghi e i lunghi un pettine a denti fini più un cardatore morbido. Gli strumenti "deshedding" con lama tolgono moltissimo pelo ma vanno usati con delicatezza e non ogni giorno. [Spazzole per gatti](https://www.amazon.it/s?k=spazzola+gatti+pelo+corto+guanto) · [Pettini e cardatori per pelo lungo](https://www.amazon.it/s?k=cardatore+gatti+pelo+lungo).
 

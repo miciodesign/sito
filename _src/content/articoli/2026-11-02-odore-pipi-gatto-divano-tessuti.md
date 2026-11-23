@@ -29,7 +29,7 @@ I detergenti enzimatici contengono enzimi (proteasi, ureasi, lipasi) e, in molti
 6. **Ripeti se serve.** Sulle macchie vecchie di solito servono due o tre trattamenti. La prova finale è a divano asciutto, con il naso vicino al tessuto e, se ce l'hai, con la lampada UV.
 7. **Lava le fodere in lavatrice** con un additivo enzimatico nel cestello, a 30-40 gradi, senza ammorbidente (copre gli odori ma non li toglie). Un ciclo di risciacquo in più non guasta.
 
-Sul materasso la sequenza è la stessa, con una differenza: va trattato in piedi, appoggiato a una parete, per non far scendere l'urina ancora più dentro (la procedura completa è nell'articolo [pipì di gatto sul materasso](/arredo-e-pulizia/pipi-gatto-materasso-togliere-macchia-odore/)). Sui tappeti è importante trattare anche il retro e il pavimento sotto, perché l'urina passa.
+Sul materasso la sequenza è la stessa, con una differenza: va trattato in piedi, appoggiato a una parete, per non far scendere l'urina ancora più dentro (la procedura completa è nell'articolo [pipì di gatto sul materasso](/arredo-e-pulizia/pipi-gatto-materasso-togliere-macchia-odore/)). Sui tappeti è importante trattare anche il retro e il pavimento sotto, perché l'urina passa: il procedimento per i tappeti, con il vomito e i peli, è in [pulire i tappeti con un gatto](/arredo-e-pulizia/pulire-tappeto-pipi-gatto-peli-vomito/).
 
 ## I detergenti enzimatici a confronto
 
