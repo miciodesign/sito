@@ -29,6 +29,17 @@ I detergenti enzimatici contengono enzimi (proteasi, ureasi, lipasi) e, in molti
 6. **Ripeti se serve.** Sulle macchie vecchie di solito servono due o tre trattamenti. La prova finale è a divano asciutto, con il naso vicino al tessuto e, se ce l'hai, con la lampada UV.
 7. **Lava le fodere in lavatrice** con un additivo enzimatico nel cestello, a 30-40 gradi, senza ammorbidente (copre gli odori ma non li toglie). Un ciclo di risciacquo in più non guasta.
 
+## Come togliere l'odore di pipì da un divano non sfoderabile
+
+Su un divano con le fodere fisse l'urina scende nell'imbottitura e lì non arriva né la lavatrice né uno spruzzino. Il procedimento è quello dei passi qui sopra, con quattro accorgimenti.
+
+1. **Versa, non spruzzare.** Usa un flacone con beccuccio o versa il detergente enzimatico direttamente sul punto, allargandoti di 5-10 centimetri oltre il bordo della macchia: sotto, l'urina si è sparsa più che in superficie.
+2. **Fallo scendere in profondità.** Premi il cuscino con il palmo, più volte, perché il prodotto arrivi nella schiuma. Per una macchia grande o vecchia c'è chi usa una siringa senza ago per iniettarlo nell'imbottitura: funziona, purché poi si asciughi bene.
+3. **Tienilo umido per ore.** Copri con pellicola o un sacchetto di plastica e lascia agire da una notte a 24 ore. È qui che si vince: gli enzimi lavorano solo finché c'è umidità.
+4. **Estrai, poi asciuga all'aria.** Scopri, tampona a lungo con asciugamani asciutti premendo forte; meglio ancora con un pulitore a iniezione-estrazione o un aspiraliquidi, che tira fuori dall'imbottitura il liquido che a mano resta dentro. Poi 24-48 ore di aria, con la finestra aperta o un ventilatore, mai phon o termosifone.
+
+Se dopo due o tre trattamenti l'odore resta, l'urina ha raggiunto la struttura in legno o la schiuma è satura: a quel punto conviene un servizio di lavaggio professionale a domicilio, o sostituire l'imbottitura di quel cuscino, che spesso costa meno di quanto si pensi.
+
 Sul materasso la sequenza è la stessa, con una differenza: va trattato in piedi, appoggiato a una parete, per non far scendere l'urina ancora più dentro (la procedura completa è nell'articolo [pipì di gatto sul materasso](/arredo-e-pulizia/pipi-gatto-materasso-togliere-macchia-odore/)). Sui tappeti è importante trattare anche il retro e il pavimento sotto, perché l'urina passa: il procedimento per i tappeti, con il vomito e i peli, è in [pulire i tappeti con un gatto](/arredo-e-pulizia/pulire-tappeto-pipi-gatto-peli-vomito/).
 
 ## I detergenti enzimatici a confronto
@@ -90,6 +101,10 @@ Se l'odore c'è ma non trovi la macchia, sì: le macchie vecchie di urina brilla
 ### Come tolgo l'odore dal pavimento o dalle fughe?
 
 Le fughe e il parquet assorbono. Stesso prodotto enzimatico, versato, coperto con un panno umido per qualche ora, poi asciugato. Sul parquet non trattato l'urina può aver scurito il legno: in quel caso l'odore si toglie, la macchia richiede una levigatura.
+
+### Come tolgo l'odore di pipì dal divano se non è sfoderabile?
+
+Versa il detergente enzimatico sul punto, abbondante e oltre il bordo della macchia, premi perché scenda nell'imbottitura, copri con pellicola e lascia agire da una notte a 24 ore. Poi tampona a lungo e lascia asciugare all'aria. I passi completi sono nella sezione sul divano non sfoderabile, qui sopra.
 
 ### Perché il gatto fa pipì proprio sul divano e sul letto?
 
