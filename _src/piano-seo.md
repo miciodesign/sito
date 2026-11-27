@@ -59,6 +59,7 @@ Restano nell'ordine della coda in `piano-editoriale.md`. Già coperti: dove mett
 | 07/11/2026 | 33 | 5 | 5 | 15 | 12 |
 | 11/11/2026 | ~110 (somma per pagina) | 5 | 6 | 15 | n.d. | Più impressioni: guida lettiera 21, balcone 20, percorsi verticali 13, pipì divano 12 |
 | 18/11/2026 | ~250 (somma pagine, ultimi 28 gg) | 6 | n.d. | 15+ | n.d. | Primi clic da ricerca su articolo con prodotti: fontanelle 38 impr. / 2 clic. Lettiera 57, pipì divano 48, percorsi 41, balcone 38 |
+| 27/11/2026 | ~430 (somma pagine, 3 mesi) | ~11 | 25 | 15 | n.d. | Pipì divano 117 impr./1 clic; fontanelle 61/3; tiragraffi 57/1; lettiera 61; balcone 45; percorsi 43. Query top: vasistas 13, odore pipì divano 7, pulitore tessuti 6, pipì divano non sfoderabile 3 (nuova) |
 
 Obiettivo: 33 → 70 → 150 → 300 impressioni. Query reali al 07/11: pulitore tessuti gatti, finestre vasistas gatti, miglior detergente enzimatico urina gatto, pulire pipì gatto divano, miccio design.
 
@@ -71,4 +72,5 @@ Obiettivo: 33 → 70 → 150 → 300 impressioni. Query reali al 07/11: pulitore
 - 16/11/2026: pubblicati zanzariere a prova di gatto e protezioni vasistas (gruppo sicurezza finestre, dalla query reale), poi odore in casa, prodotti pericolosi e aspirapolvere (gruppo divano e pulizia), con link incrociati da pilastri, vasistas, pipì divano e peli. Razze: Persiano e Ragdoll.
 - 18/11/2026: fontanelle prima pagina con clic → in testa 'gatto beve poco', pulizia fontanella e filtri, fontanelle senza fili.
 - 23/11/2026: pubblicato il gruppo fontanelle (gatto beve poco, pulizia e filtri, fontanelle a batteria) con link incrociati dal pilastro vita quotidiana e dal confronto fontanelle silenziose; poi tappeti e casa piccola (gruppi divano/pulizia e arredo cat-friendly) con link da pilastro arredo, pipì divano, peli e lettiera bilocale. Razze: Bengala e Sacro di Birmania.
+- 27/11/2026: query in crescita sul gruppo pipì/divano (7 varianti): aggiunta all'articolo la sezione 'divano non sfoderabile' + FAQ, senza cambiare titolo né URL.
 - Prossima revisione: con gli screenshot di Search Console (Query e Pagine, ultimi 28 giorni).
