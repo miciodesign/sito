@@ -9,7 +9,7 @@ image_png: /assets/img/britannico-pelo-corto-in-appartamento.png
 ---
 Il Britannico a pelo corto, o British Shorthair, è il gatto che tutti immaginano quando pensano a un gatto da appartamento: rotondo, tranquillo, silenzioso, felice di stare sul divano, poco interessato a salire sui mobili alti e a distruggere le tende. È tutto vero, ed è proprio questo il suo problema: un gatto così facile, in una casa piccola, rischia di passare la vita fra la ciotola e il cuscino, e il Britannico ingrassa con una facilità che poche razze hanno. La scheda che segue dice come vive davvero in appartamento, quanto spazio verticale usa, quanto bisogna farlo giocare anche se non lo chiede, come si gestisce il suo pelo fittissimo e con cosa attrezzare la casa. Niente salute e niente prezzi, come in tutte le schede di questa sezione.
 
-Il termine di paragone è il [gatto europeo](/razze/gatto-europeo-soriano-in-casa/), il gatto comune: il Britannico è, per molti versi, un europeo più calmo, più pesante e più indipendente.
+Il termine di paragone è il [gatto europeo](/razze/gatto-europeo-soriano-in-casa/), il gatto comune: il Britannico è, per molti versi, un europeo più calmo, più pesante e più indipendente. Il suo parente più stretto per carattere è lo [Scottish Fold](/razze/scottish-fold-in-appartamento/), che vive la casa allo stesso modo.
 
 ## Carattere in casa
 

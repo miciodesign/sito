@@ -29,6 +29,13 @@ Prossimo giro:
 14. https://miciodesign.it/arredo-e-pulizia/pulire-tappeto-pipi-gatto-peli-vomito/
 15. https://miciodesign.it/arredo-e-pulizia/arredare-casa-piccola-con-gatto-idee-salvaspazio/
 
+Aggiunti il 30/11:
+16. https://miciodesign.it/arredo-e-pulizia/casa-a-misura-di-gatto-senza-rinunciare-al-design/
+17. https://miciodesign.it/arredo-e-pulizia/gatto-si-arrampica-sulle-tende-come-salvarle/
+18. https://miciodesign.it/spazio-verticale/gatto-non-usa-tiragraffi-come-convincerlo/
+19. https://miciodesign.it/arredo-e-pulizia/robot-aspirapolvere-peli-gatto-quali-funzionano/
+20. https://miciodesign.it/vita-quotidiana/giochi-intelligenti-puzzle-alimentari-gatti-migliori/
+
 Il resto (pagine più vecchie e schede razze) lo trova Google dalla sitemap: non serve inviarle a mano.
 
 Dopo ogni lunedì il compito automatico aggiunge qui gli articoli nuovi.

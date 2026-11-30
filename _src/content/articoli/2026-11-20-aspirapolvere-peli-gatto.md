@@ -38,7 +38,7 @@ Prezzi indicativi rilevati il 20 novembre 2026 sui principali negozi online ital
 | [**Bosch Unlimited 10 ProAnimal**](https://www.amazon.it/s?k=bosch+unlimited+10+proanimal) | Scopa senza filo | Sì: spazzola ProAnimal con pettine e mini turbospazzola | Filtro HEPA lavabile | 60 min / 2,8 kg | 400-480 € | Fra i migliori nei test indipendenti, batterie intercambiabili con gli utensili Bosch; alternativa europea al Dyson |
 | [**Miele Guard M1 Cat & Dog**](https://www.amazon.it/s?k=miele+cat+dog+aspirapolvere) (Flex o PowerLine) | Traino con sacchetto | Sì: turbospazzola a pavimento e mini turbospazzola | Filtro ai carboni attivi contro gli odori, sacchetto HyClean chiuso | Filo, 10-11 m di raggio / 8 kg | 250-320 € | Il traino per chi ha tappeti, allergie o una casa grande: il filtro ai carboni toglie anche l'odore del pelo, e il sacchetto chiuso non fa uscire niente |
 
-Due menzioni fuori tabella. Il [Dreame R20](https://www.amazon.it/s?k=dreame+r20) (150-180 euro) è la scopa economica più convincente per un monolocale con un gatto, con una buona autonomia ma una mini turbospazzola semplice. Il [Philips 8000 Series senza sacco](https://www.amazon.it/s?k=philips+8000+series+aspirapolvere+traino) (260-300 euro) è il traino senza sacchetto premiato da Altroconsumo, per chi non vuole comprare sacchetti. Nessun robot in questa tabella: i robot aiutano con il pelo a terra tutti i giorni ma non sostituiscono la mini turbospazzola sul divano, e ne parleremo a parte.
+Due menzioni fuori tabella. Il [Dreame R20](https://www.amazon.it/s?k=dreame+r20) (150-180 euro) è la scopa economica più convincente per un monolocale con un gatto, con una buona autonomia ma una mini turbospazzola semplice. Il [Philips 8000 Series senza sacco](https://www.amazon.it/s?k=philips+8000+series+aspirapolvere+traino) (260-300 euro) è il traino senza sacchetto premiato da Altroconsumo, per chi non vuole comprare sacchetti. Nessun robot in questa tabella: i robot aiutano con il pelo a terra tutti i giorni ma non sostituiscono la mini turbospazzola sul divano: quali funzionano con un gatto in casa è in [robot aspirapolvere e gatti](/arredo-e-pulizia/robot-aspirapolvere-peli-gatto-quali-funzionano/).
 
 ## Il consiglio
 
@@ -68,7 +68,7 @@ Senza filo per un appartamento fino a 90-100 metri quadri con pavimenti lisci: s
 
 ### Il robot aspirapolvere basta per i peli di gatto?
 
-Per il pelo a terra sì, se passa ogni giorno e ha un rullo antigroviglio. Non pulisce divani, cucce e battiscopa, dove il pelo si accumula di più: serve comunque una scopa o un traino con mini turbospazzola.
+Per il pelo a terra sì, se passa ogni giorno e ha un rullo antigroviglio. Non pulisce divani, cucce e battiscopa, dove il pelo si accumula di più: serve comunque una scopa o un traino con mini turbospazzola. I modelli adatti a una casa con un gatto sono in [robot aspirapolvere e gatti: quali funzionano](/arredo-e-pulizia/robot-aspirapolvere-peli-gatto-quali-funzionano/).
 
 ### Quanto deve essere potente?
 

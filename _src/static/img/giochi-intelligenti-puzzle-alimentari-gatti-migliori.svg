@@ -1,0 +1,90 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 700" font-family="Outfit, Arial, sans-serif">
+<rect width="1200" height="700" fill="#fbfaf7"/>
+<text x="60" y="70" font-size="34" font-weight="700" fill="#24201b">Puzzle alimentari per gatti</text>
+<text x="60" y="104" font-size="20" fill="#6a6359">Dal più facile al più difficile: si parte pieno e aperto, si stringe quando lo svuota in pochi minuti</text>
+<!-- freccia difficoltà -->
+<g stroke="#c2651d" stroke-width="4" fill="none"><path d="M160 610 H800"/><path d="M786 600 L800 610 L786 620"/></g>
+<text x="90" y="615" font-size="15" fill="#c2651d" font-weight="600">FACILE</text>
+<text x="900" y="615" font-size="15" fill="#c2651d" font-weight="600" text-anchor="end">DIFFICILE</text>
+<line x1="60" y1="520" x2="900" y2="520" stroke="#e7e2d9" stroke-width="4"/>
+<!-- 1 pallina -->
+<g transform="translate(150,440)">
+<circle cx="0" cy="40" r="40" fill="#ffffff" stroke="#24201b" stroke-width="5"/>
+<circle cx="-14" cy="28" r="6" fill="#24201b"/><circle cx="14" cy="28" r="6" fill="#24201b"/><circle cx="0" cy="54" r="6" fill="#24201b"/>
+<g fill="#c2651d"><circle cx="58" cy="76" r="4"/><circle cx="72" cy="70" r="4"/></g>
+<text x="0" y="110" font-size="15" fill="#24201b" font-weight="600" text-anchor="middle">pallina</text>
+<text x="0" y="130" font-size="13" fill="#6a6359" text-anchor="middle">SlimCat · 8-12 €</text>
+</g>
+<!-- 2 tavola -->
+<g transform="translate(340,440)">
+<rect x="-60" y="20" width="120" height="60" rx="10" fill="#ffffff" stroke="#24201b" stroke-width="5"/>
+<circle cx="-35" cy="40" r="10" fill="#e7e2d9"/><circle cx="-5" cy="40" r="10" fill="#e7e2d9"/><circle cx="25" cy="40" r="10" fill="#e7e2d9"/>
+<rect x="-45" y="58" width="80" height="10" rx="5" fill="#e7e2d9"/>
+<g fill="#c2651d"><circle cx="-35" cy="40" r="4"/><circle cx="25" cy="40" r="4"/></g>
+<text x="0" y="110" font-size="15" fill="#24201b" font-weight="600" text-anchor="middle">tavola</text>
+<text x="0" y="130" font-size="13" fill="#6a6359" text-anchor="middle">Fun Board · 14-20 €</text>
+</g>
+<!-- 3 torre -->
+<g transform="translate(520,440)">
+<path d="M-50 80 L-40 0 L40 0 L50 80 Z" fill="#ffffff" stroke="#24201b" stroke-width="5"/>
+<line x1="-44" y1="28" x2="44" y2="28" stroke="#24201b" stroke-width="3"/><line x1="-47" y1="54" x2="47" y2="54" stroke="#24201b" stroke-width="3"/>
+<g fill="#c2651d"><circle cx="-12" cy="14" r="4"/><circle cx="10" cy="40" r="4"/><circle cx="-6" cy="68" r="4"/><circle cx="20" cy="68" r="4"/></g>
+<text x="0" y="110" font-size="15" fill="#24201b" font-weight="600" text-anchor="middle">torre</text>
+<text x="0" y="130" font-size="13" fill="#6a6359" text-anchor="middle">Food Tree · 25-30 €</text>
+</g>
+<!-- 4 cursori -->
+<g transform="translate(700,440)">
+<rect x="-60" y="20" width="120" height="60" rx="10" fill="#ffffff" stroke="#24201b" stroke-width="5"/>
+<rect x="-48" y="32" width="50" height="14" rx="7" fill="#e7e2d9"/><rect x="-48" y="32" width="22" height="14" rx="7" fill="#24201b"/>
+<rect x="8" y="32" width="42" height="14" rx="7" fill="#e7e2d9"/><rect x="28" y="32" width="22" height="14" rx="7" fill="#24201b"/>
+<circle cx="-30" cy="64" r="8" fill="#24201b"/><circle cx="0" cy="64" r="8" fill="#e7e2d9"/><circle cx="30" cy="64" r="8" fill="#24201b"/>
+<circle cx="0" cy="64" r="3" fill="#c2651d"/>
+<text x="0" y="110" font-size="15" fill="#24201b" font-weight="600" text-anchor="middle">cursori e coperchi</text>
+<text x="0" y="130" font-size="13" fill="#6a6359" text-anchor="middle">Buggin' Out · 20-28 €</text>
+</g>
+<!-- 5 topolino -->
+<g transform="translate(845,440)">
+<ellipse cx="0" cy="55" rx="34" ry="22" fill="#ffffff" stroke="#24201b" stroke-width="5"/>
+<circle cx="-30" cy="42" r="8" fill="#ffffff" stroke="#24201b" stroke-width="4"/><circle cx="-18" cy="36" r="8" fill="#ffffff" stroke="#24201b" stroke-width="4"/>
+<path d="M34 55 C 60 50, 66 70, 56 84" fill="none" stroke="#24201b" stroke-width="4" stroke-linecap="round"/>
+<circle cx="-34" cy="56" r="2.5" fill="#24201b"/>
+<g fill="#c2651d"><circle cx="-4" cy="55" r="4"/><circle cx="10" cy="55" r="4"/></g>
+<text x="0" y="110" font-size="15" fill="#24201b" font-weight="600" text-anchor="middle">da nascondere</text>
+<text x="0" y="130" font-size="13" fill="#6a6359" text-anchor="middle">Doc &amp; Phoebe's · 30-40 €</text>
+</g>
+<!-- gatto che gioca con la tavola -->
+<g transform="translate(250,290)" fill="#c2651d">
+<ellipse cx="60" cy="90" rx="50" ry="30"/>
+<circle cx="110" cy="70" r="24"/>
+<path d="M96 54 L94 30 L110 50 Z"/><path d="M124 54 L126 30 L110 50 Z"/>
+<circle cx="104" cy="70" r="3" fill="#fbfaf7"/><circle cx="118" cy="70" r="3" fill="#fbfaf7"/>
+<rect x="100" y="95" width="12" height="55" rx="6" transform="rotate(-25 100 95)"/>
+<path d="M12 95 C -20 90, -22 60, 0 50" fill="none" stroke="#c2651d" stroke-width="9" stroke-linecap="round"/>
+</g>
+<text x="330" y="330" font-size="14" fill="#6a6359">10-20 minuti per pasto = livello giusto</text>
+<!-- timeline settimane -->
+<g transform="translate(560,170)" font-size="14" fill="#24201b">
+<rect x="0" y="0" width="320" height="140" rx="12" fill="#ffffff" stroke="#e7e2d9" stroke-width="4"/>
+<text x="16" y="30" font-size="17" font-weight="700">Come iniziare</text>
+<text x="16" y="60"><tspan fill="#4e7a66" font-weight="700">Giorno 1</tspan>  fori al massimo, pieno, crocchette già fuori</text>
+<text x="16" y="86"><tspan fill="#4e7a66" font-weight="700">Settimana 1-2</tspan>  stringi i fori, meno cibo, più lontano</text>
+<text x="16" y="112"><tspan fill="#4e7a66" font-weight="700">Settimana 3</tspan>  tutto il pasto in 3-4 puzzle sparsi</text>
+</g>
+<!-- scheda -->
+<g transform="translate(940,150)" font-size="15" fill="#24201b">
+<rect x="0" y="0" width="220" height="440" rx="16" fill="#ffffff" stroke="#e7e2d9" stroke-width="4"/>
+<text x="18" y="34" font-size="19" font-weight="700">A cosa servono</text>
+<text x="18" y="70"><tspan fill="#4e7a66" font-weight="700">Rallentano</tspan> il pasto:</text><text x="18" y="90">meno vomito di crocchette</text>
+<text x="18" y="124"><tspan fill="#4e7a66" font-weight="700">Occupano</tspan> il tempo</text><text x="18" y="144">di un gatto solo in casa</text>
+<text x="18" y="178"><tspan fill="#4e7a66" font-weight="700">Muovono</tspan> un gatto</text><text x="18" y="198">che ingrassa sul divano</text>
+<rect x="18" y="222" width="184" height="2" fill="#e7e2d9"/>
+<text x="18" y="252" font-weight="700" font-size="17">Per iniziare</text>
+<text x="18" y="280">tavola + pallina, 25 €</text>
+<text x="18" y="304">umido: lick mat, 8-12 €</text>
+<text x="18" y="328">anziano: tavola, no palline</text>
+<text x="18" y="352">due gatti: uno a testa + 1</text>
+<rect x="18" y="376" width="184" height="2" fill="#e7e2d9"/>
+<text x="18" y="404" fill="#c2651d" font-weight="600">Non sostituiscono</text><text x="18" y="424" fill="#c2651d" font-weight="600">la bacchetta</text>
+</g>
+<text x="60" y="672" font-size="16" fill="#6a6359">miciodesign.it · Prezzi indicativi al 30 novembre 2026. Un rotolo di carta igienica vuoto è il puzzle numero zero.</text>
+</svg>

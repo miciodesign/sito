@@ -32,8 +32,8 @@ Nuova categoria `razze` da aggiungere in config.json (nome "Razze in appartament
 - [x] R6 Ragdoll in appartamento: il gatto da interno per definizione · razze · 2026-11-22
 - [x] R7 Bengala in casa: energia, altezza e arricchimento · razze · 2026-11-28
 - [x] R8 Sacro di Birmania in appartamento · razze · 2026-11-29
-- [ ] R9 Norvegese delle foreste: un arrampicatore in casa
-- [ ] R10 Scottish Fold in appartamento
+- [x] R9 Norvegese delle foreste: un arrampicatore in casa · razze · 2026-12-05
+- [x] R10 Scottish Fold in appartamento · razze · 2026-12-06
 - [ ] R11 Sphynx in casa: caldo, pulizia e compagnia
 - [ ] R12 Abissino in appartamento: il gatto che non sta mai fermo
 - [ ] R13 Certosino in casa
@@ -72,11 +72,11 @@ Nuova categoria `razze` da aggiungere in config.json (nome "Razze in appartament
 - [x] 70 A Fontanella per gatti senza fili o a batteria: le migliori · vita-quotidiana · kw: fontanella gatti senza fili · 2026-11-25
 - [x] 63 P Pulire i tappeti con un gatto: peli, vomito e pipì · arredo-e-pulizia · kw: pulire tappeto pipì gatto · 2026-11-26
 - [x] 64 P Arredare una casa piccola con un gatto: 12 idee salvaspazio · arredo-e-pulizia · kw: arredare casa piccola con gatto · 2026-11-27
-- [ ] 65 I Casa a misura di gatto senza rinunciare al design · arredo-e-pulizia · kw: casa a misura di gatto, arredamento cat friendly
-- [ ] 50 P Tende e gatti: come salvarle · arredo-e-pulizia · kw: gatto si arrampica sulle tende
-- [ ] 18 P Il gatto non usa il tiragraffi: come convincerlo · spazio-verticale · kw: gatto non usa tiragraffi
-- [ ] 48 A Robot aspirapolvere e gatti: quali funzionano · arredo-e-pulizia · kw: robot aspirapolvere peli gatto
-- [ ] 31 A Giochi intelligenti e puzzle alimentari: i migliori · vita-quotidiana
+- [x] 65 I Casa a misura di gatto senza rinunciare al design · arredo-e-pulizia · kw: casa a misura di gatto, arredamento cat friendly · 2026-11-30
+- [x] 50 P Tende e gatti: come salvarle · arredo-e-pulizia · kw: gatto si arrampica sulle tende · 2026-12-01
+- [x] 18 P Il gatto non usa il tiragraffi: come convincerlo · spazio-verticale · kw: gatto non usa tiragraffi · 2026-12-02
+- [x] 48 A Robot aspirapolvere e gatti: quali funzionano · arredo-e-pulizia · kw: robot aspirapolvere peli gatto · 2026-12-03
+- [x] 31 A Giochi intelligenti e puzzle alimentari: i migliori · vita-quotidiana · 2026-12-04
 - [ ] 13 A Mobili copri-lettiera: i migliori e come arieggiarli · lettiera
 - [ ] 17 A Alberi per gatti da soffitto: i migliori a pressione · spazio-verticale
 - [ ] 24 P Come costruire un catio sul balcone · balcone-e-finestre

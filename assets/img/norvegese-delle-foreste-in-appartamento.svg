@@ -1,0 +1,74 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 700" font-family="Outfit, Arial, sans-serif">
+<rect width="1200" height="700" fill="#fbfaf7"/>
+<text x="60" y="70" font-size="34" font-weight="700" fill="#24201b">Norvegese delle foreste in appartamento</text>
+<text x="60" y="104" font-size="20" fill="#6a6359">Un arrampicatore da 5-9 kg: palo fino al soffitto, mensole fissate per 20 kg, scende a testa in giù</text>
+<!-- soffitto e pavimento -->
+<line x1="70" y1="150" x2="900" y2="150" stroke="#e7e2d9" stroke-width="4"/>
+<line x1="70" y1="590" x2="900" y2="590" stroke="#e7e2d9" stroke-width="4"/>
+<!-- palo pavimento-soffitto in sisal -->
+<rect x="160" y="150" width="40" height="440" fill="#d9b98a" stroke="#24201b" stroke-width="3"/>
+<g stroke="#b8945f" stroke-width="2">
+<line x1="160" y1="170" x2="200" y2="170"/><line x1="160" y1="200" x2="200" y2="200"/><line x1="160" y1="230" x2="200" y2="230"/><line x1="160" y1="260" x2="200" y2="260"/><line x1="160" y1="290" x2="200" y2="290"/><line x1="160" y1="320" x2="200" y2="320"/><line x1="160" y1="350" x2="200" y2="350"/><line x1="160" y1="380" x2="200" y2="380"/><line x1="160" y1="410" x2="200" y2="410"/><line x1="160" y1="440" x2="200" y2="440"/><line x1="160" y1="470" x2="200" y2="470"/><line x1="160" y1="500" x2="200" y2="500"/><line x1="160" y1="530" x2="200" y2="530"/><line x1="160" y1="560" x2="200" y2="560"/>
+</g>
+<rect x="140" y="150" width="80" height="12" fill="#24201b"/><rect x="140" y="578" width="80" height="12" fill="#24201b"/>
+<text x="180" y="615" font-size="13" fill="#6a6359" text-anchor="middle">palo a pressione, Ø 12+ cm</text>
+<!-- gatto che scende a testa in giù lungo il palo -->
+<g transform="translate(150,250)" fill="#5a4a3a">
+<path d="M40 0 C 60 0, 70 30, 66 70 L 64 130 C 62 150, 50 160, 40 158 L 22 156 C 10 152, 6 130, 10 110 L 14 40 C 16 15, 24 0, 40 0 Z"/>
+<circle cx="38" cy="168" r="20"/>
+<path d="M22 180 L16 200 L30 186 Z"/><path d="M54 180 L60 200 L46 186 Z"/>
+<circle cx="31" cy="170" r="3" fill="#fbfaf7"/><circle cx="45" cy="170" r="3" fill="#fbfaf7"/>
+<rect x="4" y="120" width="12" height="40" rx="6" transform="rotate(20 4 120)"/><rect x="60" y="120" width="12" height="40" rx="6" transform="rotate(-20 60 120)"/>
+<path d="M44 4 C 70 -20, 95 -5, 90 30" fill="none" stroke="#5a4a3a" stroke-width="14" stroke-linecap="round"/>
+</g>
+<text x="230" y="300" font-size="13" fill="#6a6359">scende a testa in giù:</text><text x="230" y="318" font-size="13" fill="#6a6359">serve una superficie ruvida</text>
+<!-- mensole a gradini verso destra -->
+<g fill="#24201b">
+<rect x="300" y="500" width="130" height="14" rx="4"/>
+<rect x="460" y="420" width="130" height="14" rx="4"/>
+<rect x="620" y="340" width="130" height="14" rx="4"/>
+<rect x="460" y="260" width="130" height="14" rx="4"/>
+<rect x="620" y="190" width="240" height="14" rx="4"/>
+</g>
+<g stroke="#e7e2d9" stroke-width="3" stroke-dasharray="6 6" fill="none">
+<path d="M365 500 Q400 440 525 420"/><path d="M525 420 Q560 360 685 340"/><path d="M685 340 Q690 280 525 260"/><path d="M525 260 Q560 200 700 190"/>
+</g>
+<!-- cuscino in cima -->
+<rect x="640" y="176" width="100" height="14" rx="6" fill="#4e7a66"/>
+<!-- gatto sdraiato in cima -->
+<g transform="translate(730,138)" fill="#5a4a3a">
+<ellipse cx="50" cy="30" rx="42" ry="14"/>
+<circle cx="12" cy="20" r="14"/>
+<path d="M2 12 L-1 -4 L10 8 Z"/><path d="M22 12 L25 -4 L14 8 Z"/>
+<path d="M90 30 C 110 28, 114 12, 102 6" fill="none" stroke="#5a4a3a" stroke-width="9" stroke-linecap="round"/>
+</g>
+<text x="760" y="235" font-size="13" fill="#6a6359" text-anchor="middle">piattaforma 50 × 40 cm</text>
+<text x="530" y="470" font-size="13" fill="#6a6359" text-anchor="middle">gradini di 40-50 cm · profondità 35-40 cm · fissate per 20 kg</text>
+<!-- quota -->
+<g stroke="#c2651d" stroke-width="3" fill="none"><path d="M890 190 V590"/><path d="M884 190 H896 M884 590 H896"/></g>
+<text x="882" y="400" font-size="14" fill="#c2651d" font-weight="600" text-anchor="end">200-220 cm</text>
+<!-- lettiera grande e fontanella -->
+<g transform="translate(330,540)">
+<rect x="0" y="0" width="110" height="44" rx="8" fill="#f7e8d9" stroke="#c2651d" stroke-width="4"/>
+<text x="55" y="68" font-size="12" fill="#6a6359" text-anchor="middle">lettiera 60 × 45, bordi alti</text>
+</g>
+<g transform="translate(520,528)">
+<path d="M0 30 L6 56 L50 56 L56 30 Z" fill="#ffffff" stroke="#24201b" stroke-width="4"/><rect x="4" y="24" width="48" height="8" rx="3" fill="#24201b"/>
+<g fill="#4e7a66"><circle cx="66" cy="34" r="3"/><circle cx="74" cy="24" r="2.5"/><circle cx="-10" cy="38" r="3"/></g>
+<text x="28" y="80" font-size="12" fill="#6a6359" text-anchor="middle">gioca con l'acqua</text>
+</g>
+<!-- scheda -->
+<g transform="translate(940,150)" font-size="16" fill="#24201b">
+<rect x="0" y="0" width="220" height="440" rx="16" fill="#ffffff" stroke="#e7e2d9" stroke-width="4"/>
+<text x="18" y="36" font-size="20" font-weight="700">La casa per lui</text>
+<text x="18" y="76"><tspan fill="#4e7a66" font-weight="700">Carattere</tspan>  indipendente,</text><text x="18" y="98">socievole, silenzioso</text>
+<text x="18" y="136"><tspan fill="#4e7a66" font-weight="700">Altezza</tspan>  massima:</text><text x="18" y="158">palo + mensole a 2 m</text>
+<text x="18" y="196"><tspan fill="#4e7a66" font-weight="700">Gioco</tspan>  2 × 15 min,</text><text x="18" y="218">fisico, topolini da cercare</text>
+<text x="18" y="256"><tspan fill="#4e7a66" font-weight="700">Compagnia</tspan>  media,</text><text x="18" y="278">meglio un secondo gatto</text>
+<text x="18" y="316"><tspan fill="#4e7a66" font-weight="700">Pelo</tspan>  doppio: tanto</text><text x="18" y="338">in muta, poco il resto</text>
+<text x="18" y="376"><tspan fill="#4e7a66" font-weight="700">Balcone</tspan>  rete fissata,</text><text x="18" y="398">regge 8 kg appesi</text>
+<rect x="18" y="412" width="184" height="2" fill="#e7e2d9"/>
+<text x="18" y="432" fill="#c2651d" font-weight="600" font-size="15">Monolocale: di norma no</text>
+</g>
+<text x="60" y="672" font-size="16" fill="#6a6359">miciodesign.it · Tutto quello che è alto, fatelo più alto.</text>
+</svg>

@@ -9,7 +9,7 @@ image_png: /assets/img/distributori-automatici-cibo-gatti-migliori.png
 ---
 Il distributore automatico di cibo non serve a chi è pigro: serve al gatto. Un gatto in natura mangia dieci o quindici piccole prede al giorno, e la ciotola riempita due volte, mattina e sera, è il modo in cui lo facciamo vivere più lontano dalla sua natura. Un distributore che eroga quattro o cinque pasti piccoli a orari fissi riduce la fame delle cinque di mattina, aiuta chi deve controllare il peso del gatto e, per chi lavora fuori dieci ore, significa un pasto a metà giornata. Qui confrontiamo otto modelli che si trovano davvero in Italia, con i prezzi rilevati il 30 ottobre 2026, e spieghiamo cosa conta nella scelta e cosa è solo marketing.
 
-Il distributore è uno dei quattro pezzi della routine quotidiana di un gatto che vive in casa; gli altri tre, acqua, gioco e riposo, sono nella guida al [gatto d'appartamento felice](/vita-quotidiana/gatto-appartamento-felice-routine/). Per l'acqua, che con le crocchette conta ancora di più, abbiamo confrontato le [fontanelle silenziose](/vita-quotidiana/fontanelle-gatti-silenziose-migliori/).
+Il distributore è uno dei quattro pezzi della routine quotidiana di un gatto che vive in casa; gli altri tre, acqua, gioco e riposo, sono nella guida al [gatto d'appartamento felice](/vita-quotidiana/gatto-appartamento-felice-routine/). Per l'acqua, che con le crocchette conta ancora di più, abbiamo confrontato le [fontanelle silenziose](/vita-quotidiana/fontanelle-gatti-silenziose-migliori/); per far durare il pasto erogato più di dieci secondi, i [puzzle alimentari](/vita-quotidiana/giochi-intelligenti-puzzle-alimentari-gatti-migliori/).
 
 ## Cosa conta davvero
 

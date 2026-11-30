@@ -51,7 +51,7 @@ Le mensole per gatti sono mensole normali, con tre differenze: profondità, supe
 
 ## Tiragraffi: alto, stabile, nel posto giusto
 
-Il tiragraffi ha due funzioni: far farsi le unghie e offrire un posto in alto. Quasi tutti quelli in vendita sono troppo bassi e troppo leggeri.
+Il tiragraffi ha due funzioni: far farsi le unghie e offrire un posto in alto. Quasi tutti quelli in vendita sono troppo bassi e troppo leggeri; se il tuo è lì e il gatto non lo tocca, il metodo per farglielo adottare è in [il gatto non usa il tiragraffi: come convincerlo](/spazio-verticale/gatto-non-usa-tiragraffi-come-convincerlo/).
 
 **Altezza.** Un gatto si fa le unghie stirandosi in tutta la sua lunghezza: per un adulto servono almeno 80-90 cm di colonna verticale libera. I tiragraffi da 50-60 cm sono per gattini.
 

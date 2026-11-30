@@ -36,15 +36,15 @@ Metrica da seguire nei prossimi 2-3 mesi: impressioni totali (obiettivo 100 → 
 | candeggina gatti, detersivi sicuri gatti | informarsi, evitare un rischio | Prodotti per la pulizia pericolosi per i gatti | I | pubblicato 19/11 | pilastro, pipì divano, piante tossiche (strumento) |
 | aspirapolvere peli gatto | comprare | I migliori aspirapolvere per peli di gatto | A | pubblicato 20/11 | peli divano, robot, pilastro |
 | pulire tappeto pipì gatto | risolvere | Pulire i tappeti con un gatto: peli, vomito e pipì | P | pubblicato 26/11 | pipì divano, odore in casa |
-| gatto si arrampica sulle tende | risolvere | Tende e gatti: come salvarle | P | coda 2 | pilastro, spazio verticale |
-| robot aspirapolvere peli gatto | comprare | Robot aspirapolvere e gatti: quali funzionano | A | coda 4 | aspirapolvere, peli |
+| gatto si arrampica sulle tende | risolvere | Tende e gatti: come salvarle | P | pubblicato 01/12 | pilastro, spazio verticale, tiragraffi alti, divano antigraffio, zanzariere |
+| robot aspirapolvere peli gatto | comprare | Robot aspirapolvere e gatti: quali funzionano | A | pubblicato 03/12 | aspirapolvere, peli, pilastro, prodotti pericolosi, odore in casa |
 
 ## Gruppo 2 · Arredo e design cat-friendly
 
 | Parola chiave | Intento | Titolo | Tipo | Stato | Link interni |
 | --- | --- | --- | --- | --- | --- |
 | arredare casa piccola con gatto, quanti metri quadri servono a un gatto | progettare | Arredare una casa piccola con un gatto: 12 idee salvaspazio | P | pubblicato 27/11 | mensole, lettiera bilocale, mobili copri-lettiera |
-| casa a misura di gatto, arredamento cat friendly | ispirarsi (manifesto del sito) | Casa a misura di gatto senza rinunciare al design | I | coda 1 | tutti i pilastri |
+| casa a misura di gatto, arredamento cat friendly | ispirarsi (manifesto del sito) | Casa a misura di gatto senza rinunciare al design | I | pubblicato 30/11 | tutti i pilastri, casa piccola, graffia divano, divano antigraffio, odore in casa |
 | mobile copri lettiera | comprare | Mobili copri-lettiera: i migliori | A | in coda | lettiera bilocale, odore in casa |
 
 ## Altri gruppi
@@ -73,4 +73,5 @@ Obiettivo: 33 → 70 → 150 → 300 impressioni. Query reali al 07/11: pulitore
 - 18/11/2026: fontanelle prima pagina con clic → in testa 'gatto beve poco', pulizia fontanella e filtri, fontanelle senza fili.
 - 23/11/2026: pubblicato il gruppo fontanelle (gatto beve poco, pulizia e filtri, fontanelle a batteria) con link incrociati dal pilastro vita quotidiana e dal confronto fontanelle silenziose; poi tappeti e casa piccola (gruppi divano/pulizia e arredo cat-friendly) con link da pilastro arredo, pipì divano, peli e lettiera bilocale. Razze: Bengala e Sacro di Birmania.
 - 27/11/2026: query in crescita sul gruppo pipì/divano (7 varianti): aggiunta all'articolo la sezione 'divano non sfoderabile' + FAQ, senza cambiare titolo né URL.
+- 30/11/2026: pubblicati casa a misura di gatto (manifesto, link a tutti i pilastri), tende e gatti e robot aspirapolvere (gruppi arredo cat-friendly e divano/pulizia), gatto non usa tiragraffi (spazio verticale, link da graffia il divano e dal pilastro) e puzzle alimentari (vita quotidiana, link dal pilastro e dai distributori). Razze: Norvegese delle foreste e Scottish Fold.
 - Prossima revisione: con gli screenshot di Search Console (Query e Pagine, ultimi 28 giorni).

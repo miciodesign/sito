@@ -1,0 +1,75 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 700" font-family="Outfit, Arial, sans-serif">
+<rect width="1200" height="700" fill="#fbfaf7"/>
+<text x="60" y="70" font-size="34" font-weight="700" fill="#24201b">Scottish Fold in appartamento</text>
+<text x="60" y="104" font-size="20" fill="#6a6359">Il gatto tranquillo che vuole gradini bassi: tutto più basso, più morbido, più vicino</text>
+<!-- pavimento -->
+<line x1="70" y1="590" x2="900" y2="590" stroke="#e7e2d9" stroke-width="4"/>
+<!-- divano -->
+<g transform="translate(100,440)">
+<rect x="0" y="40" width="260" height="110" rx="16" fill="#e7e2d9"/>
+<rect x="0" y="0" width="260" height="60" rx="16" fill="#e7e2d9"/>
+<rect x="-10" y="30" width="36" height="120" rx="14" fill="#d8d1c6"/>
+<rect x="234" y="30" width="36" height="120" rx="14" fill="#d8d1c6"/>
+<rect x="14" y="20" width="232" height="36" rx="10" fill="#f1ece4"/>
+</g>
+<!-- sgabello / rampa -->
+<rect x="380" y="540" width="70" height="50" rx="6" fill="#ffffff" stroke="#24201b" stroke-width="4"/>
+<rect x="370" y="534" width="90" height="10" rx="4" fill="#4e7a66"/>
+<text x="415" y="615" font-size="12" fill="#6a6359" text-anchor="middle">sgabello: niente salti</text>
+<!-- tappeto sotto -->
+<rect x="80" y="596" width="400" height="8" rx="4" fill="#4e7a66" opacity="0.5"/>
+<text x="280" y="630" font-size="12" fill="#6a6359" text-anchor="middle">tappeto sotto i punti di atterraggio</text>
+<!-- mensole a gradini bassi -->
+<g fill="#24201b">
+<rect x="520" y="500" width="120" height="12" rx="4"/>
+<rect x="660" y="440" width="120" height="12" rx="4"/>
+<rect x="800" y="380" width="140" height="12" rx="4"/>
+</g>
+<g stroke="#e7e2d9" stroke-width="3" stroke-dasharray="6 6" fill="none"><path d="M580 500 Q610 460 720 440"/><path d="M720 440 Q760 400 870 380"/></g>
+<text x="650" y="540" font-size="13" fill="#6a6359" text-anchor="middle">gradini di 25-30 cm, antiscivolo</text>
+<!-- cuscino in cima -->
+<rect x="820" y="368" width="100" height="12" rx="6" fill="#4e7a66"/>
+<!-- quota -->
+<g stroke="#c2651d" stroke-width="3" fill="none"><path d="M960 380 V590"/><path d="M954 380 H966 M954 590 H966"/></g>
+<text x="950" y="490" font-size="14" fill="#c2651d" font-weight="600" text-anchor="end">100-120 cm</text>
+<!-- gatto seduto "da Buddha" sul divano -->
+<g transform="translate(200,330)" fill="#8a8a8a">
+<ellipse cx="40" cy="90" rx="42" ry="46"/>
+<circle cx="40" cy="30" r="34"/>
+<!-- orecchie piegate -->
+<path d="M14 10 Q8 -2 20 2 Q26 6 24 14 Z" fill="#8a8a8a"/><path d="M66 10 Q72 -2 60 2 Q54 6 56 14 Z" fill="#8a8a8a"/>
+<circle cx="28" cy="30" r="6" fill="#d9a75c"/><circle cx="52" cy="30" r="6" fill="#d9a75c"/>
+<circle cx="29" cy="31" r="3" fill="#24201b"/><circle cx="53" cy="31" r="3" fill="#24201b"/>
+<path d="M36 44 L44 44 L40 50 Z" fill="#24201b"/>
+<ellipse cx="40" cy="122" rx="28" ry="12" fill="#a3a3a3"/>
+<rect x="20" y="118" width="12" height="20" rx="6" fill="#8a8a8a"/><rect x="48" y="118" width="12" height="20" rx="6" fill="#8a8a8a"/>
+</g>
+<text x="240" y="300" font-size="13" fill="#6a6359" text-anchor="middle">seduto come un suricato</text>
+<!-- puzzle fisso + lettiera ingresso basso -->
+<g transform="translate(470,300)">
+<rect x="0" y="0" width="110" height="46" rx="10" fill="#ffffff" stroke="#24201b" stroke-width="4"/>
+<circle cx="25" cy="22" r="9" fill="#e7e2d9"/><circle cx="55" cy="22" r="9" fill="#e7e2d9"/><circle cx="85" cy="22" r="9" fill="#e7e2d9"/>
+<g fill="#c2651d"><circle cx="25" cy="22" r="3.5"/><circle cx="85" cy="22" r="3.5"/></g>
+<text x="55" y="70" font-size="12" fill="#6a6359" text-anchor="middle">puzzle fissi: si muove per mangiare</text>
+</g>
+<g transform="translate(730,290)">
+<path d="M0 50 L0 10 L40 10 L40 28 L80 28 L80 50 Z" fill="#f7e8d9" stroke="#c2651d" stroke-width="4"/>
+<text x="40" y="74" font-size="12" fill="#6a6359" text-anchor="middle">lettiera: ingresso basso</text>
+</g>
+<text x="600" y="250" font-size="15" fill="#c2651d" font-weight="600" text-anchor="middle">3-6 kg · voce sottile · ingrassa in silenzio: gioco a terra ogni giorno</text>
+<!-- scheda -->
+<g transform="translate(980,150)" font-size="15" fill="#24201b">
+<rect x="0" y="0" width="180" height="440" rx="16" fill="#ffffff" stroke="#e7e2d9" stroke-width="4"/>
+<text x="16" y="34" font-size="19" font-weight="700">La casa per lui</text>
+<text x="16" y="70"><tspan fill="#4e7a66" font-weight="700">Carattere</tspan></text><text x="16" y="90">calmo, presente</text>
+<text x="16" y="124"><tspan fill="#4e7a66" font-weight="700">Altezza</tspan>  poca,</text><text x="16" y="144">gradini bassi</text>
+<text x="16" y="178"><tspan fill="#4e7a66" font-weight="700">Gioco</tspan>  2 × 10 min</text><text x="16" y="198">a terra + puzzle</text>
+<text x="16" y="232"><tspan fill="#4e7a66" font-weight="700">Compagnia</tspan></text><text x="16" y="252">regge la giornata</text>
+<text x="16" y="286"><tspan fill="#4e7a66" font-weight="700">Pelo</tspan>  corto, facile:</text><text x="16" y="306">1 spazzolata/sett.</text>
+<text x="16" y="340"><tspan fill="#4e7a66" font-weight="700">Orecchie</tspan>  controllo</text><text x="16" y="360">settimanale</text>
+<rect x="16" y="380" width="148" height="2" fill="#e7e2d9"/>
+<text x="16" y="404" fill="#4e7a66" font-weight="600">Monolocale: sì</text>
+<text x="16" y="428" fill="#a53a2a" font-weight="600" font-size="13">Prima: "dove trovarlo"</text>
+</g>
+<text x="60" y="672" font-size="16" fill="#6a6359">miciodesign.it · Lo Scottish Straight ha lo stesso carattere senza la mutazione delle orecchie.</text>
+</svg>

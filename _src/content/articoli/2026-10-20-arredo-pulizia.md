@@ -23,7 +23,7 @@ Il divano è il campo di battaglia principale, per due motivi: è dove il gatto 
 | Lino, cotone a trama larga | Pessima: le unghie entrano nella trama | Trattiene | Lavabile | Da evitare |
 | Bouclé, ciniglia, tweed, tessuti ad anello | Pessima: il gatto li adora proprio perché tirano | Trattiene molto | Difficile | Da evitare del tutto |
 
-Se il divano c'è già ed è del tipo sbagliato, le soluzioni in ordine di efficacia: un **tiragraffi alto e stabile** a meno di un metro dal punto graffiato (la cosa che conta di più; vedi la guida allo [spazio verticale](/spazio-verticale/)); un **copridivano** in microfibra o in tessuto trapuntato, che si lava in lavatrice; **protezioni trasparenti** autoadesive sugli angoli e sui braccioli, brutte ma efficaci nei primi mesi; **nastro biadesivo** sui punti critici, che i gatti detestano sotto le zampe. Gli spray repellenti funzionano poco e per poco. [Copridivani per gatti in microfibra](https://www.amazon.it/s?k=copridivano+antigraffio+gatti) · [Protezioni angoli divano](https://www.amazon.it/s?k=protezione+divano+graffi+gatto+trasparente).
+Se il divano c'è già ed è del tipo sbagliato, le soluzioni in ordine di efficacia: un **tiragraffi alto e stabile** a meno di un metro dal punto graffiato (la cosa che conta di più; vedi la guida allo [spazio verticale](/spazio-verticale/) e, se il gatto lo ignora, [il gatto non usa il tiragraffi: come convincerlo](/spazio-verticale/gatto-non-usa-tiragraffi-come-convincerlo/)); un **copridivano** in microfibra o in tessuto trapuntato, che si lava in lavatrice; **protezioni trasparenti** autoadesive sugli angoli e sui braccioli, brutte ma efficaci nei primi mesi; **nastro biadesivo** sui punti critici, che i gatti detestano sotto le zampe. Gli spray repellenti funzionano poco e per poco. [Copridivani per gatti in microfibra](https://www.amazon.it/s?k=copridivano+antigraffio+gatti) · [Protezioni angoli divano](https://www.amazon.it/s?k=protezione+divano+graffi+gatto+trasparente).
 
 Una cosa che non va fatta: punire il gatto che graffia il divano. Graffia per segnare il territorio e per stirare i muscoli, e lo farà comunque; l'unica cosa che si può decidere è dove. Il metodo passo per passo è nell'articolo [il gatto graffia il divano: cosa fare davvero](/arredo-e-pulizia/gatto-graffia-divano-cosa-fare/), e il confronto completo fra i tessuti, con i prezzi, in [divano antigraffio per gatti](/arredo-e-pulizia/divano-antigraffio-gatti-tessuti-resistenti/).
 
@@ -31,7 +31,7 @@ Una cosa che non va fatta: punire il gatto che graffia il divano. Graffia per se
 
 Se la casa è un monolocale o un bilocale, le scelte di arredo sono anche scelte di spazio: le dodici idee che usano pareti, finestre e mobili a doppio uso sono in [arredare una casa piccola con un gatto](/arredo-e-pulizia/arredare-casa-piccola-con-gatto-idee-salvaspazio/).
 
-- **Tende**: tessuti pesanti e lisci, bastoni robusti fissati bene; le tende leggere e lunghe fino a terra sono una scala. Le tende a pacchetto o le veneziane in legno risolvono alla radice.
+- **Tende**: tessuti pesanti e lisci, bastoni robusti fissati bene; le tende leggere e lunghe fino a terra sono una scala. Le tende a pacchetto o le veneziane in legno risolvono alla radice; se il gatto ci si arrampica già, il metodo è in [tende e gatti: come salvarle](/arredo-e-pulizia/gatto-si-arrampica-sulle-tende-come-salvarle/).
 - **Tappeti**: pelo corto, trama fitta, lavabili (ce ne sono di ottimi in materiali sintetici lavabili in lavatrice). Niente tappeti a pelo lungo o ad anelli.
 - **Letto**: copriletto in microfibra o cotone fitto, lavabile a 60 gradi, sopra il piumino. Il gatto dormirà lì comunque.
 - **Librerie e mensole**: fissate al muro, perché il gatto ci salirà. Gli oggetti fragili in vetrina o nelle file alte dietro altri oggetti, non sul bordo.
@@ -88,7 +88,7 @@ Sì, in microfibra o similpelle, con un copridivano lavabile per i periodi di mu
 
 ### Il gatto ha graffiato la pelle del divano: si ripara?
 
-I graffi superficiali si attenuano con balsamo per pelle e, nei casi peggiori, con kit di riparazione colorati. I graffi profondi restano. Il tiragraffi accanto è l'unica prevenzione.
+I graffi superficiali si attenuano con balsamo per pelle e, nei casi peggiori, con kit di riparazione colorati. I graffi profondi restano. Il tiragraffi accanto è l'unica prevenzione. I principi per far convivere tutto questo con una casa bella sono in [casa a misura di gatto senza rinunciare al design](/arredo-e-pulizia/casa-a-misura-di-gatto-senza-rinunciare-al-design/).
 
 ### Quale profumo per ambienti è sicuro?
 

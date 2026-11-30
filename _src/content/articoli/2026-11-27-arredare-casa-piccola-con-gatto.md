@@ -65,7 +65,7 @@ Ogni gatto ha bisogno di un posto dove non lo vede nessuno, e in un monolocale n
 
 ### 12. I tessuti giusti, perché in poco spazio si vede tutto
 
-In 30 metri quadri il divano è a un metro dal letto e il tappeto è sotto a entrambi: ogni pelo e ogni graffio è in primo piano. Un divano in microfibra o in tessuto tecnico a trama fitta, nel tono del pelo del gatto, un tappeto sintetico lavabile in lavatrice, coperte in pile sui posti dove dorme, e una routine con un rullo e un aspirapolvere piccolo: sono le scelte spiegate in [divano antigraffio: i tessuti che resistono](/arredo-e-pulizia/divano-antigraffio-gatti-tessuti-resistenti/) e in [pulire i tappeti con un gatto](/arredo-e-pulizia/pulire-tappeto-pipi-gatto-peli-vomito/). In una casa piccola la cosa più salvaspazio di tutte è non avere mobili che chiedono manutenzione.
+In 30 metri quadri il divano è a un metro dal letto e il tappeto è sotto a entrambi: ogni pelo e ogni graffio è in primo piano. Un divano in microfibra o in tessuto tecnico a trama fitta, nel tono del pelo del gatto, un tappeto sintetico lavabile in lavatrice, coperte in pile sui posti dove dorme, e una routine con un rullo e un aspirapolvere piccolo: sono le scelte spiegate in [divano antigraffio: i tessuti che resistono](/arredo-e-pulizia/divano-antigraffio-gatti-tessuti-resistenti/) e in [pulire i tappeti con un gatto](/arredo-e-pulizia/pulire-tappeto-pipi-gatto-peli-vomito/). In una casa piccola la cosa più salvaspazio di tutte è non avere mobili che chiedono manutenzione. I principi per far sparire le cose del gatto nell'arredo sono in [casa a misura di gatto senza rinunciare al design](/arredo-e-pulizia/casa-a-misura-di-gatto-senza-rinunciare-al-design/).
 
 ## Una pianta tipo: il monolocale di 30 metri quadri
 

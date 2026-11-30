@@ -9,7 +9,7 @@ image_png: /assets/img/maine-coon-in-appartamento.png
 ---
 Il Maine Coon è il gatto domestico più grande fra le razze diffuse: un maschio adulto pesa 7-10 chili e, disteso, dalla punta del naso alla fine della coda supera il metro. La prima domanda di chi vive in un bilocale è se ci sta. La risposta è sì, e spesso meglio di razze più piccole e più nervose, perché il Maine Coon è un gatto tranquillo, socievole e poco incline a scappare. Quello che non funziona è la casa pensata per un gatto da 4 chili: lettiera, tiragraffi, mensole, cucce e trasportino vanno tutti presi una taglia e mezza più grandi, e l'altezza va progettata, non improvvisata.
 
-Questa scheda racconta come vive un Maine Coon in casa e come attrezzarla. Niente salute e niente prezzi dei cuccioli: per il primo c'è il veterinario, per il secondo gli allevatori.
+Questa scheda racconta come vive un Maine Coon in casa e come attrezzarla; la razza con cui viene confuso più spesso, e che in casa si muove in modo diverso, è il [Norvegese delle foreste](/razze/norvegese-delle-foreste-in-appartamento/). Niente salute e niente prezzi dei cuccioli: per il primo c'è il veterinario, per il secondo gli allevatori.
 
 ## Carattere in casa
 
