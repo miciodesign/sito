@@ -1,0 +1,80 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 700" font-family="Outfit, Arial, sans-serif">
+<rect width="1200" height="700" fill="#fbfaf7"/>
+<text x="60" y="70" font-size="34" font-weight="700" fill="#24201b">Sphynx in casa</text>
+<text x="60" y="104" font-size="20" fill="#6a6359">Caldo, pulizia e compagnia: il gatto senza pelo vive addosso alle persone</text>
+<!-- pavimento -->
+<line x1="70" y1="590" x2="900" y2="590" stroke="#e7e2d9" stroke-width="4"/>
+<!-- termosifone -->
+<g transform="translate(100,380)">
+<g fill="#e7e2d9" stroke="#d8d1c6" stroke-width="2">
+<rect x="0" y="0" width="26" height="170" rx="6"/><rect x="34" y="0" width="26" height="170" rx="6"/><rect x="68" y="0" width="26" height="170" rx="6"/><rect x="102" y="0" width="26" height="170" rx="6"/><rect x="136" y="0" width="26" height="170" rx="6"/><rect x="170" y="0" width="26" height="170" rx="6"/>
+</g>
+<rect x="0" y="170" width="196" height="40" fill="none"/>
+<!-- calore -->
+<g stroke="#c2651d" stroke-width="3" fill="none" opacity="0.7"><path d="M40 -20 q8 -14 0 -28 q-8 -14 0 -28"/><path d="M98 -20 q8 -14 0 -28 q-8 -14 0 -28"/><path d="M156 -20 q8 -14 0 -28 q-8 -14 0 -28"/></g>
+<text x="0" y="236" font-size="12" fill="#6a6359">lettino da termosifone, coperta in pile lavata ogni settimana</text>
+</g>
+<!-- lettino da termosifone agganciato sopra -->
+<rect x="90" y="356" width="220" height="14" rx="7" fill="#24201b"/>
+<rect x="104" y="342" width="192" height="16" rx="8" fill="#4e7a66"/>
+<!-- gatto sphynx sul lettino: corpo magro, orecchie grandi, pelle a pieghe -->
+<g transform="translate(150,250)" fill="#d9b8a3">
+<!-- corpo sdraiato -->
+<ellipse cx="80" cy="76" rx="70" ry="26"/>
+<!-- coda sottile -->
+<path d="M150 80 q40 -6 56 -36" stroke="#d9b8a3" stroke-width="7" fill="none" stroke-linecap="round"/>
+<!-- testa -->
+<ellipse cx="22" cy="48" rx="26" ry="22"/>
+<!-- orecchie grandi -->
+<path d="M4 34 L-8 -2 L22 24 Z"/><path d="M40 34 L52 -2 L22 24 Z"/>
+<path d="M6 30 L-2 6 L18 26 Z" fill="#f0d5c6"/><path d="M38 30 L46 6 L26 26 Z" fill="#f0d5c6"/>
+<!-- pieghe -->
+<g stroke="#c49b84" stroke-width="2" fill="none"><path d="M40 64 q10 6 20 0"/><path d="M60 62 q10 6 20 0"/><path d="M8 44 q6 3 12 0"/></g>
+<!-- occhi grandi -->
+<ellipse cx="14" cy="48" rx="6" ry="7" fill="#7fa39b"/><ellipse cx="30" cy="48" rx="6" ry="7" fill="#7fa39b"/>
+<ellipse cx="14" cy="49" rx="2.5" ry="5" fill="#24201b"/><ellipse cx="30" cy="49" rx="2.5" ry="5" fill="#24201b"/>
+<path d="M19 60 L25 60 L22 64 Z" fill="#b07a62"/>
+<!-- zampe -->
+<rect x="30" y="92" width="12" height="18" rx="6"/><rect x="110" y="92" width="12" height="18" rx="6"/>
+</g>
+<!-- coperta in pile sotto -->
+<!-- cuccia chiusa in cima al percorso -->
+<g transform="translate(560,160)">
+<g fill="#24201b"><rect x="-40" y="300" width="110" height="12" rx="4"/><rect x="90" y="220" width="110" height="12" rx="4"/><rect x="40" y="130" width="150" height="12" rx="4"/></g>
+<rect x="60" y="70" width="110" height="62" rx="16" fill="#e7e2d9"/><circle cx="115" cy="104" r="20" fill="#fbfaf7"/>
+<text x="115" y="54" font-size="12" fill="#6a6359" text-anchor="middle">igloo in cima: trattiene il calore</text>
+<text x="80" y="340" font-size="12" fill="#6a6359" text-anchor="middle">mensole rivestite, 150-180 cm</text>
+<g fill="#4e7a66"><rect x="-30" y="290" width="90" height="10" rx="5"/><rect x="100" y="210" width="90" height="10" rx="5"/></g>
+<!-- quota -->
+<g stroke="#c2651d" stroke-width="3" fill="none"><path d="M220 130 V430"/><path d="M214 130 H226 M214 430 H226"/></g>
+<text x="232" y="280" font-size="13" fill="#c2651d" font-weight="600">150-180 cm</text>
+</g>
+<!-- finestra con tenda (sole) -->
+<g transform="translate(380,440)">
+<rect x="0" y="0" width="110" height="120" rx="4" fill="#ffffff" stroke="#24201b" stroke-width="4"/>
+<circle cx="80" cy="30" r="16" fill="#f3c66b"/>
+<rect x="0" y="0" width="60" height="120" fill="#e7e2d9" opacity="0.9"/>
+<text x="55" y="142" font-size="12" fill="#6a6359" text-anchor="middle">d'estate: tenda, si scotta</text>
+</g>
+<!-- termometro / temperatura -->
+<g transform="translate(360,170)">
+<rect x="0" y="0" width="150" height="60" rx="12" fill="#ffffff" stroke="#e7e2d9" stroke-width="4"/>
+<text x="75" y="26" font-size="15" fill="#c2651d" font-weight="700" text-anchor="middle">20-25 °C</text>
+<text x="75" y="48" font-size="12" fill="#6a6359" text-anchor="middle">sotto i 18 ha freddo</text>
+</g>
+<!-- scheda -->
+<g transform="translate(900,150)" font-size="15" fill="#24201b">
+<rect x="0" y="0" width="240" height="440" rx="16" fill="#ffffff" stroke="#e7e2d9" stroke-width="4"/>
+<text x="16" y="34" font-size="19" font-weight="700">La casa per lui</text>
+<text x="16" y="70"><tspan fill="#4e7a66" font-weight="700">Carattere</tspan>  addosso,</text><text x="16" y="90">chiacchierone</text>
+<text x="16" y="124"><tspan fill="#4e7a66" font-weight="700">Altezza</tspan>  media,</text><text x="16" y="144">posti alti e caldi</text>
+<text x="16" y="178"><tspan fill="#4e7a66" font-weight="700">Gioco</tspan>  2 × 15 min</text><text x="16" y="198">+ puzzle</text>
+<text x="16" y="232"><tspan fill="#4e7a66" font-weight="700">Compagnia</tspan>  sempre:</text><text x="16" y="252">male da solo</text>
+<text x="16" y="286"><tspan fill="#4e7a66" font-weight="700">Pelle</tspan>  panno ogni 2-3 gg,</text><text x="16" y="306">bagno ogni 1-3 sett.</text>
+<text x="16" y="340"><tspan fill="#4e7a66" font-weight="700">Allergie</tspan>  non è</text><text x="16" y="360">ipoallergenico</text>
+<rect x="16" y="380" width="208" height="2" fill="#e7e2d9"/>
+<text x="16" y="406" fill="#4e7a66" font-weight="600">Monolocale: sì,</text>
+<text x="16" y="426" fill="#4e7a66" font-weight="600">se c'è qualcuno</text>
+</g>
+<text x="60" y="672" font-size="16" fill="#6a6359">miciodesign.it · Non si spazzola, si lava. E il posto più caldo della casa sei tu.</text>
+</svg>

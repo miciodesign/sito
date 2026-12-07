@@ -70,7 +70,7 @@ Un balcone chiuso dalla rete è già un "catio", il recinto all'aperto per gatti
 - **Piante sicure**: erba gatta, nepeta, valeriana, timo, rosmarino, lavanda. Niente gigli, oleandro, dieffenbachia, stella di Natale (la lista completa è nella guida sulle [convivenze](/convivenze/)).
 - **Una via per rientrare sempre**: una gattaiola nella porta-finestra o la porta lasciata socchiusa con un fermo; un gatto chiuso fuori d'inverno o sotto il sole è un rischio.
 
-Chi ha un terrazzo grande può costruire un catio vero e proprio, una struttura con telaio in legno e rete, con ripiani e passerelle, autoportante e senza buchi nei muri. Il progetto con misure e lista dei materiali è nei file scaricabili di Micio Design.
+Chi ha un terrazzo grande può costruire un catio vero e proprio, una struttura con telaio in legno e rete, con ripiani e passerelle, autoportante e senza buchi nei muri. Il progetto con misure, lista dei materiali e montaggio passo per passo è in [come costruire un catio sul balcone](/balcone-e-finestre/come-costruire-catio-balcone/).
 
 ## Domande frequenti
 

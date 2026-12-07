@@ -63,7 +63,7 @@ Sono i tiragraffi "da catalogo" di zooplus: 150-170 cm, basi da 60×50, molte pi
 
 ### Il tiragraffi a pressione pavimento-soffitto
 
-Funziona come un'asta per tende: si allunga fino al soffitto e si blocca. Non ha base, non si ribalta, non fa buchi: è il più stabile della lista e il più adatto a una casa in affitto o a uno spazio stretto, un angolo da 40×40 cm accanto alla finestra. Le piattaforme sono piccole (25-35 cm), quindi va pensato come una scala verticale per salire su mensole, armadio o libreria, non come un posto dove dormire. Serve un soffitto solido e piano, non un controsoffitto in cartongesso leggero. [Qui i modelli a pressione](https://www.amazon.it/s?k=tiragraffi+soffitto+pressione).
+Funziona come un'asta per tende: si allunga fino al soffitto e si blocca. Non ha base, non si ribalta, non fa buchi: è il più stabile della lista e il più adatto a una casa in affitto o a uno spazio stretto, un angolo da 40×40 cm accanto alla finestra. Le piattaforme sono piccole (25-35 cm), quindi va pensato come una scala verticale per salire su mensole, armadio o libreria, non come un posto dove dormire. Serve un soffitto solido e piano, non un controsoffitto in cartongesso leggero. I modelli a confronto, con peso dichiarato e montaggio, sono in [alberi per gatti da soffitto a pressione](/spazio-verticale/alberi-gatti-soffitto-pressione-migliori/). [Qui i modelli a pressione](https://www.amazon.it/s?k=tiragraffi+soffitto+pressione).
 
 ## Il consiglio chiaro
 

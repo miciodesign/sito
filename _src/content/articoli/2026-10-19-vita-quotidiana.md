@@ -101,7 +101,7 @@ Distributore automatico con il primo pasto alle sei, gioco serale intenso seguit
 
 ### Quanto deve dormire un gatto?
 
-Dalle 12 alle 16 ore al giorno un adulto, di più un anziano o un cucciolo. Un gatto che dorme 20 ore e non gioca mai è un gatto annoiato o che non sta bene.
+Dalle 12 alle 16 ore al giorno un adulto, di più un anziano o un cucciolo. Un gatto che dorme 20 ore e non gioca mai è un gatto annoiato o che non sta bene: i segnali e le idee per riempirgli la giornata sono in [gatto annoiato in casa: 15 idee](/vita-quotidiana/gatto-annoiato-in-casa-15-idee/).
 
 ### Posso lasciare la ciotola sempre piena?
 

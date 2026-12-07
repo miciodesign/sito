@@ -41,7 +41,7 @@ Per il vapore: la pulitrice a vapore disinfetta senza prodotti ed è ottima per 
 
 Gatto fuori dalla stanza mentre si pulisce e finché le superfici non sono asciutte. Prodotti diluiti come da etichetta, mai "un po' di più". Risciacquo dove il gatto cammina e dorme. Finestra aperta durante e dopo. Prodotti chiusi e in alto, non sotto il lavello con lo sportello che il gatto apre. Lettiera e ciotole lavate con acqua calda e sapone neutro o enzimatico, mai con candeggina o profumi. Stracci e spugne usati con prodotti forti lontani dal gatto, che ci gioca. Se cerchi una casa che odori di pulito senza prodotti aggressivi, le cause dell'odore e il metodo per toglierlo sono in [odore di gatto in casa: da dove viene e come eliminarlo](/arredo-e-pulizia/eliminare-odore-gatto-casa-cause-rimedi/).
 
-Le piante in casa seguono la stessa logica dei detersivi, con la differenza che non le si può chiudere in un armadio: la guida alle [convivenze con piante, bambini e altri animali](/convivenze/gatto-convivenze-piante-bambini-animali/) e lo [strumento delle piante tossiche](/strumenti/) dicono quali tenere.
+Le piante in casa seguono la stessa logica dei detersivi, con la differenza che non le si può chiudere in un armadio: l'elenco completo delle [piante tossiche per gatti](/convivenze/piante-tossiche-per-gatti-elenco-completo/), la guida alle [convivenze con piante, bambini e altri animali](/convivenze/gatto-convivenze-piante-bambini-animali/) e lo [strumento delle piante tossiche](/strumenti/) dicono quali tenere.
 
 ## Se succede
 

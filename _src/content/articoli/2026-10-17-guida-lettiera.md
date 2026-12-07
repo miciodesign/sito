@@ -23,7 +23,7 @@ Dove metterla conta quanto il modello. Il gatto vuole tre cose: tranquillità, v
 - **Non in un angolo cieco.** Il gatto vuole vedere chi arriva. Una lettiera infilata dietro una porta o in fondo a un corridoio stretto lo mette a disagio, soprattutto se in casa ci sono altri animali o bambini.
 - **Due lettiere, due stanze.** Due lettiere affiancate, per il gatto, contano come una sola.
 
-In un appartamento piccolo le soluzioni che funzionano sono tre: la lettiera sotto il lavabo del bagno (serve un lavabo a colonna o un mobile aperto), un **mobile copri-lettiera** in ingresso o in soggiorno, oppure un angolo della camera da letto, che molti escludono per pregiudizio ma che, con una lettiera chiusa e una sabbia che non fa polvere, è spesso il posto più tranquillo della casa.
+In un appartamento piccolo le soluzioni che funzionano sono tre: la lettiera sotto il lavabo del bagno (serve un lavabo a colonna o un mobile aperto), un [**mobile copri-lettiera**](/lettiera/mobile-copri-lettiera-migliori-come-arieggiare/) in ingresso o in soggiorno, oppure un angolo della camera da letto, che molti escludono per pregiudizio ma che, con una lettiera chiusa e una sabbia che non fa polvere, è spesso il posto più tranquillo della casa.
 
 ## Aperta, chiusa o autopulente: quale scegliere
 

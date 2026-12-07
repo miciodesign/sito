@@ -1,0 +1,66 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 700" font-family="Outfit, Arial, sans-serif">
+<rect width="1200" height="700" fill="#fbfaf7"/>
+<text x="60" y="70" font-size="34" font-weight="700" fill="#24201b">Catio sul balcone: il telaio autoportante</text>
+<text x="60" y="104" font-size="20" fill="#6a6359">Listelli 45 x 45, rete all'esterno, in pressione contro il soffitto: nessun foro</text>
+<!-- soffitto del balcone e pavimento -->
+<line x1="60" y1="150" x2="880" y2="150" stroke="#24201b" stroke-width="6"/>
+<line x1="60" y1="610" x2="880" y2="610" stroke="#24201b" stroke-width="6"/>
+<!-- parete di casa a sinistra con porta-finestra -->
+<rect x="60" y="150" width="90" height="460" fill="#e7e2d9"/>
+<rect x="100" y="230" width="50" height="380" fill="#ffffff" stroke="#24201b" stroke-width="4"/>
+<text x="105" y="215" font-size="12" fill="#6a6359">porta-finestra</text>
+<!-- ringhiera a destra -->
+<g stroke="#8a8a8a" stroke-width="4"><path d="M840 400 V610 M860 400 V610 M880 400 V610 M830 400 H880"/></g>
+<text x="832" y="388" font-size="12" fill="#6a6359">ringhiera</text>
+<!-- telaio -->
+<g stroke="#24201b" stroke-width="10" fill="none">
+<path d="M220 170 V600"/><path d="M500 170 V600"/><path d="M780 170 V600"/>
+<path d="M220 180 H780"/><path d="M220 590 H780"/><path d="M220 385 H780"/>
+</g>
+<!-- rete -->
+<g stroke="#4e7a66" stroke-width="1.2" opacity="0.6">
+<path d="M225 185 L775 585 M265 185 L775 545 M305 185 L775 505 M345 185 L775 465 M385 185 L775 425 M425 185 L775 385 M465 185 L775 345 M505 185 L775 305 M545 185 L775 265 M585 185 L775 225 M225 225 L735 585 M225 265 L695 585 M225 305 L655 585 M225 345 L615 585 M225 385 L575 585 M225 425 L535 585 M225 465 L495 585 M225 505 L455 585 M225 545 L415 585"/>
+<path d="M775 185 L225 585 M735 185 L225 545 M695 185 L225 505 M655 185 L225 465 M615 185 L225 425 M575 185 L225 385 M535 185 L225 345 M495 185 L225 305 M455 185 L225 265 M415 185 L225 225 M775 225 L265 585 M775 265 L305 585 M775 305 L345 585 M775 345 L385 585 M775 385 L425 585 M775 425 L465 585 M775 465 L505 585 M775 505 L545 585 M775 545 L585 585"/>
+</g>
+<!-- piedini a pressione -->
+<g fill="#c2651d">
+<rect x="200" y="150" width="40" height="8" rx="3"/><rect x="480" y="150" width="40" height="8" rx="3"/><rect x="760" y="150" width="40" height="8" rx="3"/>
+<rect x="214" y="158" width="12" height="14"/><rect x="494" y="158" width="12" height="14"/><rect x="774" y="158" width="12" height="14"/>
+</g>
+<text x="500" y="140" font-size="13" fill="#c2651d" font-weight="600" text-anchor="middle">piedini a pressione con gommino, uno per montante</text>
+<!-- ripiani interni -->
+<g fill="#24201b"><rect x="230" y="300" width="110" height="10" rx="3"/><rect x="380" y="440" width="110" height="10" rx="3"/><rect x="620" y="260" width="140" height="10" rx="3"/></g>
+<rect x="640" y="248" width="100" height="12" rx="6" fill="#4e7a66"/>
+<rect x="600" y="226" width="130" height="16" fill="#fbfaf7"/><text x="665" y="238" font-size="12" fill="#6a6359" text-anchor="middle">punto alto, 120-150 cm</text>
+<!-- cuccia -->
+<rect x="540" y="530" width="120" height="60" rx="12" fill="#e7e2d9"/><circle cx="600" cy="562" r="18" fill="#fbfaf7"/>
+<rect x="536" y="508" width="128" height="16" fill="#fbfaf7"/><text x="600" y="520" font-size="12" fill="#6a6359" text-anchor="middle">cuccia chiusa su 3 lati</text>
+<!-- vaso erba gatta -->
+<rect x="260" y="560" width="50" height="30" rx="4" fill="#c2651d"/><path d="M265 560 L275 530 L285 560 L295 528 L305 560" stroke="#4e7a66" stroke-width="4" fill="none"/>
+<rect x="318" y="568" width="64" height="16" fill="#fbfaf7"/><text x="322" y="580" font-size="12" fill="#6a6359">erba gatta</text>
+<!-- gatto sul ripiano alto -->
+<g fill="#c2651d" transform="translate(718,248)"><path d="M0 0 L4 -20 L14 -10 L26 -10 L36 -20 L40 0 A20 20 0 1 1 0 0 Z"/></g>
+<!-- quote -->
+<g stroke="#c2651d" stroke-width="3" fill="none"><path d="M220 632 H780"/><path d="M220 626 V638 M780 626 V638"/></g>
+<text x="500" y="652" font-size="14" fill="#c2651d" font-weight="600" text-anchor="middle">200 cm (profondità 80-100) · un montante ogni 100 cm, traversa a metà altezza</text>
+<g stroke="#c2651d" stroke-width="3" fill="none"><path d="M805 170 V600"/><path d="M799 170 H811 M799 600 H811"/></g>
+<text x="812" y="300" font-size="13" fill="#c2651d" font-weight="600">soffitto</text>
+<text x="812" y="318" font-size="13" fill="#c2651d" font-weight="600">− 2 cm</text>
+<!-- scheda materiali -->
+<g transform="translate(920,150)" font-size="15" fill="#24201b">
+<rect x="0" y="0" width="220" height="460" rx="16" fill="#ffffff" stroke="#e7e2d9" stroke-width="4"/>
+<text x="16" y="34" font-size="19" font-weight="700">Materiali</text>
+<text x="16" y="68">10-12 listelli 45x45</text><text x="16" y="88" fill="#6a6359" font-size="13">40-60 €</text>
+<text x="16" y="118">squadrette + viti</text><text x="16" y="138" fill="#6a6359" font-size="13">25-35 €</text>
+<text x="16" y="168">rete 10 m², maglia 3</text><text x="16" y="188" fill="#6a6359" font-size="13">20-40 € (metallo 40-80)</text>
+<text x="16" y="218">5 piedini a pressione</text><text x="16" y="238" fill="#6a6359" font-size="13">15-30 €</text>
+<text x="16" y="268">impregnante, cerniere</text><text x="16" y="288" fill="#6a6359" font-size="13">20-30 €</text>
+<rect x="16" y="308" width="188" height="2" fill="#e7e2d9"/>
+<text x="16" y="338" font-weight="700" fill="#4e7a66">Totale 160-290 €</text>
+<text x="16" y="366" font-size="13" fill="#6a6359">2 persone, un pomeriggio</text>
+<text x="16" y="400" font-size="13" fill="#a53a2a" font-weight="600">Prima: regolamento</text>
+<text x="16" y="420" font-size="13" fill="#a53a2a" font-weight="600">di condominio</text>
+<text x="16" y="446" font-size="13" fill="#6a6359">Ogni mese: piedini e rete</text>
+</g>
+<text x="60" y="680" font-size="16" fill="#6a6359">miciodesign.it · Un varco in cui passa un pugno è un varco in cui passa un gatto.</text>
+</svg>

@@ -9,7 +9,7 @@ image_png: /assets/img/dove-mettere-lettiera-bilocale.png
 ---
 In un bilocale la lettiera non ha un posto suo: ogni angolo è anche qualcos'altro. Il bagno è piccolo, la cucina è nel soggiorno, la camera è dove si dorme. E però da qualche parte deve stare, e dove sta decide due cose: se il gatto la usa sempre, e se la casa odora di lettiera. La buona notizia è che le regole sono poche e chiare, e che un bilocale ben organizzato ospita due lettiere senza che nessuno le noti.
 
-Qui trovi le regole, i posti che funzionano nella pianta tipica di un bilocale italiano, quelli da evitare e i trucchi per nasconderla senza chiuderla. Per la scelta del modello, della sabbia e per la routine di pulizia c'è la guida [lettiera per gatti in appartamento](/lettiera/guida-lettiera-gatto-appartamento/); per i modelli chiusi e i mobili copri-lettiera, il confronto [lettiere chiuse: le 7 migliori](/lettiera/lettiere-chiuse-migliori-come-scegliere/).
+Qui trovi le regole, i posti che funzionano nella pianta tipica di un bilocale italiano, quelli da evitare e i trucchi per nasconderla senza chiuderla. Per la scelta del modello, della sabbia e per la routine di pulizia c'è la guida [lettiera per gatti in appartamento](/lettiera/guida-lettiera-gatto-appartamento/); per i modelli chiusi il confronto [lettiere chiuse: le 7 migliori](/lettiera/lettiere-chiuse-migliori-come-scegliere/), per i mobili [mobile copri lettiera: i migliori e come arieggiarli](/lettiera/mobile-copri-lettiera-migliori-come-arieggiare/).
 
 ## Le cinque regole, prima della pianta
 

@@ -55,7 +55,7 @@ Il tiragraffi ha due funzioni: far farsi le unghie e offrire un posto in alto. Q
 
 **Altezza.** Un gatto si fa le unghie stirandosi in tutta la sua lunghezza: per un adulto servono almeno 80-90 cm di colonna verticale libera. I tiragraffi da 50-60 cm sono per gattini.
 
-**Stabilità.** Se oscilla quando il gatto ci salta sopra, il gatto non ci salterà più. Serve una base pesante e larga (almeno 50×50 cm per un tiragraffi da 1,5 metri) oppure il fissaggio al muro o al soffitto. I modelli a pressione pavimento-soffitto sono i più stabili in assoluto e non richiedono buchi: si bloccano come un'asta della doccia, reggono gatti grandi e si montano in dieci minuti. Costano 80-200 €; [tiragraffi da soffitto a pressione](https://www.amazon.it/s?k=tiragraffi+soffitto+pressione).
+**Stabilità.** Se oscilla quando il gatto ci salta sopra, il gatto non ci salterà più. Serve una base pesante e larga (almeno 50×50 cm per un tiragraffi da 1,5 metri) oppure il fissaggio al muro o al soffitto. I modelli a pressione pavimento-soffitto sono i più stabili in assoluto e non richiedono buchi: si bloccano come un'asta della doccia, reggono gatti grandi e si montano in dieci minuti. Costano 80-200 €; i modelli a confronto e i soffitti su cui tengono sono in [alberi per gatti da soffitto a pressione](/spazio-verticale/alberi-gatti-soffitto-pressione-migliori/). [Tiragraffi da soffitto a pressione](https://www.amazon.it/s?k=tiragraffi+soffitto+pressione).
 
 **Materiale.** Corda di sisal avvolta stretta è lo standard; il cartone va bene per i modelli orizzontali; la moquette da sola non basta, i gatti la ignorano dopo poco.
 

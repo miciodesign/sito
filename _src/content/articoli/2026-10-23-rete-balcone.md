@@ -84,7 +84,7 @@ Una rete in nylon trattata anti-UV cinque-sette anni al sole del sud, di più al
 
 ### Il gatto può arrampicarsi sulla rete e passare sopra?
 
-Se la rete arriva al soffitto no. Se il balcone è scoperto (ultimo piano) la rete deve chiudersi verso l'interno con un'ala orizzontale di 40-50 cm sulla sommità delle aste, come un catio.
+Se la rete arriva al soffitto no. Se il balcone è scoperto (ultimo piano) la rete deve chiudersi verso l'interno con un'ala orizzontale di 40-50 cm sulla sommità delle aste, come un catio (il progetto completo è in [come costruire un catio sul balcone](/balcone-e-finestre/come-costruire-catio-balcone/)).
 
 ### Rete o plexiglass?
 

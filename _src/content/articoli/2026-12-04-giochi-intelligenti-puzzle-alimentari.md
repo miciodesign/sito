@@ -13,7 +13,7 @@ Le regole di acqua, cibo, gioco e routine sono nella guida [il gatto d'appartame
 
 ## A cosa servono, in pratica
 
-Tre cose. **Rallentano il pasto**: un gatto che ingoia le crocchette e le vomita intere dieci minuti dopo, con un puzzle mangia in dieci-venti minuti e il problema sparisce in molti casi. **Occupano il tempo**: un pasto da un puzzle è una sessione di caccia, con ricerca, manipolazione e ricompensa, e un gatto che ha "cacciato" la colazione dorme invece di aprire i pensili o scalare le tende. **Aiutano a controllare il peso**: la stessa razione, divisa in tre o quattro puzzle sparsi per casa, fa muovere il gatto e lo fa arrivare a fine pasto sazio invece che in cerca d'altro. Non servono, invece, a "stancare" un gatto al posto del gioco con la bacchetta: sono un complemento, non un sostituto.
+Tre cose. **Rallentano il pasto**: un gatto che ingoia le crocchette e le vomita intere dieci minuti dopo, con un puzzle mangia in dieci-venti minuti e il problema sparisce in molti casi. **Occupano il tempo**: un pasto da un puzzle è una sessione di caccia, con ricerca, manipolazione e ricompensa, e un gatto che ha "cacciato" la colazione dorme invece di aprire i pensili o scalare le tende. **Aiutano a controllare il peso**: la stessa razione, divisa in tre o quattro puzzle sparsi per casa, fa muovere il gatto e lo fa arrivare a fine pasto sazio invece che in cerca d'altro. Non servono, invece, a "stancare" un gatto al posto del gioco con la bacchetta: sono un complemento, non un sostituto, e il resto della giornata di un gatto che si annoia è in [gatto annoiato in casa: 15 idee](/vita-quotidiana/gatto-annoiato-in-casa-15-idee/).
 
 ## I tipi di puzzle
 

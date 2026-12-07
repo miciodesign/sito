@@ -34,8 +34,8 @@ Nuova categoria `razze` da aggiungere in config.json (nome "Razze in appartament
 - [x] R8 Sacro di Birmania in appartamento · razze · 2026-11-29
 - [x] R9 Norvegese delle foreste: un arrampicatore in casa · razze · 2026-12-05
 - [x] R10 Scottish Fold in appartamento · razze · 2026-12-06
-- [ ] R11 Sphynx in casa: caldo, pulizia e compagnia
-- [ ] R12 Abissino in appartamento: il gatto che non sta mai fermo
+- [x] R11 Sphynx in casa: caldo, pulizia e compagnia · razze · 2026-12-12
+- [x] R12 Abissino in appartamento: il gatto che non sta mai fermo · razze · 2026-12-13
 - [ ] R13 Certosino in casa
 - [ ] R14 Siberiano in appartamento
 
@@ -77,11 +77,11 @@ Nuova categoria `razze` da aggiungere in config.json (nome "Razze in appartament
 - [x] 18 P Il gatto non usa il tiragraffi: come convincerlo · spazio-verticale · kw: gatto non usa tiragraffi · 2026-12-02
 - [x] 48 A Robot aspirapolvere e gatti: quali funzionano · arredo-e-pulizia · kw: robot aspirapolvere peli gatto · 2026-12-03
 - [x] 31 A Giochi intelligenti e puzzle alimentari: i migliori · vita-quotidiana · 2026-12-04
-- [ ] 13 A Mobili copri-lettiera: i migliori e come arieggiarli · lettiera
-- [ ] 17 A Alberi per gatti da soffitto: i migliori a pressione · spazio-verticale
-- [ ] 24 P Come costruire un catio sul balcone · balcone-e-finestre
-- [ ] 37 I Piante tossiche per gatti: l'elenco completo · convivenze
-- [ ] 32 P Gatto annoiato in casa: 15 idee che funzionano · vita-quotidiana
+- [x] 13 A Mobili copri-lettiera: i migliori e come arieggiarli · lettiera · kw: mobile copri lettiera · 2026-12-07
+- [x] 17 A Alberi per gatti da soffitto: i migliori a pressione · spazio-verticale · 2026-12-08
+- [x] 24 P Come costruire un catio sul balcone · balcone-e-finestre · 2026-12-09
+- [x] 37 I Piante tossiche per gatti: l'elenco completo · convivenze · 2026-12-10
+- [x] 32 P Gatto annoiato in casa: 15 idee che funzionano · vita-quotidiana · 2026-12-11
 - [ ] 38 I Piante sicure per gatti: 25 specie da tenere in casa · convivenze
 - [ ] 19 P Percorsi per gatti in una casa in affitto, senza forare · spazio-verticale
 - [ ] 26 A Gatto sul balcone d'inverno: cucce e ripari · balcone-e-finestre

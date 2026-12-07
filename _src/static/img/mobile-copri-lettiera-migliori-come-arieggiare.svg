@@ -1,0 +1,63 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 700" font-family="Outfit, Arial, sans-serif">
+<rect width="1200" height="700" fill="#fbfaf7"/>
+<text x="60" y="70" font-size="34" font-weight="700" fill="#24201b">Mobile copri lettiera: cosa deve avere</text>
+<text x="60" y="104" font-size="20" fill="#6a6359">Misure interne, ingresso sul lato corto, aria su due lati, ante che si aprono del tutto</text>
+<!-- pavimento -->
+<line x1="60" y1="600" x2="900" y2="600" stroke="#e7e2d9" stroke-width="4"/>
+<!-- mobile in sezione -->
+<g transform="translate(140,240)">
+<!-- corpo -->
+<rect x="0" y="0" width="560" height="320" rx="8" fill="#ffffff" stroke="#24201b" stroke-width="6"/>
+<!-- piano superiore -->
+<rect x="-12" y="-14" width="584" height="20" rx="6" fill="#24201b"/>
+<!-- gambe -->
+<rect x="20" y="320" width="18" height="40" fill="#24201b"/><rect x="522" y="320" width="18" height="40" fill="#24201b"/>
+<!-- fessure di ventilazione retro (in alto) -->
+<g fill="#4e7a66">
+<rect x="60" y="20" width="60" height="8" rx="4"/><rect x="140" y="20" width="60" height="8" rx="4"/><rect x="220" y="20" width="60" height="8" rx="4"/><rect x="300" y="20" width="60" height="8" rx="4"/><rect x="380" y="20" width="60" height="8" rx="4"/><rect x="460" y="20" width="60" height="8" rx="4"/>
+</g>
+<text x="280" y="56" font-size="14" fill="#4e7a66" font-weight="600" text-anchor="middle">fessure sul retro, in alto: l'aria esce</text>
+<!-- ingresso sul lato corto (sinistra) -->
+<path d="M0 120 L0 290 L70 290 L70 120 A35 35 0 0 0 0 120 Z" fill="#fbfaf7" stroke="#4e7a66" stroke-width="6"/>
+<text x="35" y="230" font-size="12" fill="#4e7a66" font-weight="600" text-anchor="middle">ingresso</text><text x="35" y="246" font-size="12" fill="#4e7a66" font-weight="600" text-anchor="middle">≥ 18 x 20</text>
+<!-- tappetino impermeabile -->
+<rect x="90" y="296" width="440" height="10" rx="4" fill="#4e7a66" opacity="0.5"/>
+<!-- lettiera dentro -->
+<rect x="130" y="190" width="360" height="106" rx="12" fill="#f7e8d9" stroke="#c2651d" stroke-width="6"/>
+<rect x="142" y="250" width="336" height="36" rx="6" fill="#e7cfb3"/>
+<text x="310" y="232" font-size="16" fill="#c2651d" font-weight="600" text-anchor="middle">lettiera ≥ 55-60 cm</text>
+<!-- gatto che entra -->
+<g fill="#c2651d" transform="translate(84,150)"><path d="M0 20 L4 0 L14 10 L26 10 L36 0 L40 20 A20 20 0 1 1 0 20 Z"/></g>
+<!-- freccia percorso -->
+<path d="M100 200 Q110 170 130 170" stroke="#c2651d" stroke-width="3" fill="none" stroke-dasharray="6 6"/>
+<!-- doppia anta frontale (indicata con linea tratteggiata sotto) -->
+<g stroke="#24201b" stroke-width="3" fill="none" stroke-dasharray="8 6"><path d="M90 330 Q140 380 280 380"/><path d="M530 330 Q480 380 340 380"/></g>
+<text x="310" y="405" font-size="14" fill="#6a6359" text-anchor="middle">doppia anta: la paletta senza sfilare la cassetta</text>
+<!-- quote -->
+<g stroke="#c2651d" stroke-width="3" fill="none"><path d="M130 160 H490"/><path d="M130 154 V166 M490 154 V166"/></g>
+<text x="310" y="150" font-size="14" fill="#c2651d" font-weight="600" text-anchor="middle">interno: lettiera + 5 cm per lato</text>
+<g stroke="#c2651d" stroke-width="3" fill="none"><path d="M600 20 V300"/><path d="M594 20 H606 M594 300 H606"/></g>
+<text x="612" y="165" font-size="14" fill="#c2651d" font-weight="600">≥ 45 cm</text>
+<text x="612" y="185" font-size="13" fill="#6a6359">se la lettiera è chiusa</text>
+<!-- spazio dal muro -->
+<line x1="-60" y1="-14" x2="-60" y2="360" stroke="#24201b" stroke-width="6"/>
+<g stroke="#4e7a66" stroke-width="3" fill="none"><path d="M-56 100 H-16"/><path d="M-56 94 V106 M-16 94 V106"/></g>
+<text x="-36" y="86" font-size="12" fill="#4e7a66" text-anchor="middle">3-5 cm</text>
+</g>
+<!-- scheda -->
+<g transform="translate(900,150)" font-size="15" fill="#24201b">
+<rect x="0" y="0" width="240" height="440" rx="16" fill="#ffffff" stroke="#e7e2d9" stroke-width="4"/>
+<text x="16" y="34" font-size="19" font-weight="700">Perché non puzzi</text>
+<text x="16" y="70"><tspan fill="#4e7a66" font-weight="700">Paletta</tspan>  2 volte al giorno</text>
+<text x="16" y="104"><tspan fill="#4e7a66" font-weight="700">Sabbia</tspan>  agglomerante</text><text x="16" y="124">a grumi solidi</text>
+<text x="16" y="158"><tspan fill="#4e7a66" font-weight="700">Aria</tspan>  fessure su 2 lati</text><text x="16" y="178">(o ante a persiana)</text>
+<text x="16" y="212"><tspan fill="#4e7a66" font-weight="700">Dentro</tspan>  niente sportello</text><text x="16" y="232">sulla lettiera</text>
+<text x="16" y="266"><tspan fill="#4e7a66" font-weight="700">Fondo</tspan>  tappetino</text><text x="16" y="286">impermeabile</text>
+<text x="16" y="320"><tspan fill="#4e7a66" font-weight="700">Cambio</tspan>  ogni 3-4 sett.</text>
+<rect x="16" y="344" width="208" height="2" fill="#e7e2d9"/>
+<text x="16" y="372" fill="#a53a2a" font-weight="600" font-size="14">✕ deodoranti profumati</text>
+<text x="16" y="396" fill="#a53a2a" font-weight="600" font-size="14">✕ pino, ammoniaca</text>
+<text x="16" y="420" fill="#a53a2a" font-weight="600" font-size="14">✕ due gatti, un ingresso</text>
+</g>
+<text x="60" y="672" font-size="16" fill="#6a6359">miciodesign.it · Confronta le misure interne, non quelle esterne: fra le due ci sono 6-10 cm.</text>
+</svg>
