@@ -1,9 +1,9 @@
 ---
-title: Eliminare l'odore di pipì di gatto da divano e tessuti: detergenti enzimatici e pulitori a confronto
+title: Come togliere l'odore di pipì di gatto dal divano
 slug: eliminare-odore-pipi-gatto-divano-tessuti-detergenti-enzimatici
 category: arredo-e-pulizia
 date: 2026-11-02
-description: Perché l'odore di pipì di gatto torna anche dopo aver lavato, come si toglie davvero da divano, materasso e tappeti con i detergenti enzimatici, e quando conviene un pulitore a iniezione-estrazione.
+description: Pipì di gatto sul divano, anche non sfoderabile: perché l'odore torna, come eliminarlo con un detergente enzimatico in 7 passi e quali prodotti funzionano.
 image: /assets/img/eliminare-odore-pipi-gatto-divano-tessuti-detergenti-enzimatici.svg
 image_png: /assets/img/eliminare-odore-pipi-gatto-divano-tessuti-detergenti-enzimatici.png
 ---

@@ -1,5 +1,5 @@
 ---
-title: Finestra a vasistas: il pericolo per i gatti e le protezioni che funzionano
+title: Finestre a vasistas e gatti: il pericolo e come proteggerle
 slug: finestra-vasistas-gatti-pericolo-protezioni
 category: balcone-e-finestre
 date: 2026-11-06

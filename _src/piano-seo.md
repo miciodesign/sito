@@ -60,6 +60,7 @@ Restano nell'ordine della coda in `piano-editoriale.md`. Già coperti: dove mett
 | 11/11/2026 | ~110 (somma per pagina) | 5 | 6 | 15 | n.d. | Più impressioni: guida lettiera 21, balcone 20, percorsi verticali 13, pipì divano 12 |
 | 18/11/2026 | ~250 (somma pagine, ultimi 28 gg) | 6 | n.d. | 15+ | n.d. | Primi clic da ricerca su articolo con prodotti: fontanelle 38 impr. / 2 clic. Lettiera 57, pipì divano 48, percorsi 41, balcone 38 |
 | 27/11/2026 | ~430 (somma pagine, 3 mesi) | ~11 | 25 | 15 | n.d. | Pipì divano 117 impr./1 clic; fontanelle 61/3; tiragraffi 57/1; lettiera 61; balcone 45; percorsi 43. Query top: vasistas 13, odore pipì divano 7, pulitore tessuti 6, pipì divano non sfoderabile 3 (nuova) |
+| 12/12/2026 | **768** (totale reale) | **16** | 82 | 21 | 16,9 | CTR 2,1%. Pipì divano 223 impr./2 clic; fontanelle 118/6; tiragraffi 111/2; lettiera 79/1; balcone 65; percorsi 56; fontanella senza fili 29. Query top: vasistas 23, detergente enzimatico 9, pulitore tessuti 9, odore pipì divano 8 |
 
 Obiettivo: 33 → 70 → 150 → 300 impressioni. Query reali al 07/11: pulitore tessuti gatti, finestre vasistas gatti, miglior detergente enzimatico urina gatto, pulire pipì gatto divano, miccio design.
 
@@ -75,4 +76,5 @@ Obiettivo: 33 → 70 → 150 → 300 impressioni. Query reali al 07/11: pulitore
 - 27/11/2026: query in crescita sul gruppo pipì/divano (7 varianti): aggiunta all'articolo la sezione 'divano non sfoderabile' + FAQ, senza cambiare titolo né URL.
 - 30/11/2026: pubblicati casa a misura di gatto (manifesto, link a tutti i pilastri), tende e gatti e robot aspirapolvere (gruppi arredo cat-friendly e divano/pulizia), gatto non usa tiragraffi (spazio verticale, link da graffia il divano e dal pilastro) e puzzle alimentari (vita quotidiana, link dal pilastro e dai distributori). Razze: Norvegese delle foreste e Scottish Fold.
 - 07/12/2026: pubblicati mobili copri-lettiera (gruppo arredo cat-friendly, link da lettiera bilocale, casa piccola e pilastro lettiera), alberi da soffitto a pressione (spazio verticale, link dal pilastro e dai tiragraffi alti), catio sul balcone (link dal pilastro balcone e dalla rete), piante tossiche (convivenze, link dal pilastro e dai prodotti pericolosi) e gatto annoiato (vita quotidiana, link dal pilastro e dai puzzle). Razze: Sphynx e Abissino.
+- 12/12/2026: titoli accorciati per aumentare i clic (CTR): pipì divano (223 impr., 2 clic) → 'Come togliere l'odore di pipì di gatto dal divano'; vasistas → 'Finestre a vasistas e gatti: il pericolo e come proteggerle'. URL invariati. Verificare a fine dicembre.
 - Prossima revisione: con gli screenshot di Search Console (Query e Pagine, ultimi 28 giorni).
