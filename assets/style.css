@@ -213,3 +213,11 @@ p{margin:0 0 1em}
 @media (max-width:700px){.cat-hero{min-height:420px}.cat-hero::before{background:linear-gradient(0deg,rgba(24,18,12,.85) 0%,rgba(24,18,12,.55) 55%,rgba(24,18,12,.15) 100%)}}
 /* Riquadro guida: illustrazione e testo affiancati */
 @media (min-width:900px){.pillar-card{display:grid;grid-template-columns:minmax(0,1.1fr) minmax(0,1fr);gap:32px;align-items:center}.pillar-card .pillar-img{margin:0}}
+
+/* In ricordo */
+.tribute{display:flex;gap:24px;align-items:center;margin:3rem 0 0;padding:20px 24px;border:1px solid var(--line);border-radius:16px;background:var(--paper)}
+.tribute img{flex:0 0 120px;width:120px;height:120px;border-radius:20px}
+.tribute h2{margin:.2rem 0 .4rem;font-size:24px}
+.tribute h2 span{font-weight:400;color:var(--muted);font-size:18px;margin-left:6px}
+.tribute p.muted{margin:0}
+@media (max-width:600px){.tribute{flex-direction:column;text-align:center}}
