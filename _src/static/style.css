@@ -221,3 +221,5 @@ p{margin:0 0 1em}
 .tribute h2 span{font-weight:400;color:var(--muted);font-size:18px;margin-left:6px}
 .tribute p.muted{margin:0}
 @media (max-width:600px){.tribute{flex-direction:column;text-align:center}}
+.tribute img{object-fit:cover}
+.photo-credit-inline{margin:.5rem 0 0;font-size:12px;color:var(--muted)}
