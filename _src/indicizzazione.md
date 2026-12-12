@@ -10,6 +10,10 @@ Registro delle pagine inviate a mano con "Richiedi indicizzazione". Limite prati
 
 ## Da inviare (ripartire da qui) · riordinata il 27/11 per priorità
 
+Subito (12/12, articoli di Natale):
+- https://miciodesign.it/convivenze/albero-natale-gatto-sicurezza-decorazioni/
+- https://miciodesign.it/vita-quotidiana/regali-per-gatti-appartamento-idee-utili/
+
 Oggi (27/11):
 1. https://miciodesign.it/arredo-e-pulizia/eliminare-odore-pipi-gatto-divano-tessuti-detergenti-enzimatici/ (aggiornato: sezione divano non sfoderabile)
 2. https://miciodesign.it/arredo-e-pulizia/miglior-detergente-enzimatico-urina-gatto/

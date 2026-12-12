@@ -1,0 +1,15 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 700" width="1200" height="700">
+<rect width="1200" height="700" fill="#fbfaf7"/>
+<text x="80" y="140" font-family="Outfit" font-weight="700" font-size="58" fill="#24201b">Regali per gatti di casa</text>
+<text x="80" y="200" font-family="Outfit" font-size="28" fill="#6b6258">12 idee utili per Natale, e i regali da evitare</text>
+<rect x="80" y="620" width="1040" height="3" fill="#ddd3c7"/>
+<text x="80" y="665" font-family="Outfit" font-size="22" fill="#c2651d">miciodesign.it</text>
+<g transform="translate(250 370)">
+<rect x="0" y="80" width="260" height="170" rx="10" fill="#c2651d"/><rect x="-14" y="40" width="288" height="56" rx="10" fill="#8f4a12"/>
+<rect x="112" y="40" width="36" height="210" fill="#e9b949"/>
+<path d="M130 40 C80 -20 40 10 70 40 Z M130 40 C180 -20 220 10 190 40 Z" fill="#e9b949"/></g>
+<g transform="translate(700 510)"><g fill="#24201b"><ellipse cx="0" cy="40" rx="46" ry="38"/><circle cx="0" cy="-18" r="30"/><path d="M-26 -34 L-24 -66 L-4 -44 Z M26 -34 L24 -66 L4 -44 Z"/><path d="M40 60 C80 64 86 30 66 18" stroke="#24201b" stroke-width="12" fill="none" stroke-linecap="round"/></g><circle cx="-11" cy="-20" r="4.5" fill="#e9b949"/><circle cx="11" cy="-20" r="4.5" fill="#e9b949"/></g>
+<g transform="translate(860 260)"><rect width="260" height="330" rx="14" fill="#e3ece6"/>
+<text x="24" y="52" font-family="Outfit" font-weight="600" font-size="24" fill="#4e7a66">Le idee utili</text>
+<text x="24" y="100" font-family="Outfit" font-size="22" fill="#24201b">posto in alto</text><text x="24" y="145" font-family="Outfit" font-size="22" fill="#24201b">finestra e sole</text><text x="24" y="190" font-family="Outfit" font-size="22" fill="#24201b">caccia e gioco</text><text x="24" y="235" font-family="Outfit" font-size="22" fill="#24201b">acqua che scorre</text><text x="24" y="280" font-family="Outfit" font-size="22" fill="#24201b">niente fili</text></g>
+</svg>
