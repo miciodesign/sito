@@ -4,15 +4,13 @@ Registro delle pagine inviate a mano con "Richiedi indicizzazione". Limite prati
 
 ## Inviate
 
+- 12/12/2026: albero di Natale e gatto, regali per gatti (Google e Bing)
+
 - 25/10/2026: le 6 guide principali, strumenti (prima versione), lettiere autopulenti, rete balcone migliori, fontanelle silenziose
 - 26/10/2026 (da confermare): tiragraffi alti stabili, lettiere chiuse
 - 28/10/2026: lettiere gatti grandi, sabbia agglomerante/vegetale/silicio (quota superata alla terza)
 
 ## Da inviare (ripartire da qui) · riordinata il 27/11 per priorità
-
-Subito (12/12, articoli di Natale):
-- https://miciodesign.it/convivenze/albero-natale-gatto-sicurezza-decorazioni/
-- https://miciodesign.it/vita-quotidiana/regali-per-gatti-appartamento-idee-utili/
 
 Oggi (27/11):
 1. https://miciodesign.it/arredo-e-pulizia/eliminare-odore-pipi-gatto-divano-tessuti-detergenti-enzimatici/ (aggiornato: sezione divano non sfoderabile)
