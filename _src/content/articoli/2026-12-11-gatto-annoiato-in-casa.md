@@ -29,7 +29,7 @@ Il punto di riferimento sono le linee guida AAFP/ISFM sui bisogni ambientali del
 
 ### 1. Due sessioni di caccia al giorno con la bacchetta (10 minuti, 0-15 euro)
 
-Il rimedio che da solo risolve metà dei casi. Non è "giocare": è una caccia completa, con la preda (una bacchetta con piume o un topo di stoffa legato a un filo) che si muove **come una preda**, cioè scappa, si nasconde dietro un mobile, si ferma, riparte, e **mai verso il gatto**. Finisce con la cattura e con un premio o il pasto: caccia, uccisione, cibo, sonno. Una sessione al mattino prima di uscire e una la sera prima di cena; a orari fissi, perché il gatto impara ad aspettarle e smette di inventarsi il resto. Il puntatore laser va bene solo se finisce su un gioco fisico che il gatto può afferrare: una caccia senza cattura è la frustrazione che stai cercando di curare.
+Il rimedio che da solo risolve metà dei casi (la tecnica completa è in [giocare col gatto: quanto, quando e con cosa](/vita-quotidiana/giocare-col-gatto-quanto-quando-con-cosa/)). Non è "giocare": è una caccia completa, con la preda (una bacchetta con piume o un topo di stoffa legato a un filo) che si muove **come una preda**, cioè scappa, si nasconde dietro un mobile, si ferma, riparte, e **mai verso il gatto**. Finisce con la cattura e con un premio o il pasto: caccia, uccisione, cibo, sonno. Una sessione al mattino prima di uscire e una la sera prima di cena; a orari fissi, perché il gatto impara ad aspettarle e smette di inventarsi il resto. Il puntatore laser va bene solo se finisce su un gioco fisico che il gatto può afferrare: una caccia senza cattura è la frustrazione che stai cercando di curare.
 
 ### 2. Pasti da cercare, non da trovare (puzzle alimentari, 0-25 euro)
 

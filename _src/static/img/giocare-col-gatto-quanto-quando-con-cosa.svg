@@ -1,0 +1,46 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 700" font-family="Outfit, Arial, sans-serif">
+<rect width="1200" height="700" fill="#fbfaf7"/>
+<text x="60" y="70" font-size="34" font-weight="700" fill="#24201b">Giocare col gatto: quanto, quando e con cosa</text>
+<text x="60" y="104" font-size="20" fill="#6a6359">Due sessioni da 10-15 minuti, all'alba e alla sera, chiuse sempre con cattura e pasto</text>
+<!-- timeline giornata -->
+<g transform="translate(80,200)">
+<line x1="0" y1="0" x2="1040" y2="0" stroke="#e7e2d9" stroke-width="8" stroke-linecap="round"/>
+<!-- sole alba -->
+<g transform="translate(120,0)"><circle cx="0" cy="0" r="26" fill="#c2651d"/><text x="0" y="6" font-size="16" fill="#fbfaf7" text-anchor="middle" font-weight="700">7:00</text><text x="0" y="-42" font-size="15" fill="#24201b" text-anchor="middle" font-weight="600">10-15 min di gioco</text><text x="0" y="52" font-size="13" fill="#6a6359" text-anchor="middle">poi colazione, poi sonno</text></g>
+<!-- giorno -->
+<g transform="translate(520,0)"><circle cx="0" cy="0" r="18" fill="#e7e2d9" stroke="#24201b" stroke-width="3"/><text x="0" y="-32" font-size="15" fill="#24201b" text-anchor="middle" font-weight="600">giornata: giochi da solo e puzzle</text><text x="0" y="46" font-size="13" fill="#6a6359" text-anchor="middle">tunnel, scatole, puzzle alimentare in rotazione</text></g>
+<!-- sera -->
+<g transform="translate(920,0)"><circle cx="0" cy="0" r="26" fill="#4e7a66"/><text x="0" y="6" font-size="15" fill="#fbfaf7" text-anchor="middle" font-weight="700">21:00</text><text x="0" y="-42" font-size="15" fill="#24201b" text-anchor="middle" font-weight="600">15 min di gioco, poi cena</text><text x="0" y="52" font-size="13" fill="#6a6359" text-anchor="middle">la sequenza che porta al sonno</text></g>
+</g>
+<!-- scena: bacchetta mossa via dal gatto, dietro il divano -->
+<line x1="80" y1="600" x2="1120" y2="600" stroke="#24201b" stroke-width="6"/>
+<!-- divano -->
+<g transform="translate(700,470)"><rect x="0" y="40" width="300" height="90" rx="14" fill="#e7e2d9"/><rect x="0" y="0" width="300" height="50" rx="12" fill="#d8d1c6"/><text x="150" y="155" font-size="13" fill="#6a6359" text-anchor="middle">la preda si nasconde dietro l'angolo</text></g>
+<!-- bacchetta -->
+<g stroke="#24201b" stroke-width="6" fill="none" stroke-linecap="round"><path d="M560 330 L720 300"/></g>
+<path d="M720 300 q60 40 20 150 q-10 30 -30 60" stroke="#6a6359" stroke-width="2" fill="none"/>
+<!-- piuma/preda vicino al divano -->
+<g transform="translate(700,505)" fill="#c2651d"><ellipse cx="0" cy="0" rx="22" ry="10"/><path d="M-22 0 q-20 -10 -30 -2 q10 6 30 4" /></g>
+<!-- freccia direzione "via dal gatto" -->
+<g stroke="#4e7a66" stroke-width="4" fill="none" stroke-linecap="round"><path d="M520 540 L640 530"/><path d="M625 520 L640 530 L626 542"/></g>
+<text x="580" y="570" font-size="13" fill="#4e7a66" font-weight="600" text-anchor="middle">via dal gatto, mai verso</text>
+<!-- gatto in agguato -->
+<g transform="translate(300,520)" fill="#24201b">
+<path d="M0 60 q10 -50 70 -56 q60 -4 110 20 q10 6 0 14 q-50 8 -110 12 q-50 2 -70 10 z"/>
+<circle cx="150" cy="28" r="28"/>
+<path d="M130 8 L124 -24 L150 -2 Z"/><path d="M170 8 L176 -24 L150 -2 Z"/>
+<g fill="#fbfaf7"><circle cx="142" cy="26" r="6"/><circle cx="162" cy="26" r="6"/></g>
+<g fill="#24201b"><circle cx="143" cy="26" r="4"/><circle cx="163" cy="26" r="4"/></g>
+<path d="M0 60 q-50 -10 -60 -60" stroke="#24201b" stroke-width="12" fill="none" stroke-linecap="round"/>
+<text x="80" y="110" font-size="13" fill="#6a6359" text-anchor="middle">attesa, sedere che ondeggia, balzo</text>
+</g>
+<!-- tre categorie a sinistra -->
+<g transform="translate(80,310)" font-size="14">
+<g><rect x="0" y="0" width="14" height="14" rx="3" fill="#c2651d"/><text x="22" y="12" fill="#24201b" font-weight="600">bacchetta</text><text x="22" y="30" fill="#6a6359">il gioco principale, con te</text></g>
+<g transform="translate(0,48)"><rect x="0" y="0" width="14" height="14" rx="3" fill="#4e7a66"/><text x="22" y="12" fill="#24201b" font-weight="600">lancio e rincorsa</text><text x="22" y="30" fill="#6a6359">palline, topolini, tappi</text></g>
+<g transform="translate(0,96)"><rect x="0" y="0" width="14" height="14" rx="3" fill="#24201b"/><text x="22" y="12" fill="#24201b" font-weight="600">da solo e puzzle</text><text x="22" y="30" fill="#6a6359">quando non ci sei, in rotazione</text></g>
+</g>
+<!-- laser -->
+<g transform="translate(880,330)"><circle cx="0" cy="0" r="8" fill="#a53a2a"/><text x="16" y="5" font-size="14" fill="#a53a2a" font-weight="600">laser: solo se finisce su una preda vera</text></g>
+<text x="60" y="672" font-size="16" fill="#6a6359">miciodesign.it · Caccia, cattura, pasto, pulizia, sonno. Le mani non sono prede</text>
+</svg>

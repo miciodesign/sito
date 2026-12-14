@@ -27,7 +27,7 @@ La maggior parte delle piante d'appartamento è innocua per i gatti o al massimo
 | Edera, mughetto, narciso, tulipano, giacinto (bulbi) | Tossicità variabile, bulbi i più pericolosi |
 | Cannabis, tabacco | Tossici |
 
-**Sicure, con cui riempire la casa:** erba gatta (Nepeta cataria) e erba per gatti (graminacee), valeriana, felce di Boston, calathea, maranta, peperomia, areca, kentia, chamaedorea, pilea, bromelie, orchidee (Phalaenopsis), violetta africana, basilico, rosmarino, timo, salvia, prezzemolo, fragole. L'elenco completo delle piante da evitare, in ordine di pericolo, è in [piante tossiche per gatti](/convivenze/piante-tossiche-per-gatti-elenco-completo/); una lista più lunga di piante sicure è nell'articolo dedicato, in arrivo.
+**Sicure, con cui riempire la casa:** erba gatta (Nepeta cataria) e erba per gatti (graminacee), valeriana, felce di Boston, calathea, maranta, peperomia, areca, kentia, chamaedorea, pilea, bromelie, orchidee (Phalaenopsis), violetta africana, basilico, rosmarino, timo, salvia, prezzemolo, fragole. L'elenco completo delle piante da evitare, in ordine di pericolo, è in [piante tossiche per gatti](/convivenze/piante-tossiche-per-gatti-elenco-completo/); una lista più lunga, con luce, acqua e posizione per ciascuna, è in [piante sicure per gatti: 25 specie](/convivenze/piante-sicure-per-gatti-25-specie/).
 
 Tre accorgimenti che valgono anche per le piante sicure: vasi pesanti o fissati, perché il gatto che ribalta il vaso è più frequente di quello che mangia la pianta; terriccio coperto con sassi o corteccia, altrimenti diventa una lettiera; una vaschetta di erba gatta sempre disponibile, così il bisogno di masticare verde si sfoga lì. [Erba gatta da coltivare](https://www.amazon.it/s?k=erba+gatta+semi+kit) · [Vasi antiribaltamento](https://www.amazon.it/s?k=vaso+pesante+ceramica+pianta+interno).
 
@@ -35,7 +35,7 @@ Se il gatto ha masticato una pianta tossica: foto della pianta, chiamata al vete
 
 ## L'arrivo di un neonato
 
-Il gatto non è geloso del bambino: è spaventato dai cambiamenti. Nuovi odori, nuovi rumori, nuovi mobili, orari saltati, attenzione che sparisce di colpo. Si prepara nei mesi prima, non il giorno del rientro dall'ospedale.
+Il gatto non è geloso del bambino: è spaventato dai cambiamenti. Nuovi odori, nuovi rumori, nuovi mobili, orari saltati, attenzione che sparisce di colpo. Si prepara nei mesi prima, non il giorno del rientro dall'ospedale; il programma mese per mese, con la cameretta, il primo incontro e le prime settimane, è in [gatto e neonato in casa: come preparare l'arrivo](/convivenze/gatto-e-neonato-in-casa-preparare-arrivo/).
 
 **Nei mesi prima:**
 

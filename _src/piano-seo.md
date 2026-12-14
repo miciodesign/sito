@@ -49,7 +49,7 @@ Metrica da seguire nei prossimi 2-3 mesi: impressioni totali (obiettivo 100 → 
 
 ## Altri gruppi
 
-Restano nell'ordine della coda in `piano-editoriale.md`. Già coperti: dove mettere la lettiera in un bilocale, percorsi verticali, mensole, rete balcone (con e senza fori), vasistas, piante sicure e tossiche (pilastro e strumento).
+Restano nell'ordine della coda in `piano-editoriale.md`. Già coperti: dove mettere la lettiera in un bilocale, percorsi verticali (anche in affitto senza forare), mensole, rete balcone (con e senza fori), vasistas, cucce da balcone per l'inverno, piante sicure e tossiche (pilastro, articoli e strumento), giocare col gatto, gatto e neonato.
 
 ## Monitoraggio settimanale (Search Console, ultimi 3 mesi)
 
@@ -77,4 +77,5 @@ Obiettivo: 33 → 70 → 150 → 300 impressioni. Query reali al 07/11: pulitore
 - 30/11/2026: pubblicati casa a misura di gatto (manifesto, link a tutti i pilastri), tende e gatti e robot aspirapolvere (gruppi arredo cat-friendly e divano/pulizia), gatto non usa tiragraffi (spazio verticale, link da graffia il divano e dal pilastro) e puzzle alimentari (vita quotidiana, link dal pilastro e dai distributori). Razze: Norvegese delle foreste e Scottish Fold.
 - 07/12/2026: pubblicati mobili copri-lettiera (gruppo arredo cat-friendly, link da lettiera bilocale, casa piccola e pilastro lettiera), alberi da soffitto a pressione (spazio verticale, link dal pilastro e dai tiragraffi alti), catio sul balcone (link dal pilastro balcone e dalla rete), piante tossiche (convivenze, link dal pilastro e dai prodotti pericolosi) e gatto annoiato (vita quotidiana, link dal pilastro e dai puzzle). Razze: Sphynx e Abissino.
 - 12/12/2026: titoli accorciati per aumentare i clic (CTR): pipì divano (223 impr., 2 clic) → 'Come togliere l'odore di pipì di gatto dal divano'; vasistas → 'Finestre a vasistas e gatti: il pericolo e come proteggerle'. URL invariati. Verificare a fine dicembre.
+- 14/12/2026: pubblicati piante sicure (convivenze, link dal pilastro e dalle piante tossiche), percorsi in affitto senza forare (spazio verticale, link dal pilastro e dagli alberi a pressione), cucce da balcone per l'inverno (A, link dal pilastro balcone), giocare col gatto (vita quotidiana, link dal pilastro e da gatto annoiato) e gatto e neonato (convivenze, link dal pilastro). Razze: Certosino (link dal Britannico) e Siberiano (link dal Norvegese).
 - Prossima revisione: con gli screenshot di Search Console (Query e Pagine, ultimi 28 giorni).

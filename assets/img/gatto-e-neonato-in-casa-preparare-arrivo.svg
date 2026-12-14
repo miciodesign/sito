@@ -1,0 +1,52 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 700" font-family="Outfit, Arial, sans-serif">
+<rect width="1200" height="700" fill="#fbfaf7"/>
+<text x="60" y="70" font-size="34" font-weight="700" fill="#24201b">Gatto e neonato in casa: la cameretta che funziona</text>
+<text x="60" y="104" font-size="20" fill="#6a6359">Culla con la rete, un posto alto per il gatto dalla parte opposta, tutto montato mesi prima</text>
+<!-- pavimento -->
+<line x1="80" y1="600" x2="1120" y2="600" stroke="#24201b" stroke-width="6"/>
+<!-- culla con rete -->
+<g transform="translate(220,380)">
+<rect x="0" y="0" width="260" height="140" rx="10" fill="#ffffff" stroke="#24201b" stroke-width="6"/>
+<g stroke="#24201b" stroke-width="4"><line x1="40" y1="0" x2="40" y2="140"/><line x1="80" y1="0" x2="80" y2="140"/><line x1="120" y1="0" x2="120" y2="140"/><line x1="160" y1="0" x2="160" y2="140"/><line x1="200" y1="0" x2="200" y2="140"/></g>
+<!-- rete -->
+<path d="M-6 -4 Q130 -40 266 -4 Z" fill="#f7e8d9" stroke="#c2651d" stroke-width="5"/>
+<g stroke="#c2651d" stroke-width="1.5" opacity="0.7"><line x1="30" y1="-12" x2="30" y2="-2"/><line x1="70" y1="-22" x2="70" y2="-2"/><line x1="110" y1="-28" x2="110" y2="-2"/><line x1="150" y1="-28" x2="150" y2="-2"/><line x1="190" y1="-22" x2="190" y2="-2"/><line x1="230" y1="-12" x2="230" y2="-2"/></g>
+<!-- gambe -->
+<rect x="20" y="140" width="12" height="80" fill="#24201b"/><rect x="228" y="140" width="12" height="80" fill="#24201b"/>
+<text x="130" y="250" font-size="14" fill="#c2651d" font-weight="600" text-anchor="middle">culla con la rete, montata mesi prima</text>
+</g>
+<!-- fasciatoio -->
+<g transform="translate(540,440)">
+<rect x="0" y="0" width="160" height="16" rx="4" fill="#e7e2d9" stroke="#24201b" stroke-width="3"/>
+<rect x="10" y="16" width="140" height="144" fill="#e7e2d9"/>
+<text x="80" y="190" font-size="14" fill="#6a6359" text-anchor="middle">fasciatoio</text>
+</g>
+<!-- posto alto per il gatto: mensola con cuscino dalla parte opposta -->
+<g transform="translate(840,0)">
+<rect x="0" y="300" width="200" height="12" rx="4" fill="#24201b"/>
+<rect x="30" y="286" width="140" height="14" rx="7" fill="#4e7a66"/>
+<rect x="60" y="400" width="140" height="12" rx="4" fill="#24201b"/>
+<rect x="120" y="500" width="100" height="12" rx="4" fill="#24201b"/>
+<g stroke="#e7e2d9" stroke-width="3" stroke-dasharray="6 6" fill="none"><path d="M170 500 Q150 460 130 400"/><path d="M130 400 Q110 360 100 312"/></g>
+<text x="100" y="560" font-size="14" fill="#4e7a66" font-weight="600" text-anchor="middle">posto alto dalla parte opposta</text>
+<text x="100" y="580" font-size="13" fill="#6a6359" text-anchor="middle">guarda da lontano, sta tranquillo</text>
+<!-- gatto sulla mensola -->
+<g transform="translate(70,240)" fill="#c2651d">
+<ellipse cx="40" cy="36" rx="44" ry="18"/><circle cx="-4" cy="24" r="18"/>
+<path d="M-18 10 L-22 -12 L-6 2 Z"/><path d="M10 10 L14 -12 L-2 2 Z"/>
+<path d="M84 36 q26 -6 26 -34" stroke="#c2651d" stroke-width="9" fill="none" stroke-linecap="round"/>
+</g>
+</g>
+<!-- linea di distanza -->
+<g stroke="#c2651d" stroke-width="3" fill="none" stroke-dasharray="8 6"><path d="M500 360 L840 320"/></g>
+<text x="670" y="330" font-size="13" fill="#c2651d" font-weight="600" text-anchor="middle">distanza e altezza</text>
+<!-- timeline mesi prima -->
+<g transform="translate(80,170)" font-size="14">
+<line x1="0" y1="0" x2="1040" y2="0" stroke="#e7e2d9" stroke-width="6"/>
+<g transform="translate(60,0)"><circle cx="0" cy="0" r="9" fill="#24201b"/><text x="0" y="-18" fill="#24201b" font-weight="600" text-anchor="middle">6-3 mesi prima</text><text x="0" y="30" fill="#6a6359" text-anchor="middle">mobili montati, suoni, odori, orari</text></g>
+<g transform="translate(400,0)"><circle cx="0" cy="0" r="9" fill="#4e7a66"/><text x="0" y="-18" fill="#24201b" font-weight="600" text-anchor="middle">3 mesi - 1 settimana</text><text x="0" y="30" fill="#6a6359" text-anchor="middle">posti alti, rifugio, cameretta decisa</text></g>
+<g transform="translate(720,0)"><circle cx="0" cy="0" r="9" fill="#c2651d"/><text x="0" y="-18" fill="#24201b" font-weight="600" text-anchor="middle">rientro</text><text x="0" y="30" fill="#6a6359" text-anchor="middle">prima l'odore, poi il gatto decide</text></g>
+<g transform="translate(980,0)"><circle cx="0" cy="0" r="9" fill="#24201b"/><text x="0" y="-18" fill="#24201b" font-weight="600" text-anchor="middle">prime settimane</text><text x="0" y="30" fill="#6a6359" text-anchor="middle">10 min al giorno per lui</text></g>
+</g>
+<text x="60" y="672" font-size="16" fill="#6a6359">miciodesign.it · Non è gelosia, è cambiamento. Mai soli insieme nei primi mesi, una via di fuga in alto in ogni stanza</text>
+</svg>

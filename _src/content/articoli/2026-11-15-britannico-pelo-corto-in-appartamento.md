@@ -82,6 +82,6 @@ Poco e a gradini. Gli piacciono i posti rialzati ma non salta da terra a grandi 
 
 ### Britannico o Certosino?
 
-Si somigliano nel colore blu, ma il Certosino è più snello, più agile e più "cacciatore", con un pelo diverso al tatto. Il Britannico è più rotondo, più tranquillo e più sedentario. Per un appartamento vanno bene entrambi; la differenza è quanta iniziativa di gioco dovrai metterci tu.
+Si somigliano nel colore blu, ma il Certosino è più snello, più agile e più "cacciatore", con un pelo diverso al tatto. Il Britannico è più rotondo, più tranquillo e più sedentario. Per un appartamento vanno bene entrambi; la differenza è quanta iniziativa di gioco dovrai metterci tu. La scheda del Certosino è in [Certosino in casa](/razze/certosino-in-casa/).
 
 </div>

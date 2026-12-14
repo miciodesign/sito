@@ -80,7 +80,7 @@ Moltissimo in muta (primavera e autunno), quando va pettinato ogni giorno; poco 
 
 ### Norvegese o Maine Coon: che differenza c'è in casa?
 
-Il Maine Coon è più "cane", più vocale e più legato alle persone; il Norvegese è più indipendente, più arrampicatore e scende dagli alberi a testa in giù. Entrambi hanno bisogno di altezza, lettiere grandi e un aspirapolvere serio.
+Il Maine Coon è più "cane", più vocale e più legato alle persone; il Norvegese è più indipendente, più arrampicatore e scende dagli alberi a testa in giù. Entrambi hanno bisogno di altezza, lettiere grandi e un aspirapolvere serio. Il terzo gigante del nord, più compatto e amante dell'acqua, è il [Siberiano](/razze/siberiano-in-appartamento/).
 
 ### Va d'accordo con bambini, cani e altri gatti?
 

@@ -45,6 +45,13 @@ Aggiunti il 07/12:
 24. https://miciodesign.it/convivenze/piante-tossiche-per-gatti-elenco-completo/
 25. https://miciodesign.it/vita-quotidiana/gatto-annoiato-in-casa-15-idee/
 
+Aggiunti il 14/12:
+26. https://miciodesign.it/convivenze/piante-sicure-per-gatti-25-specie/
+27. https://miciodesign.it/spazio-verticale/percorsi-gatti-casa-affitto-senza-forare/
+28. https://miciodesign.it/balcone-e-finestre/gatto-balcone-inverno-cucce-ripari/
+29. https://miciodesign.it/vita-quotidiana/giocare-col-gatto-quanto-quando-con-cosa/
+30. https://miciodesign.it/convivenze/gatto-e-neonato-in-casa-preparare-arrivo/
+
 Il resto (pagine più vecchie e schede razze) lo trova Google dalla sitemap: non serve inviarle a mano.
 
 Dopo ogni lunedì il compito automatico aggiunge qui gli articoli nuovi.

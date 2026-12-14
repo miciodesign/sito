@@ -36,8 +36,8 @@ Nuova categoria `razze` da aggiungere in config.json (nome "Razze in appartament
 - [x] R10 Scottish Fold in appartamento · razze · 2026-12-06
 - [x] R11 Sphynx in casa: caldo, pulizia e compagnia · razze · 2026-12-12
 - [x] R12 Abissino in appartamento: il gatto che non sta mai fermo · razze · 2026-12-13
-- [ ] R13 Certosino in casa
-- [ ] R14 Siberiano in appartamento
+- [x] R13 Certosino in casa: il gatto silenzioso che caccia dal davanzale · razze · 2026-12-19
+- [x] R14 Siberiano in appartamento: un saltatore con il pelo da inverno russo · razze · 2026-12-20
 
 ## Coda, in ordine di pubblicazione (5 a settimana)
 
@@ -82,11 +82,11 @@ Nuova categoria `razze` da aggiungere in config.json (nome "Razze in appartament
 - [x] 24 P Come costruire un catio sul balcone · balcone-e-finestre · 2026-12-09
 - [x] 37 I Piante tossiche per gatti: l'elenco completo · convivenze · 2026-12-10
 - [x] 32 P Gatto annoiato in casa: 15 idee che funzionano · vita-quotidiana · 2026-12-11
-- [ ] 38 I Piante sicure per gatti: 25 specie da tenere in casa · convivenze
-- [ ] 19 P Percorsi per gatti in una casa in affitto, senza forare · spazio-verticale
-- [ ] 26 A Gatto sul balcone d'inverno: cucce e ripari · balcone-e-finestre
-- [ ] 33 I Giocare col gatto: quanto, quando e con cosa · vita-quotidiana
-- [ ] 39 I Gatto e neonato in casa: come preparare l'arrivo · convivenze
+- [x] 38 I Piante sicure per gatti: 25 specie da tenere in casa · convivenze · 2026-12-14
+- [x] 19 P Percorsi per gatti in una casa in affitto, senza forare · spazio-verticale · 2026-12-15
+- [x] 26 A Gatto sul balcone d'inverno: cucce e ripari · balcone-e-finestre · 2026-12-16
+- [x] 33 I Giocare col gatto: quanto, quando e con cosa · vita-quotidiana · 2026-12-17
+- [x] 39 I Gatto e neonato in casa: come preparare l'arrivo · convivenze · 2026-12-18
 - [ ] 20 A Amache da finestra: le migliori e quanto reggono · spazio-verticale
 - [ ] 30 A Ciotole rialzate e antiscivolo: servono davvero · vita-quotidiana
 - [ ] 34 P Il gatto miagola di notte: cause e soluzioni · vita-quotidiana

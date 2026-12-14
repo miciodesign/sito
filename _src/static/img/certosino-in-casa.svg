@@ -1,0 +1,63 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 700" font-family="Outfit, Arial, sans-serif">
+<rect width="1200" height="700" fill="#fbfaf7"/>
+<text x="60" y="70" font-size="34" font-weight="700" fill="#24201b">Certosino in casa</text>
+<text x="60" y="104" font-size="20" fill="#6a6359">Il gatto silenzioso che caccia dal davanzale: una finestra, dieci minuti di caccia al giorno</text>
+<!-- pavimento -->
+<line x1="70" y1="600" x2="1130" y2="600" stroke="#e7e2d9" stroke-width="4"/>
+<!-- finestra grande -->
+<g transform="translate(560,150)">
+<rect x="0" y="0" width="420" height="300" fill="#ffffff" stroke="#24201b" stroke-width="6"/>
+<line x1="210" y1="0" x2="210" y2="300" stroke="#24201b" stroke-width="4"/>
+<line x1="0" y1="150" x2="420" y2="150" stroke="#24201b" stroke-width="4"/>
+<!-- vista: tetti e uccello -->
+<g fill="#e7e2d9"><path d="M10 140 l60 -50 l60 50 z"/><path d="M230 140 l50 -40 l50 40 z"/><rect x="330" y="100" width="80" height="40"/></g>
+<g stroke="#24201b" stroke-width="3" fill="none" stroke-linecap="round"><path d="M300 60 q10 -12 20 0 q10 -12 20 0"/><path d="M120 40 q10 -12 20 0 q10 -12 20 0"/></g>
+<!-- davanzale con cuccia -->
+<rect x="-20" y="300" width="460" height="16" fill="#e7e2d9" stroke="#24201b" stroke-width="3"/>
+<rect x="60" y="284" width="300" height="18" rx="8" fill="#c2651d"/>
+<rect x="70" y="316" width="14" height="24" rx="3" fill="#8a8a8a"/><rect x="336" y="316" width="14" height="24" rx="3" fill="#8a8a8a"/>
+<text x="210" y="370" font-size="13" fill="#6a6359" text-anchor="middle">cuccia da davanzale: il suo cinema</text>
+</g>
+<!-- gatto certosino sul davanzale: compatto, torace largo, testa tonda con guance, occhi rame -->
+<g transform="translate(640,230)">
+<!-- coda -->
+<path d="M270 190 q50 -10 60 -60" stroke="#7d8591" stroke-width="22" fill="none" stroke-linecap="round"/>
+<!-- corpo in posizione da sfinge -->
+<path d="M40 200 q-10 -80 70 -100 q90 -20 170 10 q30 20 20 90 z" fill="#7d8591"/>
+<!-- zampe anteriori distese -->
+<rect x="20" y="170" width="110" height="30" rx="15" fill="#7d8591"/>
+<rect x="60" y="176" width="100" height="26" rx="13" fill="#8c95a1"/>
+<!-- collo e testa -->
+<circle cx="80" cy="80" r="58" fill="#7d8591"/>
+<!-- guance -->
+<circle cx="48" cy="100" r="26" fill="#7d8591"/><circle cx="112" cy="100" r="26" fill="#7d8591"/>
+<!-- orecchie medie, distanziate -->
+<path d="M36 40 L26 -8 L70 26 Z" fill="#7d8591"/><path d="M124 40 L134 -8 L90 26 Z" fill="#7d8591"/>
+<path d="M40 36 L34 4 L62 28 Z" fill="#c9b8ae"/><path d="M120 36 L126 4 L98 28 Z" fill="#c9b8ae"/>
+<!-- occhi rame -->
+<circle cx="60" cy="78" r="11" fill="#c2651d"/><circle cx="100" cy="78" r="11" fill="#c2651d"/>
+<circle cx="61" cy="78" r="4" fill="#24201b"/><circle cx="101" cy="78" r="4" fill="#24201b"/>
+<!-- naso e sorriso -->
+<path d="M76 98 l8 6 l-8 6 l-8 -6 z" fill="#5c646e"/>
+<path d="M80 110 q-10 10 -20 2 M80 110 q10 10 20 2" stroke="#5c646e" stroke-width="3" fill="none" stroke-linecap="round"/>
+<!-- baffi -->
+<g stroke="#e7e2d9" stroke-width="2"><line x1="40" y1="104" x2="-10" y2="96"/><line x1="40" y1="112" x2="-10" y2="116"/><line x1="120" y1="104" x2="170" y2="96"/><line x1="120" y1="112" x2="170" y2="116"/></g>
+</g>
+<!-- scheda a sinistra -->
+<g transform="translate(60,170)" font-size="16">
+<g><text x="0" y="0" fill="#24201b" font-weight="700">Carattere in casa</text><text x="0" y="24" fill="#6a6359">calmo, silenzioso, cacciatore</text></g>
+<g transform="translate(0,70)"><text x="0" y="0" fill="#24201b" font-weight="700">Spazio verticale</text><text x="0" y="24" fill="#6a6359">medio: davanzale, mensole a 150-180 cm</text></g>
+<g transform="translate(0,140)"><text x="0" y="0" fill="#24201b" font-weight="700">Gioco</text><text x="0" y="24" fill="#6a6359">2 x 10 min, preda a terra, lunghe attese</text></g>
+<g transform="translate(0,210)"><text x="0" y="0" fill="#24201b" font-weight="700">Pelo</text><text x="0" y="24" fill="#6a6359">doppio e lanoso: guanto, mute abbondanti</text></g>
+<g transform="translate(0,280)"><text x="0" y="0" fill="#24201b" font-weight="700">Monolocale</text><text x="0" y="24" fill="#4e7a66" font-weight="600">sì, con una finestra e i puzzle</text></g>
+<g transform="translate(0,350)"><text x="0" y="0" fill="#24201b" font-weight="700">Da solo di giorno</text><text x="0" y="24" fill="#4e7a66" font-weight="600">regge bene, vuole la routine</text></g>
+</g>
+<!-- tiragraffi a destra della finestra -->
+<g transform="translate(1040,380)">
+<rect x="-40" y="210" width="80" height="10" rx="4" fill="#24201b"/>
+<rect x="-10" y="40" width="20" height="170" fill="#d9c7a3"/>
+<rect x="-36" y="26" width="72" height="14" rx="6" fill="#24201b"/>
+<text x="0" y="245" font-size="12" fill="#6a6359" text-anchor="middle">tiragraffi stabile</text>
+</g>
+<text x="60" y="672" font-size="16" fill="#6a6359">miciodesign.it · Illustrazione schematica. Niente salute né prezzi: solo come vive in casa</text>
+</svg>

@@ -69,7 +69,7 @@ Il tiragraffi ha due funzioni: far farsi le unghie e offrire un posto in alto. Q
 
 **Il bilocale con una parete libera.** Quattro mensole a scala che salgono dal tiragraffi fino a una mensola lunga (60 cm) a 1,8 metri, che corre lungo la parete verso la finestra. Costo 80-150 € tutto compreso, 6 buchi nel muro, un pomeriggio di lavoro.
 
-**La casa in affitto, zero buchi.** Un tiragraffi a pressione pavimento-soffitto accanto alla libreria, con la libreria stessa che diventa parte del percorso: il ripiano più alto liberato e coperto con un tappetino antiscivolo, un cuscino sull'armadio raggiungibile dal tiragraffi. Costo 100-200 €, nessun segno sul muro.
+**La casa in affitto, zero buchi.** Un tiragraffi a pressione pavimento-soffitto accanto alla libreria, con la libreria stessa che diventa parte del percorso: il ripiano più alto liberato e coperto con un tappetino antiscivolo, un cuscino sull'armadio raggiungibile dal tiragraffi. Costo 100-200 €, nessun segno sul muro. Il progetto completo, con mensole a morsetto, adesivi strutturali e un esempio in un bilocale, è in [percorsi per gatti in una casa in affitto, senza forare](/spazio-verticale/percorsi-gatti-casa-affitto-senza-forare/).
 
 **La casa con due gatti.** Due percorsi separati che si incontrano in un solo punto largo (una mensola da 80 cm o il top di un mobile) e proseguono ciascuno verso la propria destinazione: una finestra per uno, un posto caldo per l'altro. Così ognuno ha una via di fuga e nessuno resta bloccato.
 

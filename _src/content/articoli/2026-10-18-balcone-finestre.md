@@ -65,7 +65,7 @@ Il davanzale interno può diventare un posto bellissimo se è protetto: un'amaca
 Un balcone chiuso dalla rete è già un "catio", il recinto all'aperto per gatti. Per farlo diventare il suo posto preferito bastano pochi elementi:
 
 - **Un punto alto** per guardare la strada: una mensola, una cassetta rovesciata, un tiragraffi da esterno.
-- **Ombra e riparo**: d'estate un angolo sempre in ombra e una ciotola d'acqua; d'inverno una cuccia coibentata da esterno, chiusa su tre lati, con l'ingresso lontano dal vento.
+- **Ombra e riparo**: d'estate un angolo sempre in ombra e una ciotola d'acqua; d'inverno una cuccia coibentata da esterno, chiusa su tre lati, con l'ingresso lontano dal vento (i modelli e come sistemarla sono in [gatto sul balcone d'inverno: cucce e ripari](/balcone-e-finestre/gatto-balcone-inverno-cucce-ripari/)).
 - **Pavimento non bollente**: le piastrelle scure d'estate scottano; un tappeto da esterno o un pezzo di legno risolve.
 - **Piante sicure**: erba gatta, nepeta, valeriana, timo, rosmarino, lavanda. Niente gigli, oleandro, dieffenbachia, stella di Natale (la lista completa è nella guida sulle [convivenze](/convivenze/)).
 - **Una via per rientrare sempre**: una gattaiola nella porta-finestra o la porta lasciata socchiusa con un fermo; un gatto chiuso fuori d'inverno o sotto il sole è un rischio.

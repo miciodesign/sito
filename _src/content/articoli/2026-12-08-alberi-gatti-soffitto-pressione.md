@@ -9,7 +9,7 @@ image_png: /assets/img/alberi-gatti-soffitto-pressione-migliori.png
 ---
 Un albero per gatti da soffitto a pressione è un palo che si blocca fra pavimento e soffitto come una tenda da doccia, con piattaforme, cucce e amache lungo tutta l'altezza. Occupa 40 x 40 cm di pavimento, arriva a 2,5-3 metri e **non richiede fori**: per questo lo cercano soprattutto chi vive in affitto, chi ha una casa piccola e chi ha un gatto che scala le tende perché non ha altro da scalare. Funziona bene, a patto di capire due cose prima di comprarlo: il sistema a pressione tiene solo su certi soffitti, e la maggior parte dei modelli economici è dichiarata per gatti fino a 4-5 chili. Qui trovi come funziona il fissaggio, su quali soffitti sta in piedi, otto modelli in vendita in Italia a confronto, quale scegliere e come montarlo in modo che non oscilli.
 
-Le regole generali su altezze, percorsi e punti di osservazione sono nella guida [mensole, tiragraffi e percorsi](/spazio-verticale/casa-percorsi-verticali-gatto/); se invece cerchi un tiragraffi classico che non si ribalti, il confronto è in [i migliori tiragraffi alti e stabili](/spazio-verticale/migliori-tiragraffi-alti-stabili/).
+Le regole generali su altezze, percorsi e punti di osservazione sono nella guida [mensole, tiragraffi e percorsi](/spazio-verticale/casa-percorsi-verticali-gatto/); se invece cerchi un tiragraffi classico che non si ribalti, il confronto è in [i migliori tiragraffi alti e stabili](/spazio-verticale/migliori-tiragraffi-alti-stabili/); come inserire l'albero in un percorso completo senza un solo tassello è in [percorsi per gatti in una casa in affitto](/spazio-verticale/percorsi-gatti-casa-affitto-senza-forare/).
 
 ## Come funziona il fissaggio a pressione, e dove tiene
 

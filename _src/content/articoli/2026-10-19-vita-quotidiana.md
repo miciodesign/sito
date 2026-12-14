@@ -40,7 +40,7 @@ Di cosa dare da mangiare parla il veterinario. Di dove e quando, parla questa gu
 
 Il gioco per un gatto d'appartamento non è intrattenimento, è l'unica caccia che farà nella vita. Un gatto che non gioca abbastanza miagola di notte, graffia i mobili, aggredisce caviglie e si lecca troppo.
 
-**Quanto.** Due sessioni al giorno di 10-15 minuti di gioco attivo, cioè con te. Non sono molte: sono la durata di due caffè.
+**Quanto.** Due sessioni al giorno di 10-15 minuti di gioco attivo, cioè con te. Non sono molte: sono la durata di due caffè. Come muovere la preda, perché il laser da solo non basta e come chiudere ogni sessione è in [giocare col gatto: quanto, quando e con cosa](/vita-quotidiana/giocare-col-gatto-quanto-quando-con-cosa/).
 
 **Quando.** Al mattino presto e alla sera, quando il gatto è naturalmente più attivo. La sessione serale, seguita dal pasto, è il modo più efficace per avere un gatto che dorme la notte: caccia, mangia, si lava, dorme, è la sequenza naturale.
 
