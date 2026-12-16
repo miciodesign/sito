@@ -2,7 +2,7 @@
 title: Certosino in casa: il gatto silenzioso che caccia dal davanzale
 slug: certosino-in-casa
 category: razze
-date: 2026-12-19
+date: 2026-12-14
 description: Il Certosino in casa: calmo, silenzioso, indipendente e cacciatore. Carattere in appartamento, spazio verticale medio, gioco e compagnia, pelo lanoso e muta, monolocale sì o no, cosa serve in casa.
 image: /assets/img/certosino-in-casa.svg
 image_png: /assets/img/certosino-in-casa.png

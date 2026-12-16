@@ -154,6 +154,10 @@ def load_articles() -> list[dict]:
         meta, body = parse_front_matter(path.read_text(encoding="utf-8"))
         if meta.get("draft") == "true":
             continue
+        today = dt.date.today().isoformat()
+        if meta.get("date", today) > today:
+            print(f"Attenzione: {path.name} ha data futura {meta['date']}, uso {today}")
+            meta["date"] = today
         html_body, toc = render_markdown(body)
         html_body = mark_external_links(add_amazon_tag(html_body))
         cat = next(c for c in CONFIG["categories"] if c["slug"] == meta["category"])

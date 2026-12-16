@@ -2,7 +2,7 @@
 title: Gatto e neonato in casa: come preparare l'arrivo, mese per mese
 slug: gatto-e-neonato-in-casa-preparare-arrivo
 category: convivenze
-date: 2026-12-18
+date: 2026-12-14
 description: Gatto e neonato in casa: come preparare il gatto nei mesi prima, cosa cambiare in casa (cameretta, lettiera, posti alti), il primo incontro e le prime settimane. Solo quello che funziona.
 image: /assets/img/gatto-e-neonato-in-casa-preparare-arrivo.svg
 image_png: /assets/img/gatto-e-neonato-in-casa-preparare-arrivo.png

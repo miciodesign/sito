@@ -2,7 +2,7 @@
 title: Percorsi per gatti in una casa in affitto: come farli senza forare i muri
 slug: percorsi-gatti-casa-affitto-senza-forare
 category: spazio-verticale
-date: 2026-12-15
+date: 2026-12-14
 description: Percorsi per gatti senza forare: alberi a pressione, mobili usati come gradini, mensole a morsetto e adesivi strutturali. Il progetto passo per passo per una casa in affitto, con misure e costi.
 image: /assets/img/percorsi-gatti-casa-affitto-senza-forare.svg
 image_png: /assets/img/percorsi-gatti-casa-affitto-senza-forare.png

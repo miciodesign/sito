@@ -2,7 +2,7 @@
 title: Siberiano in appartamento: un saltatore con il pelo da inverno russo
 slug: siberiano-in-appartamento
 category: razze
-date: 2026-12-20
+date: 2026-12-14
 description: Il Siberiano in appartamento: grande, atletico, affettuoso, ama l'acqua. Carattere in casa, spazio verticale alto e robusto, gioco e compagnia, pelo triplo e muta, monolocale sì o no, cosa serve.
 image: /assets/img/siberiano-in-appartamento.svg
 image_png: /assets/img/siberiano-in-appartamento.png

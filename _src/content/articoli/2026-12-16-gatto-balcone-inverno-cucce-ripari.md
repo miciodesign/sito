@@ -2,7 +2,7 @@
 title: Gatto sul balcone d'inverno: le migliori cucce da esterno, riscaldate e coibentate
 slug: gatto-balcone-inverno-cucce-ripari
 category: balcone-e-finestre
-date: 2026-12-16
+date: 2026-12-14
 description: Gatto sul balcone d'inverno: quando può stare fuori, come si fa un riparo che tiene caldo e 9 cucce da esterno coibentate e riscaldate in vendita in Italia a confronto, con prezzi e consigli.
 image: /assets/img/gatto-balcone-inverno-cucce-ripari.svg
 image_png: /assets/img/gatto-balcone-inverno-cucce-ripari.png

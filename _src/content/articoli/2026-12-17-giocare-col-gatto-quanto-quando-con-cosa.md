@@ -2,7 +2,7 @@
 title: Giocare col gatto: quanto, quando e con cosa (e perché il laser non basta)
 slug: giocare-col-gatto-quanto-quando-con-cosa
 category: vita-quotidiana
-date: 2026-12-17
+date: 2026-12-14
 description: Giocare col gatto d'appartamento: quanti minuti al giorno, in quali orari funziona, con quali giochi e come muoverli perché li insegua. La sequenza caccia-cattura-pasto e gli errori più comuni.
 image: /assets/img/giocare-col-gatto-quanto-quando-con-cosa.svg
 image_png: /assets/img/giocare-col-gatto-quanto-quando-con-cosa.png
