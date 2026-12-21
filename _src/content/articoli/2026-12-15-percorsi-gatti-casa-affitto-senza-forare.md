@@ -42,7 +42,7 @@ Dove c'è un bordo si può stringere: il davanzale, il top della libreria, la te
 
 Sul **termosifone** le amache a ganci (reggono 7-10 kg) sono il gradino basso più facile di tutti, e d'inverno diventano il posto preferito. Sulla **ringhiera di una scala interna** o sul **montante di una scaffalatura metallica** (le Ikea Omar, le scaffalature da garage) le piattaforme si fissano con fascette e morsetti da tubo, e una scaffalatura metallica da 50 euro, messa contro il muro e caricata in basso con libri o scatole, è un albero per gatti di 2 metri con cinque piani regolabili.
 
-Le **ventose** no: per una cuccia alla finestra che deve reggere un gatto, le ventose cedono con il freddo e con la condensa, di solito di notte. Vanno bene per una mensolina di passaggio da 2 chili, non per il posto dove dorme.
+Le **ventose** no: per una cuccia alla finestra che deve reggere un gatto, le ventose cedono con il freddo e con la condensa, di solito di notte. Vanno bene per una mensolina di passaggio da 2 chili, non per il posto dove dorme. Se vuoi provarci lo stesso, come montarle perché tengano il più possibile e quali modelli reggono davvero è in [amache da finestra per gatti](/spazio-verticale/amache-finestra-gatti-migliori-quanto-reggono/).
 
 ## Passo 5: gli adesivi strutturali, con criterio
 

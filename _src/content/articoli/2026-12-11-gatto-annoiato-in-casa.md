@@ -81,7 +81,7 @@ I video per gatti con uccelli e topi funzionano per molti gatti, per 10-20 minut
 
 ### 14. Routine prevedibile (0 euro)
 
-Pasti, gioco e coccole agli stessi orari ogni giorno. Un gatto che sa che la caccia arriva alle 19 non la chiede alle 5 del mattino. Le linee guida ISFM mettono la prevedibilità delle interazioni fra i cinque pilastri, e nell'esperienza di chiunque viva con un gatto, la noia cala quando la giornata ha una forma.
+Pasti, gioco e coccole agli stessi orari ogni giorno. Un gatto che sa che la caccia arriva alle 19 non la chiede alle 5 del mattino; se la chiede lo stesso, il piano di due settimane è in [il gatto miagola di notte](/vita-quotidiana/gatto-miagola-di-notte-cause-soluzioni/). Le linee guida ISFM mettono la prevedibilità delle interazioni fra i cinque pilastri, e nell'esperienza di chiunque viva con un gatto, la noia cala quando la giornata ha una forma.
 
 ### 15. Un secondo gatto, nei casi giusti (costo: un altro gatto)
 

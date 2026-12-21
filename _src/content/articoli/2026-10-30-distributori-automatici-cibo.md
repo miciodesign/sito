@@ -25,7 +25,7 @@ Il distributore è uno dei quattro pezzi della routine quotidiana di un gatto ch
 
 **Anti-inceppamento e anti-zampa.** Il gatto che infila la zampa nello scivolo e tira fuori le crocchette è un classico. Scivolo curvo o con sportellino, serbatoio con chiusura a scatto o con blocco, perché il coperchio aperto a zampate è un classico anche quello.
 
-**L'app è utile solo se serve a qualcosa.** Vedere dall'ufficio che il pasto è stato erogato, cambiare orario mentre sei in viaggio, ricevere l'avviso di serbatoio vuoto: queste tre cose valgono i venti o trenta euro in più. La telecamera e il "registra la tua voce" quasi mai.
+**L'app è utile solo se serve a qualcosa.** Vedere dall'ufficio che il pasto è stato erogato, cambiare orario mentre sei in viaggio, ricevere l'avviso di serbatoio vuoto: queste tre cose valgono i venti o trenta euro in più. La telecamera e il "registra la tua voce" quasi mai: se vuoi davvero vedere il gatto mentre sei fuori, una telecamera separata messa in alto fa meglio, e i modelli sono in [telecamere per gatti](/vita-quotidiana/telecamere-per-gatti-migliori-vederlo-da-fuori/).
 
 ## Il confronto
 

@@ -36,6 +36,8 @@ Il regalo migliore per un gatto d'appartamento non è quello più carino nella v
 
 12. **Un guanto o una spazzola adatta al suo pelo.** Spazzolare d'inverno, quando i gatti di casa perdono pelo tutto l'anno, riduce i boli di pelo e i peli sul divano. Come tenere a bada quelli che restano è in [come togliere i peli di gatto da divano e vestiti](/arredo-e-pulizia/togliere-peli-gatto-divano-vestiti-lenzuola/). [Cerca su Amazon](https://www.amazon.it/s?k=guanto+spazzola+peli+gatto).
 
+Un regalo in più, per chi lo lascia solo molte ore al giorno, è in realtà per il padrone: una piccola telecamera da interni da 30-50 euro per vederlo da fuori, scelta con i criteri in [telecamere per gatti](/vita-quotidiana/telecamere-per-gatti-migliori-vederlo-da-fuori/) (e senza il lancio di croccantini).
+
 ## I regali da evitare
 
 - **Giochi con fili, nastri, elastici o piccole parti** che si staccano: i fili ingoiati sono una delle emergenze più gravi per un gatto. Toglili anche dai pacchi.

@@ -33,7 +33,7 @@ Un gatto beve quando gli capita, non quando decide di andare a bere. Due o tre c
 
 ### 3. Cambia la ciotola: larga, bassa, di ceramica o acciaio
 
-I baffi del gatto sono sensibili e una ciotola stretta e profonda li comprime a ogni sorso; molti gatti preferiscono allora bere dal bicchiere sul comodino, che è largo e pieno fino all'orlo. La ciotola giusta è larga almeno 15 cm, bassa, piena fino quasi al bordo così che il gatto non debba infilare il muso, in ceramica, vetro o acciaio: la plastica si graffia, trattiene odori e sapori e alcuni gatti la rifiutano. Va lavata ogni giorno, non solo riempita, perché la pellicola viscida che si forma sul fondo in 48 ore ha un sapore che il gatto sente benissimo. [Ciotole larghe in ceramica per gatti](https://www.amazon.it/s?k=ciotola+acqua+gatto+ceramica+larga+bassa).
+I baffi del gatto sono sensibili e una ciotola stretta e profonda li comprime a ogni sorso; molti gatti preferiscono allora bere dal bicchiere sul comodino, che è largo e pieno fino all'orlo. La ciotola giusta è larga almeno 15 cm, bassa, piena fino quasi al bordo così che il gatto non debba infilare il muso, in ceramica, vetro o acciaio: la plastica si graffia, trattiene odori e sapori e alcuni gatti la rifiutano. Va lavata ogni giorno, non solo riempita, perché la pellicola viscida che si forma sul fondo in 48 ore ha un sapore che il gatto sente benissimo. [Ciotole larghe in ceramica per gatti](https://www.amazon.it/s?k=ciotola+acqua+gatto+ceramica+larga+bassa). Se ti stai chiedendo anche se alzarla da terra, forma, altezza e modelli sono in [ciotole rialzate e antiscivolo: servono davvero](/vita-quotidiana/ciotole-rialzate-antiscivolo-gatti-servono-davvero/).
 
 ### 4. Prova una fontanella
 

@@ -52,6 +52,15 @@ Aggiunti il 14/12:
 29. https://miciodesign.it/vita-quotidiana/giocare-col-gatto-quanto-quando-con-cosa/
 30. https://miciodesign.it/convivenze/gatto-e-neonato-in-casa-preparare-arrivo/
 
+Aggiunti il 21/12:
+31. https://miciodesign.it/spazio-verticale/amache-finestra-gatti-migliori-quanto-reggono/
+32. https://miciodesign.it/vita-quotidiana/ciotole-rialzate-antiscivolo-gatti-servono-davvero/
+33. https://miciodesign.it/vita-quotidiana/gatto-miagola-di-notte-cause-soluzioni/
+34. https://miciodesign.it/convivenze/due-gatti-in-appartamento-come-farli-andare-d-accordo/
+35. https://miciodesign.it/vita-quotidiana/telecamere-per-gatti-migliori-vederlo-da-fuori/
+36. https://miciodesign.it/vita-quotidiana/lasciare-gatto-solo-quanto-come-organizzarsi/
+37. https://miciodesign.it/convivenze/gatto-e-cane-in-casa-inserimento-passo-per-passo/
+
 Il resto (pagine più vecchie e schede razze) lo trova Google dalla sitemap: non serve inviarle a mano.
 
 Dopo ogni lunedì il compito automatico aggiunge qui gli articoli nuovi.

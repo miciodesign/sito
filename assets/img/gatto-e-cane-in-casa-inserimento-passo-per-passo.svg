@@ -1,0 +1,143 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 700" font-family="Outfit, Arial, sans-serif">
+<defs>
+<!-- cane stilizzato, rivolto a sinistra, origine a terra al centro -->
+<g id="dog">
+<ellipse cx="0" cy="-24" rx="26" ry="13"/>
+<ellipse cx="-22" cy="-32" rx="5" ry="11" transform="rotate(-15 -22 -32)"/>
+<circle cx="-30" cy="-38" r="11"/>
+<ellipse cx="-43" cy="-34" rx="8" ry="5"/>
+<rect x="-22" y="-14" width="7" height="14" rx="2"/><rect x="12" y="-14" width="7" height="14" rx="2"/>
+<path d="M24 -28 q14 -8 12 -24" stroke-width="5" fill="none" stroke-linecap="round"/>
+</g>
+<!-- gatto stilizzato, rivolto a sinistra, origine a terra al centro -->
+<g id="cat">
+<ellipse cx="0" cy="-12" rx="22" ry="10"/>
+<circle cx="-22" cy="-20" r="9"/>
+<path d="M-29 -26 L-31 -37 L-23 -29 Z"/><path d="M-15 -26 L-13 -37 L-21 -29 Z"/>
+<path d="M22 -12 q14 -4 12 -22" stroke-width="5" fill="none" stroke-linecap="round"/>
+</g>
+</defs>
+<rect width="1200" height="700" fill="#fbfaf7"/>
+<text x="60" y="70" font-size="34" font-weight="700" fill="#24201b">Gatto e cane in casa: le 5 fasi dell'inserimento</text>
+<text x="60" y="104" font-size="20" fill="#6a6359">Dalla porta chiusa alla libertà supervisionata: ogni fase dura finché entrambi sono tranquilli</text>
+
+<!-- riga delle 5 fasi -->
+<g transform="translate(80,160)">
+<line x1="40" y1="0" x2="1000" y2="0" stroke="#e7e2d9" stroke-width="6" stroke-linecap="round"/>
+<!-- frecce tra le fasi -->
+<g stroke="#6a6359" stroke-width="3" fill="none" stroke-linecap="round" stroke-linejoin="round">
+<path d="M190 85 L226 85 M216 77 L226 85 L216 93"/>
+<path d="M398 85 L434 85 M424 77 L434 85 L424 93"/>
+<path d="M606 85 L642 85 M632 77 L642 85 L632 93"/>
+<path d="M814 85 L850 85 M840 77 L850 85 L840 93"/>
+</g>
+
+<!-- fase 1: porta chiusa e scambio odori -->
+<g transform="translate(104,0)">
+<circle cx="0" cy="0" r="20" fill="#c2651d"/><text x="0" y="6" font-size="17" font-weight="700" fill="#fbfaf7" text-anchor="middle">1</text>
+<rect x="-44" y="42" width="52" height="88" rx="3" fill="#ffffff" stroke="#24201b" stroke-width="4"/>
+<circle cx="-2" cy="88" r="3.5" fill="#24201b"/>
+<rect x="24" y="58" width="26" height="18" rx="4" fill="#c2651d"/>
+<rect x="24" y="100" width="26" height="18" rx="4" fill="#4e7a66"/>
+<g stroke="#6a6359" stroke-width="2" fill="none" stroke-linecap="round"><path d="M56 70 q10 18 0 36"/><path d="M58 102 L56 106 L52 104"/><path d="M18 106 q-10 -18 0 -36"/><path d="M16 74 L18 70 L22 72"/></g>
+<text x="0" y="162" font-size="15" font-weight="600" fill="#24201b" text-anchor="middle">Porta chiusa</text>
+<text x="0" y="182" font-size="13" fill="#6a6359" text-anchor="middle">scambio di odori con i panni</text>
+<text x="0" y="202" font-size="13" fill="#c2651d" font-weight="600" text-anchor="middle">3-7 giorni</text>
+</g>
+
+<!-- fase 2: cancelletto -->
+<g transform="translate(312,0)">
+<circle cx="0" cy="0" r="20" fill="#c2651d"/><text x="0" y="6" font-size="17" font-weight="700" fill="#fbfaf7" text-anchor="middle">2</text>
+<g stroke="#24201b" stroke-width="4" stroke-linecap="round">
+<line x1="-46" y1="48" x2="46" y2="48"/><line x1="-46" y1="128" x2="46" y2="128"/>
+<line x1="-46" y1="48" x2="-46" y2="130"/><line x1="-32" y1="48" x2="-32" y2="130"/><line x1="-18" y1="48" x2="-18" y2="130"/><line x1="18" y1="48" x2="18" y2="130"/><line x1="32" y1="48" x2="32" y2="130"/><line x1="46" y1="48" x2="46" y2="130"/>
+<line x1="-4" y1="48" x2="-4" y2="100"/><line x1="4" y1="48" x2="4" y2="100"/>
+</g>
+<path d="M-12 130 L-12 110 q12 -14 24 0 L12 130 Z" fill="#f7e8d9" stroke="#c2651d" stroke-width="3"/>
+<text x="0" y="162" font-size="15" font-weight="600" fill="#24201b" text-anchor="middle">Si vedono dal cancelletto</text>
+<text x="0" y="182" font-size="13" fill="#6a6359" text-anchor="middle">guinzaglio e premi per la calma</text>
+<text x="0" y="202" font-size="13" fill="#c2651d" font-weight="600" text-anchor="middle">giorni - 2 settimane</text>
+</g>
+
+<!-- fase 3: stessa stanza, guinzaglio corto -->
+<g transform="translate(520,0)">
+<circle cx="0" cy="0" r="20" fill="#c2651d"/><text x="0" y="6" font-size="17" font-weight="700" fill="#fbfaf7" text-anchor="middle">3</text>
+<line x1="-60" y1="130" x2="60" y2="130" stroke="#e7e2d9" stroke-width="4"/>
+<rect x="-60" y="62" width="40" height="6" rx="3" fill="#24201b"/>
+<use href="#cat" transform="translate(-38,62) scale(0.6)" fill="#c2651d" stroke="#c2651d"/>
+<use href="#dog" transform="translate(26,130) scale(0.9)" fill="#24201b" stroke="#24201b"/>
+<path d="M-2 98 Q10 70 40 52" stroke="#4e7a66" stroke-width="3" fill="none" stroke-linecap="round"/>
+<circle cx="42" cy="50" r="5" fill="#4e7a66"/>
+<text x="0" y="162" font-size="15" font-weight="600" fill="#24201b" text-anchor="middle">Stessa stanza</text>
+<text x="0" y="182" font-size="13" fill="#6a6359" text-anchor="middle">guinzaglio corto, gatto in alto</text>
+<text x="0" y="202" font-size="13" fill="#c2651d" font-weight="600" text-anchor="middle">1-2 settimane</text>
+</g>
+
+<!-- fase 4: guinzaglio lungo a terra -->
+<g transform="translate(728,0)">
+<circle cx="0" cy="0" r="20" fill="#c2651d"/><text x="0" y="6" font-size="17" font-weight="700" fill="#fbfaf7" text-anchor="middle">4</text>
+<line x1="-60" y1="130" x2="60" y2="130" stroke="#e7e2d9" stroke-width="4"/>
+<use href="#dog" transform="translate(-10,130) scale(0.9)" fill="#24201b" stroke="#24201b"/>
+<path d="M-36 100 Q-46 118 -30 126 Q-10 134 10 128 Q36 122 56 128" stroke="#4e7a66" stroke-width="3" fill="none" stroke-linecap="round"/>
+<text x="0" y="162" font-size="15" font-weight="600" fill="#24201b" text-anchor="middle">Guinzaglio lungo a terra</text>
+<text x="0" y="182" font-size="13" fill="#6a6359" text-anchor="middle">se parte, lo fermi con un piede</text>
+<text x="0" y="202" font-size="13" fill="#c2651d" font-weight="600" text-anchor="middle">1-2 settimane</text>
+</g>
+
+<!-- fase 5: liberi, supervisionati -->
+<g transform="translate(936,0)">
+<circle cx="0" cy="0" r="20" fill="#4e7a66"/><text x="0" y="6" font-size="17" font-weight="700" fill="#fbfaf7" text-anchor="middle">5</text>
+<line x1="-60" y1="130" x2="60" y2="130" stroke="#e7e2d9" stroke-width="4"/>
+<use href="#dog" transform="translate(-22,130) scale(0.9)" fill="#24201b" stroke="#24201b"/>
+<use href="#cat" transform="translate(40,130) scale(0.85)" fill="#c2651d" stroke="#c2651d"/>
+<circle cx="44" cy="58" r="12" fill="#4e7a66"/><path d="M38 58 L42 63 L50 53" stroke="#fbfaf7" stroke-width="3" fill="none" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="0" y="162" font-size="15" font-weight="600" fill="#24201b" text-anchor="middle">Liberi, con te presente</text>
+<text x="0" y="182" font-size="13" fill="#6a6359" text-anchor="middle">mai soli nelle prime settimane</text>
+<text x="0" y="202" font-size="13" fill="#4e7a66" font-weight="600" text-anchor="middle">dopo 2-3 mesi, da soli</text>
+</g>
+</g>
+
+<!-- sezione della casa -->
+<text x="80" y="406" font-size="16" font-weight="700" fill="#24201b">La casa prima dell'arrivo</text>
+<rect x="80" y="420" width="300" height="180" fill="#e7e2d9" opacity="0.45"/>
+<text x="230" y="444" font-size="14" font-weight="600" fill="#4e7a66" text-anchor="middle">stanza solo del gatto</text>
+<!-- lettiera -->
+<rect x="110" y="558" width="110" height="42" rx="6" fill="#ffffff" stroke="#24201b" stroke-width="4"/>
+<rect x="116" y="578" width="98" height="18" rx="3" fill="#e7e2d9"/>
+<!-- ciotole -->
+<path d="M246 586 h30 a15 14 0 0 1 -30 0 z" fill="#4e7a66"/><path d="M286 586 h30 a15 14 0 0 1 -30 0 z" fill="#4e7a66"/>
+<rect x="246" y="584" width="30" height="4" fill="#4e7a66"/><rect x="286" y="584" width="30" height="4" fill="#4e7a66"/>
+<!-- gatto che passa dalla gattaiola -->
+<use href="#cat" transform="translate(372,600) scale(1.1)" fill="#c2651d" stroke="#c2651d"/>
+<!-- cancelletto con gattaiola -->
+<g stroke="#24201b" stroke-width="5" stroke-linecap="round">
+<line x1="392" y1="468" x2="492" y2="468"/><line x1="392" y1="596" x2="492" y2="596"/>
+<line x1="392" y1="468" x2="392" y2="600"/><line x1="412" y1="468" x2="412" y2="600"/><line x1="472" y1="468" x2="472" y2="600"/><line x1="492" y1="468" x2="492" y2="600"/>
+<line x1="432" y1="468" x2="432" y2="548"/><line x1="452" y1="468" x2="452" y2="548"/>
+</g>
+<path d="M424 600 L424 566 q18 -22 36 0 L460 600 Z" fill="#f7e8d9" stroke="#c2651d" stroke-width="4"/>
+<text x="442" y="452" font-size="14" font-weight="600" fill="#c2651d" text-anchor="middle">cancelletto 100-105 cm</text>
+<!-- cane a terra -->
+<use href="#dog" transform="translate(690,600) scale(2.2)" fill="#24201b" stroke="#24201b"/>
+<!-- mensola alta con gatto e gradini -->
+<rect x="880" y="462" width="200" height="12" rx="4" fill="#24201b"/>
+<rect x="824" y="516" width="100" height="12" rx="4" fill="#24201b"/>
+<rect x="786" y="562" width="80" height="12" rx="4" fill="#24201b"/>
+<g stroke="#e7e2d9" stroke-width="3" stroke-dasharray="6 6" fill="none"><path d="M770 598 Q800 584 826 562"/><path d="M846 562 Q860 540 874 516"/><path d="M900 516 Q920 490 950 474"/></g>
+<use href="#cat" transform="translate(990,462) scale(1.4)" fill="#c2651d" stroke="#c2651d"/>
+<!-- distanza -->
+<g stroke="#c2651d" stroke-width="3" fill="none" stroke-dasharray="8 6"><path d="M640 520 L930 480"/></g>
+<text x="740" y="478" font-size="13" font-weight="600" fill="#c2651d" text-anchor="middle">la distanza la decide il gatto</text>
+<!-- pavimento -->
+<line x1="80" y1="600" x2="1120" y2="600" stroke="#24201b" stroke-width="6"/>
+<!-- etichette sotto il pavimento -->
+<text x="200" y="626" font-size="14" font-weight="600" fill="#24201b" text-anchor="middle">lettiera e ciotole</text>
+<text x="200" y="644" font-size="13" fill="#6a6359" text-anchor="middle">oltre il cancelletto</text>
+<text x="442" y="626" font-size="14" font-weight="600" fill="#24201b" text-anchor="middle">con la gattaiola</text>
+<text x="442" y="644" font-size="13" fill="#6a6359" text-anchor="middle">il cane non salta, il gatto passa</text>
+<text x="690" y="626" font-size="14" font-weight="600" fill="#24201b" text-anchor="middle">il cane resta a terra</text>
+<text x="690" y="644" font-size="13" fill="#6a6359" text-anchor="middle">non arriva a lettiera e ciotole</text>
+<text x="960" y="626" font-size="14" font-weight="600" fill="#4e7a66" text-anchor="middle">mensola alta: via di fuga</text>
+<text x="960" y="644" font-size="13" fill="#6a6359" text-anchor="middle">in ogni stanza che il cane usa</text>
+<text x="60" y="672" font-size="16" fill="#6a6359">miciodesign.it · Prima il cane e la sua storia, poi la casa, poi le fasi. Il gatto che non scappa non viene inseguito</text>
+</svg>

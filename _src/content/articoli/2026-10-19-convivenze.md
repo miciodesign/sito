@@ -70,7 +70,7 @@ Due gatti possono essere una compagnia meravigliosa o una guerra fredda di dieci
 3. **Incontri brevi e supervisionati**, iniziando con pochi minuti durante il gioco o il pasto, separando prima che qualcuno si innervosisca. Si allunga giorno dopo giorno.
 4. **Convivenza libera** quando gli incontri sono noiosi. Le risorse restano doppie per sempre.
 
-Si torna indietro di una fase ogni volta che c'è un vero scontro. Soffiare, gonfiare la coda e dare zampate senza unghie sono normali; inseguimenti con urla e morsi no. Il diffusore di feromoni aiuta nella maggior parte dei casi, non in tutti.
+Si torna indietro di una fase ogni volta che c'è un vero scontro. Soffiare, gonfiare la coda e dare zampate senza unghie sono normali; inseguimenti con urla e morsi no. Il diffusore di feromoni aiuta nella maggior parte dei casi, non in tutti. Il percorso completo, con i segnali per capire se i due stanno litigando o giocando e come sistemare le risorse quando la convivenza è già in crisi, è in [due gatti in appartamento: come farli andare d'accordo](/convivenze/due-gatti-in-appartamento-come-farli-andare-d-accordo/).
 
 ## Gatto e cane
 

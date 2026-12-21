@@ -87,13 +87,13 @@ Nuova categoria `razze` da aggiungere in config.json (nome "Razze in appartament
 - [x] 26 A Gatto sul balcone d'inverno: cucce e ripari · balcone-e-finestre · 2026-12-16
 - [x] 33 I Giocare col gatto: quanto, quando e con cosa · vita-quotidiana · 2026-12-17
 - [x] 39 I Gatto e neonato in casa: come preparare l'arrivo · convivenze · 2026-12-18
-- [ ] 20 A Amache da finestra: le migliori e quanto reggono · spazio-verticale
-- [ ] 30 A Ciotole rialzate e antiscivolo: servono davvero · vita-quotidiana
-- [ ] 34 P Il gatto miagola di notte: cause e soluzioni · vita-quotidiana
-- [ ] 40 P Due gatti in appartamento: come farli andare d'accordo · convivenze
-- [ ] 35 A Telecamere per gatti: le migliori per vederlo da fuori · vita-quotidiana
-- [ ] 36 I Lasciare il gatto solo: per quanto e come organizzarsi · vita-quotidiana
-- [ ] 41 P Gatto e cane in casa: l'inserimento passo per passo · convivenze
+- [x] 20 A Amache da finestra: le migliori e quanto reggono · spazio-verticale · 2026-12-21
+- [x] 30 A Ciotole rialzate e antiscivolo: servono davvero · vita-quotidiana · 2026-12-21
+- [x] 34 P Il gatto miagola di notte: cause e soluzioni · vita-quotidiana · 2026-12-21
+- [x] 40 P Due gatti in appartamento: come farli andare d'accordo · convivenze · 2026-12-21
+- [x] 35 A Telecamere per gatti: le migliori per vederlo da fuori · vita-quotidiana · 2026-12-21
+- [x] 36 I Lasciare il gatto solo: per quanto e come organizzarsi · vita-quotidiana · 2026-12-21
+- [x] 41 P Gatto e cane in casa: l'inserimento passo per passo · convivenze · 2026-12-21
 - [ ] 42 I Un secondo gatto: quando sì e quando no · convivenze
 - [ ] 43 I Gatto e ospiti: il gatto che si nasconde · convivenze
 - [ ] 51 A Il miglior trasportino per gatti (e come farglielo amare) · vita-quotidiana

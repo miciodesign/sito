@@ -47,7 +47,7 @@ Le mensole per gatti sono mensole normali, con tre differenze: profondità, supe
 
 **Le mensole che funzionano meglio** sono quelle con staffa a scomparsa e piano in legno rivestito, vendute in set da 3-5 pezzi, oppure mensole normali da ferramenta con un tappetino antiscivolo incollato sopra. La seconda strada costa un terzo e permette misure su misura. Un set di tre mensole dedicate costa 40-90 €; [set di mensole per gatti su Amazon](https://www.amazon.it/s?k=mensole+per+gatti+parete).
 
-**Un'idea che funziona sempre**: una mensola sotto la finestra, a 20-30 cm dal davanzale, trasforma qualunque finestra in un punto di osservazione anche se il davanzale è stretto o pieno di piante.
+**Un'idea che funziona sempre**: una mensola sotto la finestra, a 20-30 cm dal davanzale, trasforma qualunque finestra in un punto di osservazione anche se il davanzale è stretto o pieno di piante. Se preferisci non forare, le alternative a ventose, a morsetto e a ganci, con quello che reggono davvero, sono in [amache da finestra per gatti](/spazio-verticale/amache-finestra-gatti-migliori-quanto-reggono/).
 
 ## Tiragraffi: alto, stabile, nel posto giusto
 

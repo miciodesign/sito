@@ -56,7 +56,7 @@ Trasloco, nuovo partner, neonato, un altro gatto o un cane, lavori in casa, un g
 
 ### 9. Conflitto con un altro gatto
 
-In una casa con più gatti, uno può bloccare l'accesso alla lettiera all'altro senza che tu veda niente: basta che si sdrai nel corridoio o la guardi dalla mensola. Il gatto bloccato fa pipì altrove. Segnali: un gatto che aspetta che l'altro sia lontano per andarci, che corre fuori dalla lettiera, che usa solo la lettiera nella stanza dove non va l'altro. Soluzione: lettiere in stanze diverse, con due vie d'uscita ognuna, mai in fondo a un corridoio; più ciotole e più posti alti; e, se il conflitto è aperto, il percorso della guida alle convivenze.
+In una casa con più gatti, uno può bloccare l'accesso alla lettiera all'altro senza che tu veda niente: basta che si sdrai nel corridoio o la guardi dalla mensola. Il gatto bloccato fa pipì altrove. Segnali: un gatto che aspetta che l'altro sia lontano per andarci, che corre fuori dalla lettiera, che usa solo la lettiera nella stanza dove non va l'altro. Soluzione: lettiere in stanze diverse, con due vie d'uscita ognuna, mai in fondo a un corridoio; più ciotole e più posti alti; e, se il conflitto è aperto, il percorso di ri-separazione e ri-inserimento descritto in [due gatti in appartamento: come farli andare d'accordo](/convivenze/due-gatti-in-appartamento-come-farli-andare-d-accordo/).
 
 ## Cosa fare, in ordine
 

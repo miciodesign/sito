@@ -9,7 +9,7 @@ image_png: /assets/img/gatto-e-neonato-in-casa-preparare-arrivo.png
 ---
 Gatto e neonato in casa vanno d'accordo quasi sempre, e il motivo per cui qualche volta le cose vanno storte non è la gelosia: è il cambiamento. Un neonato porta in casa odori nuovi, rumori nuovi, mobili nuovi, orari saltati e un'attenzione che da un giorno all'altro sparisce, e il gatto, che è un animale di abitudini e di territorio, reagisce come sa: si nasconde, fa pipì fuori dalla lettiera, smette di mangiare, oppure non fa una piega. La differenza fra i due scenari la fa la preparazione, e la preparazione si fa **nei mesi prima**, non il giorno del rientro dall'ospedale. Qui trovi cosa fare mese per mese, come sistemare la casa (la cameretta, la lettiera, i posti alti), come gestire il primo incontro e le prime settimane, e le poche cose vere sulla sicurezza, senza le leggende.
 
-Le altre convivenze (secondo gatto, cane, piante) sono nella guida [gatto e casa: piante, bambini, altri animali](/convivenze/gatto-convivenze-piante-bambini-animali/); se vuoi mettere ordine anche nel verde, l'elenco delle [piante sicure per gatti](/convivenze/piante-sicure-per-gatti-25-specie/) vale anche per i bambini che gattonano.
+Le altre convivenze (secondo gatto, cane, piante) sono nella guida [gatto e casa: piante, bambini, altri animali](/convivenze/gatto-convivenze-piante-bambini-animali/); se in casa arriva un cane, le fasi sono in [gatto e cane in casa: l'inserimento passo per passo](/convivenze/gatto-e-cane-in-casa-inserimento-passo-per-passo/); se vuoi mettere ordine anche nel verde, l'elenco delle [piante sicure per gatti](/convivenze/piante-sicure-per-gatti-25-specie/) vale anche per i bambini che gattonano.
 
 ## Da sei a tre mesi prima: cambiare la casa un pezzo alla volta
 

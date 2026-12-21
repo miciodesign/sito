@@ -30,7 +30,7 @@ Di cosa dare da mangiare parla il veterinario. Di dove e quando, parla questa gu
 
 **Dove.** In un posto tranquillo, lontano dalla lettiera (almeno due metri) e dall'acqua, non in un corridoio di passaggio. Con due gatti, due postazioni separate, a vista l'una dell'altra ma non adiacenti: il gatto più timido altrimenti mangia poco o di fretta.
 
-**Ciotole.** Larghe e basse come per l'acqua, in ceramica o acciaio (la plastica trattiene odori e può causare irritazioni al mento). Le ciotole rialzate di 5-10 cm aiutano i gatti anziani o quelli che vomitano subito dopo aver mangiato.
+**Ciotole.** Larghe e basse come per l'acqua, in ceramica o acciaio (la plastica trattiene odori e può causare irritazioni al mento). Le ciotole rialzate di 5-10 cm aiutano i gatti anziani o quelli che vomitano subito dopo aver mangiato; a chi servono davvero, quanto alte e quali modelli è in [ciotole rialzate e antiscivolo: servono davvero](/vita-quotidiana/ciotole-rialzate-antiscivolo-gatti-servono-davvero/).
 
 **Quando.** Il gatto in natura fa 10-15 piccoli pasti al giorno. La ciotola sempre piena porta all'obesità nella maggior parte dei gatti indoor; due pasti grandi lo lasciano affamato e insistente. La via di mezzo che funziona: 3-5 piccoli pasti, con un **distributore automatico a timer** che gestisce quelli in tua assenza e quello all'alba (il gatto smette di svegliarti alle cinque quando capisce che la colazione arriva da sola alle sei). Un buon distributore ha porzioni regolabili fino a 5-10 grammi, contenitore sigillato e funzionamento anche senza wifi. Costo 50-150 €. [Distributori automatici di cibo per gatti](https://www.amazon.it/s?k=distributore+automatico+cibo+gatti+timer).
 
