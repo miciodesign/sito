@@ -44,57 +44,60 @@ Nuova categoria `razze` da aggiungere in config.json (nome "Razze in appartament
 Ogni lunedì alle 6:47 escono 7 articoli, nell'ordine della coda. Gli articoli segnati "non prima di" restano in coda fino a quella data.
 
 ### Lunedì 28/12/2026
+- Gatta in calore in appartamento: come riconoscerlo e gestirlo
 - Un secondo gatto: quando sì e quando no
 - Gatto e ospiti: il gatto che si nasconde
 - Il miglior trasportino per gatti (e come farglielo amare)
 - Zaini per gatti: i migliori e quando usarli
 - Gatto in auto per lunghi viaggi
 - Vacanze: cat sitter, pensione o gatto a casa
-- Cucce riscaldate e lettini da termosifone
 
 ### Lunedì 04/01/2027
+- Cucce riscaldate e lettini da termosifone
 - Il gatto dorme con me: pro, contro e igiene
 - GPS per gatti: ha senso in appartamento
 - Gattaiole con microchip per porta e finestra
 - Casa nuova col gatto: il trasloco senza stress
 - Lettiera autopulente: vale la pena? Pro, contro e 5 modelli
 - Odore della lettiera in casa: 9 cause e come eliminarlo
-- Tappetini per lettiera: quali trattengono davvero la sabbia
 
 ### Lunedì 11/01/2027
+- Tappetini per lettiera: quali trattengono davvero la sabbia
 - Gatto che vomita sul divano o sul tappeto: come pulire e quando preoccuparsi
 - Spazzole e guanti per peli di gatto: quale scegliere
 - Rulli e spazzole levapelucchi: i migliori per i peli di gatto
 - Pipì di gatto sul pavimento in legno o sulle fughe: come pulire
 - Gatto che graffia la carta da parati o i muri: soluzioni
 - Protezioni per divano antigraffio: cover, nastri e angolari
-- Reti per finestre per gatti: quali e come montarle senza forare
 
 ### Lunedì 18/01/2027
+- Reti per finestre per gatti: quali e come montarle senza forare
 - Gatto caduto dalla finestra: cosa fare e come evitarlo
 - Fermi e limitatori per finestre a prova di gatto
 - Fontanelle per gatti in acciaio o ceramica: le migliori
 - Quanta acqua deve bere un gatto al giorno
 - Ciotole per gatti: materiali, forma e i modelli migliori
 - Tiragraffi a muro e orizzontali: per gatti che graffiano in basso
-- Dove mettere il tiragraffi in casa (e quanti ne servono)
 
 ### Lunedì 25/01/2027
+- Dove mettere il tiragraffi in casa (e quanti ne servono)
 - Cucce per gatti da appartamento: chiuse, a igloo, sopraelevate
 - Il gatto non usa la cuccia: perché e come convincerlo
 - Gatto anziano in casa: come adattare lettiera, cibo e spazi
 - Gatto sovrappeso in appartamento: gioco, porzioni e routine
 - Distributori di cibo umido con refrigerazione: funzionano?
 - Gatto e allergia: vivere insieme riducendo i sintomi in casa
-- Purificatori d'aria per peli e allergeni del gatto
 
 ### Lunedì 01/02/2027
+- Purificatori d'aria per peli e allergeni del gatto
 - Gatto e lavori di casa: ristrutturazione, imbianchino, traslochi
 - Come tagliare le unghie al gatto a casa senza stress
 - Tagliaunghie per gatti: i migliori e come usarli
 - Gatto in affitto: cosa dice la legge e come proteggere la casa
 
-Dopo il 1° febbraio: aggiungere nuovi articoli alla coda in base ai dati di Search Console. Marzo: primavera e muta. Maggio: tappetini refrigeranti.
+Dopo l'ultima settimana: aggiungere nuovi articoli alla coda in base ai dati di Search Console. Stagionali in coda: festa del gatto (febbraio), viaggi (marzo), primavera e muta (marzo), tappetini refrigeranti (maggio), albero tiragraffi (settembre).
+
+Stagionalità da Google Trends (Italia, 5 anni, controllata il 27/12/2026): gatta in calore picco gennaio-febbraio; trasportino luglio-agosto; lettiera agosto-novembre; cuccia ottobre-novembre; tiragraffi novembre-dicembre; fontanella giugno-settembre (volumi bassi, usare "fontanella per gatti"). Pubblicare 2-4 mesi prima del picco.
 
 ## Coda, in ordine di pubblicazione (5 a settimana)
 
@@ -151,6 +154,7 @@ Dopo il 1° febbraio: aggiungere nuovi articoli alla coda in base ai dati di Sea
 - [x] 35 A Telecamere per gatti: le migliori per vederlo da fuori · vita-quotidiana · 2026-12-21
 - [x] 36 I Lasciare il gatto solo: per quanto e come organizzarsi · vita-quotidiana · 2026-12-21
 - [x] 41 P Gatto e cane in casa: l'inserimento passo per passo · convivenze · 2026-12-21
+- [ ] 101 P Gatta in calore in appartamento: come riconoscerlo e gestirlo · convivenze · kw: gatta in calore cosa fare; FAQ: si può sterilizzare una gatta in calore?
 - [ ] 42 I Un secondo gatto: quando sì e quando no · convivenze
 - [ ] 43 I Gatto e ospiti: il gatto che si nasconde · convivenze
 - [ ] 51 A Il miglior trasportino per gatti (e come farglielo amare) · vita-quotidiana
@@ -195,5 +199,5 @@ Dopo il 1° febbraio: aggiungere nuovi articoli alla coda in base ai dati di Sea
 - [ ] 99 P Primavera e gatto: muta, finestre aperte e balcone · balcone-e-finestre · kw: gatto primavera muta (pubblicare non prima di marzo)
 - [ ] 56 A Tappetini refrigeranti: il gatto e il caldo · vita-quotidiana (pubblicare non prima di maggio)
 - [ ] 100 I Festa del gatto (17 febbraio): 10 idee per festeggiarlo in casa · vita-quotidiana · kw: festa del gatto 17 febbraio (pubblicare non prima di febbraio)
-- [ ] 101 P Gatta in calore in appartamento: come riconoscerlo e gestirlo · convivenze · kw: gatta in calore cosa fare (pubblicare non prima di marzo)
 - [ ] 102 I Viaggiare con il gatto: hotel, case vacanza e cosa portare · vita-quotidiana · kw: viaggiare con il gatto (pubblicare non prima di marzo)
+- [ ] 103 A Albero di Natale tiragraffi: modelli e idee per gatti · tiragraffi · kw: tiragraffi albero di natale (pubblicare non prima di settembre)
