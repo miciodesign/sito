@@ -101,8 +101,39 @@ Nuova categoria `razze` da aggiungere in config.json (nome "Razze in appartament
 - [ ] 53 I Gatto in auto per lunghi viaggi · vita-quotidiana
 - [ ] 54 I Vacanze: cat sitter, pensione o gatto a casa · vita-quotidiana
 - [ ] 55 A Cucce riscaldate e lettini da termosifone · vita-quotidiana
-- [ ] 56 A Tappetini refrigeranti: il gatto e il caldo · vita-quotidiana
 - [ ] 57 I Il gatto dorme con me: pro, contro e igiene · vita-quotidiana
 - [ ] 58 A GPS per gatti: ha senso in appartamento · vita-quotidiana
 - [ ] 59 A Gattaiole con microchip per porta e finestra · balcone-e-finestre
 - [ ] 60 I Casa nuova col gatto: il trasloco senza stress · vita-quotidiana
+
+<!-- Coda di gennaio-marzo 2027, aggiunta il 27/12/2026: rafforza i gruppi che Google già premia (pulizia/odori, finestre, acqua/fontanelle, tiragraffi, lettiera). -->
+- [ ] 71 A Lettiera autopulente: vale la pena? Pro, contro e 5 modelli · lettiera · kw: lettiera autopulente opinioni
+- [ ] 72 P Odore della lettiera in casa: 9 cause e come eliminarlo · lettiera · kw: odore lettiera gatto casa
+- [ ] 73 A Tappetini per lettiera: quali trattengono davvero la sabbia · lettiera · kw: tappetino lettiera gatto
+- [ ] 74 P Gatto che vomita sul divano o sul tappeto: come pulire e quando preoccuparsi · arredo-e-pulizia · kw: gatto vomita tappeto pulire
+- [ ] 75 A Spazzole e guanti per peli di gatto: quale scegliere · arredo-e-pulizia · kw: spazzola peli gatto
+- [ ] 76 A Rulli e spazzole levapelucchi: i migliori per i peli di gatto · arredo-e-pulizia · kw: rullo peli gatto
+- [ ] 77 P Pipì di gatto sul pavimento in legno o sulle fughe: come pulire · arredo-e-pulizia · kw: pipì gatto parquet
+- [ ] 78 P Gatto che graffia la carta da parati o i muri: soluzioni · arredo-e-pulizia · kw: gatto graffia muro
+- [ ] 79 A Protezioni per divano antigraffio: cover, nastri e angolari · arredo-e-pulizia · kw: protezione divano gatto
+- [ ] 80 A Reti per finestre per gatti: quali e come montarle senza forare · balcone-e-finestre · kw: rete finestra gatti
+- [ ] 81 I Gatto caduto dalla finestra: cosa fare e come evitarlo · balcone-e-finestre · kw: gatto caduto dalla finestra
+- [ ] 82 A Fermi e limitatori per finestre a prova di gatto · balcone-e-finestre · kw: fermo finestra gatto
+- [ ] 83 A Fontanelle per gatti in acciaio o ceramica: le migliori · vita-quotidiana · kw: fontanella gatti acciaio
+- [ ] 84 P Quanta acqua deve bere un gatto al giorno · vita-quotidiana · kw: quanta acqua beve un gatto (collegare lo strumento acqua)
+- [ ] 85 A Ciotole per gatti: materiali, forma e i modelli migliori · vita-quotidiana · kw: ciotole per gatti
+- [ ] 86 A Tiragraffi a muro e orizzontali: per gatti che graffiano in basso · spazio-verticale · kw: tiragraffi orizzontale
+- [ ] 87 P Dove mettere il tiragraffi in casa (e quanti ne servono) · spazio-verticale · kw: dove mettere tiragraffi
+- [ ] 88 A Cucce per gatti da appartamento: chiuse, a igloo, sopraelevate · vita-quotidiana · kw: cuccia per gatti
+- [ ] 89 P Il gatto non usa la cuccia: perché e come convincerlo · vita-quotidiana · kw: gatto non usa la cuccia
+- [ ] 90 I Gatto anziano in casa: come adattare lettiera, cibo e spazi · vita-quotidiana · kw: gatto anziano casa (collegare lo strumento età)
+- [ ] 91 P Gatto sovrappeso in appartamento: gioco, porzioni e routine · vita-quotidiana · kw: gatto sovrappeso cosa fare
+- [ ] 92 A Distributori di cibo umido con refrigerazione: funzionano? · vita-quotidiana · kw: distributore cibo umido gatti
+- [ ] 93 P Gatto e allergia: vivere insieme riducendo i sintomi in casa · convivenze · kw: allergia gatto casa
+- [ ] 94 A Purificatori d'aria per peli e allergeni del gatto · arredo-e-pulizia · kw: purificatore aria gatto
+- [ ] 95 I Gatto e lavori di casa: ristrutturazione, imbianchino, traslochi · convivenze · kw: gatto lavori in casa
+- [ ] 96 P Come tagliare le unghie al gatto a casa senza stress · vita-quotidiana · kw: tagliare unghie gatto
+- [ ] 97 A Tagliaunghie per gatti: i migliori e come usarli · vita-quotidiana · kw: tagliaunghie gatto
+- [ ] 98 I Gatto in affitto: cosa dice la legge e come proteggere la casa · arredo-e-pulizia · kw: gatto in affitto
+- [ ] 99 P Primavera e gatto: muta, finestre aperte e balcone · balcone-e-finestre · kw: gatto primavera muta (pubblicare non prima di marzo)
+- [ ] 56 A Tappetini refrigeranti: il gatto e il caldo · vita-quotidiana (pubblicare non prima di maggio)
