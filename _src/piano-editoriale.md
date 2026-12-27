@@ -39,6 +39,63 @@ Nuova categoria `razze` da aggiungere in config.json (nome "Razze in appartament
 - [x] R13 Certosino in casa: il gatto silenzioso che caccia dal davanzale · razze · 2026-12-19
 - [x] R14 Siberiano in appartamento: un saltatore con il pelo da inverno russo · razze · 2026-12-20
 
+## Calendario uscite (aggiornato il 27/12/2026)
+
+Ogni lunedì alle 6:47 escono 7 articoli, nell'ordine della coda. Gli articoli segnati "non prima di" restano in coda fino a quella data.
+
+### Lunedì 28/12/2026
+- Un secondo gatto: quando sì e quando no
+- Gatto e ospiti: il gatto che si nasconde
+- Il miglior trasportino per gatti (e come farglielo amare)
+- Zaini per gatti: i migliori e quando usarli
+- Gatto in auto per lunghi viaggi
+- Vacanze: cat sitter, pensione o gatto a casa
+- Cucce riscaldate e lettini da termosifone
+
+### Lunedì 04/01/2027
+- Il gatto dorme con me: pro, contro e igiene
+- GPS per gatti: ha senso in appartamento
+- Gattaiole con microchip per porta e finestra
+- Casa nuova col gatto: il trasloco senza stress
+- Lettiera autopulente: vale la pena? Pro, contro e 5 modelli
+- Odore della lettiera in casa: 9 cause e come eliminarlo
+- Tappetini per lettiera: quali trattengono davvero la sabbia
+
+### Lunedì 11/01/2027
+- Gatto che vomita sul divano o sul tappeto: come pulire e quando preoccuparsi
+- Spazzole e guanti per peli di gatto: quale scegliere
+- Rulli e spazzole levapelucchi: i migliori per i peli di gatto
+- Pipì di gatto sul pavimento in legno o sulle fughe: come pulire
+- Gatto che graffia la carta da parati o i muri: soluzioni
+- Protezioni per divano antigraffio: cover, nastri e angolari
+- Reti per finestre per gatti: quali e come montarle senza forare
+
+### Lunedì 18/01/2027
+- Gatto caduto dalla finestra: cosa fare e come evitarlo
+- Fermi e limitatori per finestre a prova di gatto
+- Fontanelle per gatti in acciaio o ceramica: le migliori
+- Quanta acqua deve bere un gatto al giorno
+- Ciotole per gatti: materiali, forma e i modelli migliori
+- Tiragraffi a muro e orizzontali: per gatti che graffiano in basso
+- Dove mettere il tiragraffi in casa (e quanti ne servono)
+
+### Lunedì 25/01/2027
+- Cucce per gatti da appartamento: chiuse, a igloo, sopraelevate
+- Il gatto non usa la cuccia: perché e come convincerlo
+- Gatto anziano in casa: come adattare lettiera, cibo e spazi
+- Gatto sovrappeso in appartamento: gioco, porzioni e routine
+- Distributori di cibo umido con refrigerazione: funzionano?
+- Gatto e allergia: vivere insieme riducendo i sintomi in casa
+- Purificatori d'aria per peli e allergeni del gatto
+
+### Lunedì 01/02/2027
+- Gatto e lavori di casa: ristrutturazione, imbianchino, traslochi
+- Come tagliare le unghie al gatto a casa senza stress
+- Tagliaunghie per gatti: i migliori e come usarli
+- Gatto in affitto: cosa dice la legge e come proteggere la casa
+
+Dopo il 1° febbraio: aggiungere nuovi articoli alla coda in base ai dati di Search Console. Marzo: primavera e muta. Maggio: tappetini refrigeranti.
+
 ## Coda, in ordine di pubblicazione (5 a settimana)
 
 - [x] 7 A Le migliori lettiere autopulenti del 2026 · lettiera · 2026-10-20
