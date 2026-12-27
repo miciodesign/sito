@@ -194,3 +194,6 @@ Dopo il 1° febbraio: aggiungere nuovi articoli alla coda in base ai dati di Sea
 - [ ] 98 I Gatto in affitto: cosa dice la legge e come proteggere la casa · arredo-e-pulizia · kw: gatto in affitto
 - [ ] 99 P Primavera e gatto: muta, finestre aperte e balcone · balcone-e-finestre · kw: gatto primavera muta (pubblicare non prima di marzo)
 - [ ] 56 A Tappetini refrigeranti: il gatto e il caldo · vita-quotidiana (pubblicare non prima di maggio)
+- [ ] 100 I Festa del gatto (17 febbraio): 10 idee per festeggiarlo in casa · vita-quotidiana · kw: festa del gatto 17 febbraio (pubblicare non prima di febbraio)
+- [ ] 101 P Gatta in calore in appartamento: come riconoscerlo e gestirlo · convivenze · kw: gatta in calore cosa fare (pubblicare non prima di marzo)
+- [ ] 102 I Viaggiare con il gatto: hotel, case vacanza e cosa portare · vita-quotidiana · kw: viaggiare con il gatto (pubblicare non prima di marzo)
