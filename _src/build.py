@@ -243,6 +243,18 @@ def build() -> None:
         **base_ctx, page_url="/strumenti/", title=f"Strumenti per chi vive con un gatto · {CONFIG['name']}",
         description="Calcolatori gratuiti per chi ha un gatto: età del gatto in anni umani, quanto costa un gatto all'anno, quanta rete serve per il balcone, piante tossiche, quante lettiere, quanta acqua."))
 
+    # ricerca: pagina e indice
+    index = []
+    for a in articles:
+        heads = re.findall(r"<h[23][^>]*>(.*?)</h[23]>", a["body"], flags=re.S)
+        heads = " ".join(html.unescape(re.sub(r"<[^>]+>", "", h)) for h in heads)
+        index.append({"t": a["title"], "d": a.get("description", ""), "u": a["url"],
+                      "c": a["category_obj"]["name"], "h": heads, "k": a.get("keyword", "")})
+    write(ROOT / "cerca" / "indice.json", json.dumps(index, ensure_ascii=False, separators=(",", ":")))
+    write(ROOT / "cerca" / "index.html", env.get_template("cerca.html").render(
+        **base_ctx, page_url="/cerca/", title=f"Cerca · {CONFIG['name']}",
+        description="Cerca tra le guide di Micio Design per vivere bene con un gatto in appartamento."))
+
     # 404
     write(ROOT / "404.html", env.get_template("404.html").render(
         **base_ctx, page_url="/404.html", title=f"Pagina non trovata · {CONFIG['name']}",

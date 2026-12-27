@@ -37,6 +37,7 @@
       <a href="{{ c.url }}"{% if page_url.startswith(c.url) %} aria-current="page"{% endif %}>{{ c.name }}</a>
       {% endfor %}
       <a href="/strumenti/" class="nav-tools"{% if page_url == "/strumenti/" %} aria-current="page"{% endif %}>Strumenti</a>
+      <a href="/cerca/" class="nav-search"{% if page_url == "/cerca/" %} aria-current="page"{% endif %} aria-label="Cerca nel sito"><svg width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" aria-hidden="true"><circle cx="10.5" cy="10.5" r="6.5"/><path d="m20 20-4.5-4.5"/></svg><span>Cerca</span></a>
     </nav>
   </div>
 </header>

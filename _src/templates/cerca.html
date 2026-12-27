@@ -1,0 +1,68 @@
+{% extends "base.html" %}
+{% block head %}<meta name="robots" content="noindex, follow">{% endblock %}
+{% block content %}
+<section class="wrap section">
+  <nav class="crumbs" aria-label="Percorso"><a href="/">Home</a> › <span>Cerca</span></nav>
+  <h1>Cerca nel sito</h1>
+  <form class="search-form" role="search" action="/cerca/" onsubmit="return false">
+    <label for="q" class="sr-only">Cosa cerchi?</label>
+    <input id="q" name="q" type="search" placeholder="Es. lettiera, odore pipì, balcone, tiragraffi…" autocomplete="off" autofocus>
+  </form>
+  <p id="search-status" class="muted" aria-live="polite">Scrivi una parola per cercare tra le guide.</p>
+  <div id="search-results" class="post-list"></div>
+  <div id="search-empty" hidden>
+    <p>Prova con una parola più semplice, oppure sfoglia le stanze:</p>
+    <div class="hero-cats">
+      {% for c in categories %}<a class="chip" href="{{ c.url }}">{{ c.name }}</a>{% endfor %}
+      <a class="chip" href="/strumenti/">Strumenti</a>
+    </div>
+  </div>
+</section>
+<script>
+(function(){
+  var input=document.getElementById('q'),out=document.getElementById('search-results'),
+      status=document.getElementById('search-status'),empty=document.getElementById('search-empty'),
+      data=null,timer;
+  function norm(s){return (s||'').toLowerCase().normalize('NFD').replace(/[\u0300-\u036f]/g,'').replace(/[^a-z0-9]+/g,' ').trim();}
+  function stem(w){return w.length>4?w.replace(/(i|e|a|o)$/,''):w;}
+  var stop={il:1,lo:1,la:1,i:1,gli:1,le:1,un:1,uno:1,una:1,di:1,da:1,in:1,con:1,su:1,per:1,tra:1,fra:1,e:1,o:1,a:1,del:1,della:1,dei:1,delle:1,al:1,alla:1,che:1,come:1,mio:1,mia:1,gatto:1,gatti:1,gatta:1};
+  function esc(s){return s.replace(/[&<>"]/g,function(c){return {'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;'}[c];});}
+  function search(q){
+    var words=norm(q).split(' ').filter(function(w){return w&&!stop[w];}).map(stem);
+    if(!words.length){words=norm(q).split(' ').filter(Boolean).map(stem);}
+    if(!words.length){out.innerHTML='';empty.hidden=true;status.textContent='Scrivi una parola per cercare tra le guide.';return;}
+    var res=[];
+    data.forEach(function(a){
+      var score=0,ok=true;
+      words.forEach(function(w){
+        var s=0;
+        if(a._t.indexOf(w)>-1)s+=10;
+        if(a._k.indexOf(w)>-1)s+=6;
+        if(a._d.indexOf(w)>-1)s+=4;
+        if(a._h.indexOf(w)>-1)s+=2;
+        if(a._c.indexOf(w)>-1)s+=1;
+        if(!s)ok=false;score+=s;
+      });
+      if(ok)res.push([score,a]);
+    });
+    res.sort(function(x,y){return y[0]-x[0];});
+    out.innerHTML=res.slice(0,30).map(function(r){var a=r[1];
+      return '<article class="post-card"><p class="post-cat">'+esc(a.c)+'</p><h3><a href="'+a.u+'">'+esc(a.t)+'</a></h3><p class="muted">'+esc(a.d)+'</p></article>';}).join('');
+    status.textContent=res.length?(res.length===1?'1 articolo trovato':res.length+' articoli trovati'):'Nessun articolo trovato per «'+q+'».';
+    empty.hidden=!!res.length;
+  }
+  function run(){
+    var q=input.value;
+    try{history.replaceState(null,'',q?'/cerca/?q='+encodeURIComponent(q):'/cerca/');}catch(e){}
+    if(data)search(q);
+  }
+  input.addEventListener('input',function(){clearTimeout(timer);timer=setTimeout(run,120);});
+  var start=new URLSearchParams(location.search).get('q');
+  if(start)input.value=start;
+  fetch('/cerca/indice.json').then(function(r){return r.json();}).then(function(j){
+    data=j.map(function(a){a._t=norm(a.t);a._d=norm(a.d);a._h=norm(a.h);a._k=norm(a.k);a._c=norm(a.c);return a;});
+    if(input.value)search(input.value);
+  }).catch(function(){status.textContent='La ricerca non si è caricata. Riprova tra poco.';});
+})();
+</script>
+{% endblock %}
