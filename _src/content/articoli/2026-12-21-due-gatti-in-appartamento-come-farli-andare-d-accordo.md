@@ -9,7 +9,7 @@ image_png: /assets/img/due-gatti-in-appartamento-come-farli-andare-d-accordo.png
 ---
 Due gatti in appartamento vanno d'accordo quando hanno due cose: un inserimento fatto piano e una casa che non li costringe a contendersi niente. Quasi tutte le convivenze che falliscono mancano di una delle due, e quasi tutte si recuperano lavorando lì, anche a distanza di anni. Qui trovi le due situazioni possibili: stai per portare a casa il secondo gatto, oppure i tuoi due gatti ci sono già e non si sopportano e vuoi capire cosa succede e cosa cambiare. Il principio che vale per entrambe è quello delle linee guida AAFP/ISFM sulle [esigenze ambientali del gatto](https://journals.sagepub.com/doi/10.1177/1098612X13477537) (Ellis et al., 2013): dove vivono più gatti, ogni risorsa fondamentale deve essere **multipla e separata**, così che ognuno la usi senza passare davanti all'altro.
 
-Le altre convivenze sono nella guida [gatto e casa: piante, bambini, altri animali](/convivenze/gatto-convivenze-piante-bambini-animali/); se il secondo arrivo è un cane, il percorso è in [gatto e cane in casa: l'inserimento passo per passo](/convivenze/gatto-e-cane-in-casa-inserimento-passo-per-passo/).
+Le altre convivenze sono nella guida [gatto e casa: piante, bambini, altri animali](/convivenze/gatto-convivenze-piante-bambini-animali/); se il secondo arrivo è un cane, il percorso è in [gatto e cane in casa: l'inserimento passo per passo](/convivenze/gatto-e-cane-in-casa-inserimento-passo-per-passo/). Se invece stai ancora decidendo se prenderlo, parti da [un secondo gatto: quando sì e quando no](/convivenze/secondo-gatto-quando-si-quando-no/).
 
 ## Situazione 1: sto per prendere il secondo gatto
 

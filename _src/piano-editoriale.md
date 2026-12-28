@@ -39,18 +39,9 @@ Nuova categoria `razze` da aggiungere in config.json (nome "Razze in appartament
 - [x] R13 Certosino in casa: il gatto silenzioso che caccia dal davanzale · razze · 2026-12-19
 - [x] R14 Siberiano in appartamento: un saltatore con il pelo da inverno russo · razze · 2026-12-20
 
-## Calendario uscite (aggiornato il 27/12/2026)
+## Calendario uscite (aggiornato il 28/12/2026)
 
 Ogni lunedì alle 6:47 escono 7 articoli, nell'ordine della coda. Gli articoli segnati "non prima di" restano in coda fino a quella data.
-
-### Lunedì 28/12/2026
-- Gatta in calore in appartamento: come riconoscerlo e gestirlo
-- Un secondo gatto: quando sì e quando no
-- Gatto e ospiti: il gatto che si nasconde
-- Il miglior trasportino per gatti (e come farglielo amare)
-- Zaini per gatti: i migliori e quando usarli
-- Gatto in auto per lunghi viaggi
-- Vacanze: cat sitter, pensione o gatto a casa
 
 ### Lunedì 04/01/2027
 - Cucce riscaldate e lettini da termosifone
@@ -154,13 +145,13 @@ Stagionalità da Google Trends (Italia, 5 anni, controllata il 27/12/2026): gatt
 - [x] 35 A Telecamere per gatti: le migliori per vederlo da fuori · vita-quotidiana · 2026-12-21
 - [x] 36 I Lasciare il gatto solo: per quanto e come organizzarsi · vita-quotidiana · 2026-12-21
 - [x] 41 P Gatto e cane in casa: l'inserimento passo per passo · convivenze · 2026-12-21
-- [ ] 101 P Gatta in calore in appartamento: come riconoscerlo e gestirlo · convivenze · kw: gatta in calore cosa fare; FAQ: si può sterilizzare una gatta in calore?
-- [ ] 42 I Un secondo gatto: quando sì e quando no · convivenze
-- [ ] 43 I Gatto e ospiti: il gatto che si nasconde · convivenze
-- [ ] 51 A Il miglior trasportino per gatti (e come farglielo amare) · vita-quotidiana
-- [ ] 52 A Zaini per gatti: i migliori e quando usarli · vita-quotidiana
-- [ ] 53 I Gatto in auto per lunghi viaggi · vita-quotidiana
-- [ ] 54 I Vacanze: cat sitter, pensione o gatto a casa · vita-quotidiana
+- [x] 101 P Gatta in calore in appartamento: come riconoscerlo e gestirlo · convivenze · kw: gatta in calore cosa fare; FAQ: si può sterilizzare una gatta in calore? · 2026-12-28
+- [x] 42 I Un secondo gatto: quando sì e quando no · convivenze · 2026-12-28
+- [x] 43 I Gatto e ospiti: il gatto che si nasconde · convivenze · 2026-12-28
+- [x] 51 A Il miglior trasportino per gatti (e come farglielo amare) · vita-quotidiana · 2026-12-28
+- [x] 52 A Zaini per gatti: i migliori e quando usarli · vita-quotidiana · 2026-12-28
+- [x] 53 I Gatto in auto per lunghi viaggi · vita-quotidiana · 2026-12-28
+- [x] 54 I Vacanze: cat sitter, pensione o gatto a casa · vita-quotidiana · 2026-12-28
 - [ ] 55 A Cucce riscaldate e lettini da termosifone · vita-quotidiana
 - [ ] 57 I Il gatto dorme con me: pro, contro e igiene · vita-quotidiana
 - [ ] 58 A GPS per gatti: ha senso in appartamento · vita-quotidiana

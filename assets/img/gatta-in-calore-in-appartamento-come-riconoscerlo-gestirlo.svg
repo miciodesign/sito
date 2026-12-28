@@ -1,0 +1,89 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 700" font-family="Outfit, Arial, sans-serif">
+<defs>
+<!-- gatta in posizione da calore: anteriore basso, posteriore alto, coda di lato -->
+<g id="cat-heat">
+<path d="M-40 0 L-40 -14 Q-30 -34 0 -38 Q30 -42 44 -22 L48 0 Z" />
+<circle cx="-46" cy="-10" r="12"/>
+<path d="M-54 -18 L-56 -30 L-48 -22 Z"/><path d="M-40 -18 L-38 -30 L-46 -22 Z"/>
+<path d="M44 -24 q26 -6 40 -26" stroke-width="6" fill="none" stroke-linecap="round"/>
+</g>
+</defs>
+<rect width="1200" height="700" fill="#fbfaf7"/>
+<text x="60" y="70" font-size="34" font-weight="700" fill="#24201b">Gatta in calore in appartamento: cosa fare</text>
+<text x="60" y="104" font-size="20" fill="#6a6359">Riconoscerla, chiudere le uscite, aspettare una settimana, chiamare il veterinario</text>
+
+<!-- colonna sinistra: segnali -->
+<text x="60" y="160" font-size="18" font-weight="700" fill="#24201b">I segnali</text>
+<rect x="60" y="176" width="440" height="190" rx="14" fill="#ffffff" stroke="#e7e2d9" stroke-width="4"/>
+<line x1="90" y1="330" x2="470" y2="330" stroke="#e7e2d9" stroke-width="4"/>
+<use href="#cat-heat" transform="translate(230,330) scale(1.3)" fill="#c2651d" stroke="#c2651d"/>
+<!-- note musicali per i miagolii -->
+<g fill="#c2651d" font-size="30" font-weight="700"><text x="330" y="235">♪</text><text x="362" y="212">♪</text><text x="392" y="240">♪</text></g>
+<g font-size="15" fill="#6a6359">
+<text x="90" y="210">• miagolii lunghi, di notte</text>
+<text x="90" y="236">• si rotola e si struscia</text>
+<text x="90" y="262">• posteriore alto, coda di lato</text>
+<text x="90" y="288">• cerca di uscire</text>
+</g>
+<text x="90" y="355" font-size="14" font-weight="600" fill="#c2651d">niente sangue, nessun dolore</text>
+
+<!-- colonna destra: calendario del ciclo -->
+<text x="560" y="160" font-size="18" font-weight="700" fill="#24201b">Quanto dura e quando torna</text>
+<g transform="translate(560,190)">
+<line x1="0" y1="60" x2="580" y2="60" stroke="#e7e2d9" stroke-width="8" stroke-linecap="round"/>
+<rect x="0" y="40" width="130" height="40" rx="8" fill="#c2651d"/>
+<text x="65" y="66" font-size="15" font-weight="700" fill="#fbfaf7" text-anchor="middle">calore 4-7 gg</text>
+<text x="200" y="35" font-size="14" fill="#6a6359" text-anchor="middle">pausa 1-3 settimane</text>
+<rect x="270" y="40" width="130" height="40" rx="8" fill="#c2651d"/>
+<text x="335" y="66" font-size="15" font-weight="700" fill="#fbfaf7" text-anchor="middle">calore 4-7 gg</text>
+<text x="470" y="35" font-size="14" fill="#6a6359" text-anchor="middle">pausa</text>
+<rect x="540" y="40" width="40" height="40" rx="8" fill="#c2651d" opacity="0.5"/>
+<text x="0" y="112" font-size="14" fill="#6a6359">da gennaio-febbraio all'autunno; in casa, con le luci accese, anche tutto l'anno</text>
+<text x="0" y="136" font-size="14" fill="#6a6359">primo calore: di solito 5-9 mesi, può arrivare già a 4</text>
+</g>
+
+<!-- stanza: cosa fare -->
+<text x="60" y="410" font-size="18" font-weight="700" fill="#24201b">In quei giorni</text>
+<g stroke="#24201b" stroke-width="6" fill="#ffffff">
+<rect x="60" y="426" width="1080" height="200"/>
+</g>
+<!-- finestra chiusa -->
+<g transform="translate(110,450)">
+<rect x="0" y="0" width="120" height="110" fill="#eef3f0" stroke="#24201b" stroke-width="5"/>
+<line x1="60" y1="0" x2="60" y2="110" stroke="#24201b" stroke-width="4"/>
+<line x1="0" y1="55" x2="120" y2="55" stroke="#24201b" stroke-width="4"/>
+<rect x="-6" y="-6" width="132" height="122" fill="none" stroke="#4e7a66" stroke-width="4" stroke-dasharray="10 6"/>
+<circle cx="120" cy="110" r="16" fill="#4e7a66"/><path d="M113 110 L118 115 L128 104" stroke="#fbfaf7" stroke-width="3" fill="none" stroke-linecap="round"/>
+<text x="60" y="140" font-size="14" font-weight="600" fill="#4e7a66" text-anchor="middle">finestre e balcone chiusi</text>
+</g>
+<!-- porta chiusa con maschio dall'altra parte -->
+<g transform="translate(330,450)">
+<rect x="0" y="0" width="70" height="120" rx="3" fill="#ffffff" stroke="#24201b" stroke-width="5"/>
+<circle cx="56" cy="62" r="4" fill="#24201b"/>
+<use href="#cat-heat" transform="translate(140,120) scale(0.7)" fill="#24201b" stroke="#24201b"/>
+<text x="80" y="150" font-size="14" font-weight="600" fill="#24201b" text-anchor="middle">maschio intero: porta chiusa</text>
+</g>
+<!-- gioco: canna da pesca -->
+<g transform="translate(590,450)">
+<path d="M0 110 L70 20" stroke="#24201b" stroke-width="4" stroke-linecap="round"/>
+<path d="M70 20 q20 30 10 70" stroke="#6a6359" stroke-width="2" fill="none"/>
+<circle cx="80" cy="92" r="7" fill="#c2651d"/>
+<path d="M80 92 l14 -8 l-2 16 Z" fill="#c2651d"/>
+<text x="55" y="150" font-size="14" font-weight="600" fill="#24201b" text-anchor="middle">gioco 2-3 volte al dì</text>
+</g>
+<!-- lettiera pulita -->
+<g transform="translate(800,450)">
+<rect x="0" y="60" width="110" height="50" rx="8" fill="#ffffff" stroke="#24201b" stroke-width="5"/>
+<rect x="8" y="82" width="94" height="22" rx="4" fill="#e7e2d9"/>
+<text x="55" y="40" font-size="22" fill="#4e7a66" text-anchor="middle">✦ ✦</text>
+<text x="55" y="150" font-size="14" font-weight="600" fill="#24201b" text-anchor="middle">lettiera pulita 2 volte al dì</text>
+</g>
+<!-- telefono veterinario -->
+<g transform="translate(980,450)">
+<rect x="20" y="10" width="60" height="105" rx="10" fill="#ffffff" stroke="#24201b" stroke-width="5"/>
+<rect x="30" y="24" width="40" height="66" rx="3" fill="#f7e8d9"/>
+<text x="50" y="68" font-size="26" fill="#c2651d" text-anchor="middle">+</text>
+<text x="50" y="150" font-size="14" font-weight="600" fill="#c2651d" text-anchor="middle">visita al primo calore</text>
+</g>
+<text x="60" y="672" font-size="16" fill="#6a6359">miciodesign.it · Niente "trucchi" da internet, niente farmaci di tua iniziativa: la sterilizzazione la decide il veterinario.</text>
+</svg>

@@ -1,0 +1,66 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 700" font-family="Outfit, Arial, sans-serif">
+<defs>
+<g id="cat">
+<ellipse cx="0" cy="-12" rx="22" ry="10"/>
+<circle cx="-22" cy="-20" r="9"/>
+<path d="M-29 -26 L-31 -37 L-23 -29 Z"/><path d="M-15 -26 L-13 -37 L-21 -29 Z"/>
+<path d="M22 -12 q14 -4 12 -22" stroke-width="5" fill="none" stroke-linecap="round"/>
+</g>
+<!-- trasportino rigido visto di lato, origine in basso a sinistra -->
+<g id="carrier">
+<path d="M0 0 L0 -70 Q0 -110 40 -110 L170 -110 Q210 -110 210 -70 L210 0 Z" fill="#ffffff" stroke="#24201b" stroke-width="5"/>
+<line x1="0" y1="-62" x2="210" y2="-62" stroke="#24201b" stroke-width="4"/>
+<g stroke="#24201b" stroke-width="3"><line x1="150" y1="-55" x2="150" y2="-6"/><line x1="165" y1="-55" x2="165" y2="-6"/><line x1="180" y1="-55" x2="180" y2="-6"/><line x1="195" y1="-55" x2="195" y2="-6"/></g>
+<g stroke="#24201b" stroke-width="3"><line x1="30" y1="-100" x2="30" y2="-72"/><line x1="55" y1="-100" x2="55" y2="-72"/><line x1="80" y1="-100" x2="80" y2="-72"/></g>
+<rect x="80" y="-124" width="50" height="14" rx="6" fill="none" stroke="#24201b" stroke-width="5"/>
+</g>
+</defs>
+<rect width="1200" height="700" fill="#fbfaf7"/>
+<text x="60" y="70" font-size="34" font-weight="700" fill="#24201b">Il trasportino giusto, e come farglielo amare</text>
+<text x="60" y="104" font-size="20" fill="#6a6359">Rigido, con il tetto che si apre, della sua misura, sempre in casa con una coperta dentro</text>
+
+<!-- sinistra: anatomia -->
+<text x="60" y="160" font-size="18" font-weight="700" fill="#24201b">Cosa conta</text>
+<g transform="translate(130,470)">
+<use href="#carrier" transform="scale(1.6)"/>
+<!-- tetto che si apre -->
+<path d="M64 -176 L100 -215 L220 -215" stroke="#c2651d" stroke-width="5" fill="none" stroke-linecap="round" stroke-dasharray="12 8"/>
+<circle cx="64" cy="-176" r="7" fill="#c2651d"/>
+<text x="232" y="-210" font-size="15" font-weight="600" fill="#c2651d">apertura dall'alto</text>
+<!-- clip -->
+<circle cx="-4" cy="-99" r="9" fill="#4e7a66"/><circle cx="340" cy="-99" r="9" fill="#4e7a66"/>
+<text x="356" y="-94" font-size="14" fill="#4e7a66" font-weight="600">clip: si smonta in due</text>
+<!-- sportello metallo -->
+<text x="356" y="-30" font-size="14" fill="#6a6359">sportello in metallo,</text>
+<text x="356" y="-10" font-size="14" fill="#6a6359">chiusura sicura</text>
+<!-- fondo -->
+<rect x="8" y="-14" width="320" height="10" fill="#f7e8d9" stroke="#c2651d" stroke-width="2"/>
+<text x="0" y="36" font-size="14" fill="#6a6359">coperta sopra un tappetino assorbente</text>
+<!-- misure -->
+<path d="M0 64 L336 64" stroke="#24201b" stroke-width="2"/><path d="M0 56 L0 72 M336 56 L336 72" stroke="#24201b" stroke-width="2"/>
+<text x="168" y="92" font-size="14" fill="#24201b" text-anchor="middle">45-50 cm (55-60 per un gatto da 6-8 kg)</text>
+<use href="#cat" transform="translate(190,-16) scale(1.5)" fill="#c2651d" stroke="#c2651d"/>
+</g>
+
+<!-- destra: i 6 passi -->
+<text x="660" y="160" font-size="18" font-weight="700" fill="#24201b">I 6 passi per farglielo amare</text>
+<g transform="translate(660,186)" font-size="15" fill="#24201b">
+<g transform="translate(0,0)"><circle cx="16" cy="16" r="16" fill="#c2651d"/><text x="16" y="22" font-size="15" font-weight="700" fill="#fbfaf7" text-anchor="middle">1</text><text x="46" y="21">Resta sempre fuori, aperto, con la sua coperta</text></g>
+<g transform="translate(0,50)"><circle cx="16" cy="16" r="16" fill="#c2651d"/><text x="16" y="22" font-size="15" font-weight="700" fill="#fbfaf7" text-anchor="middle">2</text><text x="46" y="21">Bocconi e gioco che finiscono dentro</text></g>
+<g transform="translate(0,100)"><circle cx="16" cy="16" r="16" fill="#c2651d"/><text x="16" y="22" font-size="15" font-weight="700" fill="#fbfaf7" text-anchor="middle">3</text><text x="46" y="21">Il pasto dentro, sempre più in fondo</text></g>
+<g transform="translate(0,150)"><circle cx="16" cy="16" r="16" fill="#c2651d"/><text x="16" y="22" font-size="15" font-weight="700" fill="#fbfaf7" text-anchor="middle">4</text><text x="46" y="21">Sportello chiuso 10 secondi, poi un minuto, poi un giro per casa</text></g>
+<g transform="translate(0,200)"><circle cx="16" cy="16" r="16" fill="#c2651d"/><text x="16" y="22" font-size="15" font-weight="700" fill="#fbfaf7" text-anchor="middle">5</text><text x="46" y="21">Viaggi finti in auto: 5 minuti fermi, poi l'isolato</text></g>
+<g transform="translate(0,250)"><circle cx="16" cy="16" r="16" fill="#4e7a66"/><text x="16" y="22" font-size="15" font-weight="700" fill="#fbfaf7" text-anchor="middle">6</text><text x="46" y="21">Visita vera: asciugamano sopra, tenuto dal fondo</text></g>
+<text x="0" y="314" font-size="14" fill="#6a6359">2-4 settimane per un gatto che lo odia, pochi giorni per un gattino</text>
+</g>
+
+<!-- in basso a destra: auto -->
+<g transform="translate(660,630)">
+<rect x="0" y="-84" width="480" height="84" rx="10" fill="#e7e2d9"/>
+<text x="16" y="-56" font-size="14" font-weight="700" fill="#24201b">In auto</text>
+<text x="16" y="-34" font-size="14" fill="#6a6359">a terra dietro il sedile anteriore, o sul sedile</text>
+<text x="16" y="-14" font-size="14" fill="#6a6359">posteriore con la cintura passata nella maniglia</text>
+<use href="#carrier" transform="translate(380,-14) scale(0.42)"/>
+</g>
+<text x="60" y="672" font-size="16" fill="#6a6359">miciodesign.it · Il giorno senza tempo: trasportino in verticale, gatto avvolto nell'asciugamano, calato dall'alto.</text>
+</svg>

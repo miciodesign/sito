@@ -12,7 +12,7 @@ Lasciare il gatto solo per una giornata di lavoro, otto o dieci ore, per un gatt
 - **8-10 ore (una giornata di lavoro): sì.** Acqua, lettiera pulita, qualcosa da guardare o da fare.
 - **24 ore (una notte fuori): sì, organizzandosi.** Acqua in più punti, cibo in due o tre pasti con un distributore, due lettiere pulite, casa in sicurezza.
 - **48 ore: il limite, e solo con qualcuno che passa.** Non perché il cibo finisca, ma perché in due giorni una fontanella si spegne, una porta si chiude dietro il gatto o un gatto che vomita non viene visto da nessuno. Una visita a metà, anche di venti minuti, cambia tutto.
-- **Oltre: cat sitter a domicilio o pensione.** Per un gatto la soluzione migliore è quasi sempre restare a casa sua con una persona che viene una o due volte al giorno.
+- **Oltre: cat sitter a domicilio o pensione.** Per un gatto la soluzione migliore è quasi sempre restare a casa sua con una persona che viene una o due volte al giorno. Come scegliere fra cat sitter, pensione e viaggio, e cosa costano, è in [vacanze: cat sitter, pensione o gatto a casa](/vita-quotidiana/vacanze-cat-sitter-pensione-o-gatto-a-casa/).
 
 Le cifre non valgono per i **gattini sotto i sei mesi**, che mangiano spesso e si cacciano nei guai; per i **gatti anziani**, che possono stare male in fretta e in silenzio; per i gatti con **terapie a orari**; per quelli **appena arrivati**. Qui decide il veterinario, e spesso la risposta è "una giornata sì, una notte no".
 
@@ -58,7 +58,7 @@ Il momento in cui lasciare il gatto solo pesa di più non è la vacanza: è il *
 
 Vicino, parente o cat sitter, deve fare sei cose, scritte su un foglio sul frigorifero perché a voce si dimenticano: **vedere il gatto**, non solo la ciotola vuota, e chiamare se è nascosto o non ha mangiato; **sciacquare e riempire** le ciotole e controllare la fontanella; **dare il cibo** (quanto, quale, dove, a che ora) e verificare che il distributore abbia erogato; **pulire le lettiere** e segnare se non c'è stata pipì; **controllare** finestre e porte interne, nessun gatto chiuso in un armadio; **cinque minuti di gioco**, se il gatto li vuole.
 
-Sul foglio vanno anche il tuo numero e quello di una seconda persona, veterinario e pronto soccorso 24 ore con orari, eventuali terapie con dosi, i nascondigli abituali e dove sono scorte e trasportino, che resta montato e a vista.
+Sul foglio vanno anche il tuo numero e quello di una seconda persona, veterinario e pronto soccorso 24 ore con orari, eventuali terapie con dosi, i nascondigli abituali e dove sono scorte e [trasportino](/vita-quotidiana/miglior-trasportino-per-gatti-come-farglielo-amare/), che resta montato e a vista.
 
 ## Domande frequenti
 

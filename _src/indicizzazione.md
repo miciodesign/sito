@@ -61,6 +61,15 @@ Aggiunti il 21/12:
 36. https://miciodesign.it/vita-quotidiana/lasciare-gatto-solo-quanto-come-organizzarsi/
 37. https://miciodesign.it/convivenze/gatto-e-cane-in-casa-inserimento-passo-per-passo/
 
+Aggiunti il 28/12:
+38. https://miciodesign.it/convivenze/gatta-in-calore-in-appartamento-come-riconoscerlo-gestirlo/
+39. https://miciodesign.it/convivenze/secondo-gatto-quando-si-quando-no/
+40. https://miciodesign.it/convivenze/gatto-e-ospiti-il-gatto-che-si-nasconde/
+41. https://miciodesign.it/vita-quotidiana/miglior-trasportino-per-gatti-come-farglielo-amare/
+42. https://miciodesign.it/vita-quotidiana/zaini-per-gatti-migliori-quando-usarli/
+43. https://miciodesign.it/vita-quotidiana/gatto-in-auto-lunghi-viaggi/
+44. https://miciodesign.it/vita-quotidiana/vacanze-cat-sitter-pensione-o-gatto-a-casa/
+
 Il resto (pagine più vecchie e schede razze) lo trova Google dalla sitemap: non serve inviarle a mano.
 
 Dopo ogni lunedì il compito automatico aggiunge qui gli articoli nuovi.

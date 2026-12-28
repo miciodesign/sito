@@ -59,7 +59,7 @@ Un gatto adulto sano può restare solo 8-10 ore al giorno senza problemi, a patt
 - **Un rifugio chiuso**: una cuccia a igloo, una scatola con l'apertura stretta, il fondo di un armadio lasciato aperto.
 - **Routine**: uscire e rientrare più o meno alla stessa ora, con lo stesso saluto, rende l'assenza prevedibile.
 
-Per assenze superiori alle 12 ore serve qualcuno che passi; oltre le 24, un cat sitter a casa è sempre preferibile alla pensione, perché il gatto soffre il cambio di territorio più della solitudine. Le **telecamere con dispenser di premi** sono utili per controllare, meno per "tenere compagnia": il gatto riconosce la voce ma non sa da dove viene, e alcuni ne sono infastiditi. [Telecamere per animali con dispenser](https://www.amazon.it/s?k=telecamera+animali+domestici+dispenser+premi).
+Per assenze superiori alle 12 ore serve qualcuno che passi; oltre le 24, un cat sitter a casa è sempre preferibile alla pensione, perché il gatto soffre il cambio di territorio più della solitudine (come scegliere, e cosa costa, è in [vacanze: cat sitter, pensione o gatto a casa](/vita-quotidiana/vacanze-cat-sitter-pensione-o-gatto-a-casa/)). Per le visite dal veterinario e gli spostamenti, il [trasportino giusto e come farglielo accettare](/vita-quotidiana/miglior-trasportino-per-gatti-come-farglielo-amare/) vale più di qualsiasi calmante. Le **telecamere con dispenser di premi** sono utili per controllare, meno per "tenere compagnia": il gatto riconosce la voce ma non sa da dove viene, e alcuni ne sono infastiditi. [Telecamere per animali con dispenser](https://www.amazon.it/s?k=telecamera+animali+domestici+dispenser+premi).
 
 ## La routine: perché la prevedibilità è benessere
 

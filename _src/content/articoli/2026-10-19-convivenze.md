@@ -59,7 +59,7 @@ Quando il bambino cresce, la regola unica è: il gatto non si insegue, non si pr
 
 Due gatti possono essere una compagnia meravigliosa o una guerra fredda di dieci anni. La variabile principale non è il carattere, è l'inserimento.
 
-**Prima di decidere.** Il primo gatto è socievole con altri gatti o è sempre stato solo e felice? Un gatto adulto solitario di otto anni non ha bisogno di un amico, e spesso non lo vuole. Età simili e sesso diverso (entrambi sterilizzati) funzionano statisticamente meglio; un cucciolo con un anziano è la combinazione più difficile.
+**Prima di decidere.** Il primo gatto è socievole con altri gatti o è sempre stato solo e felice? Un gatto adulto solitario di otto anni non ha bisogno di un amico, e spesso non lo vuole. Età simili e sesso diverso (entrambi sterilizzati) funzionano statisticamente meglio; un cucciolo con un anziano è la combinazione più difficile. I criteri per decidere, caso per caso, sono in [un secondo gatto: quando sì e quando no](/convivenze/secondo-gatto-quando-si-quando-no/); se uno dei due non è sterilizzato, prima leggi [gatta in calore in appartamento](/convivenze/gatta-in-calore-in-appartamento-come-riconoscerlo-gestirlo/).
 
 **Le risorse.** Prima dell'arrivo, raddoppiare tutto: lettiere (una per gatto più una, in stanze diverse), ciotole, punti acqua, posti alti, tiragraffi, rifugi. La maggior parte dei conflitti tra gatti non riguarda la simpatia ma l'accesso alle risorse. I percorsi a parete con due vie, descritti nella guida allo [spazio verticale](/spazio-verticale/), sono il miglior investimento per una casa con due gatti.
 
@@ -87,7 +87,7 @@ Con cani di razze da caccia o da presa con forte istinto predatorio, la conviven
 
 Per le situazioni temporanee, la ricetta è sempre la stessa: un rifugio e nessuna forzatura.
 
-- **Ospiti**: il gatto decide se presentarsi. Chi viene a casa non lo cerca, non lo tira fuori da sotto il letto, non lo prende in braccio al primo incontro. Un rifugio chiuso in una stanza tranquilla, con acqua e lettiera, è il posto dove sta se vuole.
+- **Ospiti**: il gatto decide se presentarsi. Chi viene a casa non lo cerca, non lo tira fuori da sotto il letto, non lo prende in braccio al primo incontro. Un rifugio chiuso in una stanza tranquilla, con acqua e lettiera, è il posto dove sta se vuole. Come preparare la stanza per cene e feste e cosa dire a chi entra è in [gatto e ospiti: il gatto che si nasconde](/convivenze/gatto-e-ospiti-il-gatto-che-si-nasconde/).
 - **Bambini in visita**: una regola detta subito, con il sorriso ("il gatto si guarda, non si prende"), e il gatto in una stanza con la porta chiusa se i bambini sono piccoli o tanti. È più semplice per tutti.
 - **Lavori in casa**: la stanza più lontana dal cantiere diventa il suo appartamento per la durata dei lavori, con tutto dentro e la porta chiusa (gli operai lasciano le porte aperte, e un gatto spaventato esce dal portone). Cartello sulla porta: "Non aprire, gatto".
 - **Feste e botti**: stessa stanza, finestre chiuse, musica bassa, un posto chiuso dove nascondersi. Non consolarlo in modo esagerato: conferma che c'è un pericolo.

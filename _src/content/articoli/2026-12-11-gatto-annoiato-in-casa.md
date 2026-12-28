@@ -65,7 +65,7 @@ Prima di andare al lavoro, cinque o sei crocchette o un gioco nascosti in posti 
 
 ### 10. Addestramento con il clicker (5 euro, 5 minuti al giorno)
 
-Sedersi, dare la zampa, entrare nel trasportino, salire su un pouf: tre minuti al giorno con premi minuscoli e un clicker. I gatti imparano in fretta, e un gatto che "lavora" con te per cinque minuti ha fatto più attività mentale che in due ore di sonno. È anche il modo migliore per insegnare a un gatto che non usa il tiragraffi a usarlo ([come](/spazio-verticale/gatto-non-usa-tiragraffi-come-convincerlo/)).
+Sedersi, dare la zampa, entrare nel trasportino (il metodo completo è in [il miglior trasportino per gatti](/vita-quotidiana/miglior-trasportino-per-gatti-come-farglielo-amare/)) o nello [zaino](/vita-quotidiana/zaini-per-gatti-migliori-quando-usarli/), salire su un pouf: tre minuti al giorno con premi minuscoli e un clicker. I gatti imparano in fretta, e un gatto che "lavora" con te per cinque minuti ha fatto più attività mentale che in due ore di sonno. È anche il modo migliore per insegnare a un gatto che non usa il tiragraffi a usarlo ([come](/spazio-verticale/gatto-non-usa-tiragraffi-come-convincerlo/)).
 
 ### 11. Un tunnel e un percorso a terra (10-25 euro)
 
